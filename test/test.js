@@ -1,0 +1,33 @@
+// Proef met nagemaakte borden. Start serve.js, open http://localhost:4173 en voer uit in de browserconsole:
+//   (await import('/test/test.js')).shapes()   vormen, snel
+//   (await import('/test/test.js')).run()      vormen en tekst, langzamer
+// Foto's in test/prive/ staan niet in git. Ontbreken ze, dan slaat de proef ze over.
+const photo=async u=>{try{const i=new Image();i.src=u;await i.decode();return i}catch{return null}};
+const X=(w,h,bg)=>{const c=document.createElement('canvas');c.width=w;c.height=h;const x=c.getContext('2d');x.fillStyle=bg;x.fillRect(0,0,w,h);return[c,x]};
+function text(lines,fg,bg){const[c,x]=X(1000,700,'#8d9489');x.fillStyle=bg;x.fillRect(150,120,700,460);x.fillStyle=fg;x.font='600 62px Arial';x.textAlign='center';lines.forEach((l,i)=>x.fillText(l,500,350+(i-(lines.length-1)/2)*84+20));return c}
+function round(kind){const[c,x]=X(1000,700,'#8d9489');x.translate(500,350);const o=(r,f)=>{x.fillStyle=f;x.beginPath();x.arc(0,0,r,0,7);x.fill()};o(250,'#fff');o(242,'#cc2229');
+ if(kind==='30'){o(180,'#fff');x.fillStyle='#111';x.font='700 190px Arial';x.textAlign='center';x.fillText('30',0,66);return c}
+ o(170,'#1f64ad');x.fillStyle='#cc2229';for(const a of kind==='e2'?[45,-45]:[45]){x.save();x.rotate(a*Math.PI/180);x.fillRect(-190,-20,380,40);x.restore()}return c}
+function vary(s,k){const w=s.naturalWidth||s.width,h=s.naturalHeight||s.height,[c,x]=X(w,h,'#8d9489');
+ if(k==='scheef'){x.translate(w/2,h/2);x.rotate(.2);x.scale(.75,.85);x.drawImage(s,-w/2,-h/2)}
+ else if(k==='klein')x.drawImage(s,w*.4,h*.4,w*.25,h*.25);
+ else{if(k==='wazig')x.filter=`blur(${w/250}px)`;x.drawImage(s,0,0);x.filter='none'}
+ if(k==='donker'){const d=x.getImageData(0,0,w,h);let q=7;for(let i=0;i<d.data.length;i+=4)for(let j=0;j<3;j++){q=q*16807%2147483647;d.data[i+j]=d.data[i+j]*.28+(q%25)-12}x.putImageData(d,0,0)}
+ return c}
+function plate(kind){const[c,x]=X(1000,700,'#8fb4dc');x.fillStyle='#fff';x.fillRect(330,60,340,580);x.fillStyle='#0b56b4';x.fillRect(342,72,316,556);x.strokeStyle=x.fillStyle='#fff';x.lineWidth=38;x.beginPath();x.moveTo(440,370);x.lineTo(440,120);x.lineTo(500,120);x.arc(500,185,65,-1.571,1.571);x.lineTo(440,250);x.stroke();
+ if(kind==='hand')for(const o of[370,520]){x.beginPath();x.ellipse(o+40,530,40,22,-.4,0,7);x.fill();x.fillRect(o+72,470,14,50)}
+ if(/^\d/.test(kind||'')){x.font='700 130px Arial';x.textAlign='center';x.fillText(kind,500,560)}
+ if(kind==='rolstoel'){x.lineWidth=16;x.beginPath();x.arc(495,545,45,-.3,4);x.stroke();x.beginPath();x.moveTo(490,430);x.lineTo(490,510);x.lineTo(550,510);x.lineTo(575,580);x.stroke()}
+ return c}
+export async function shapes(){const R=SignReader,out=[],all=s=>R.shape(s)||R.panel(s);
+ for(const[n,s,want]of[['foto betaald',await photo('/test/prive/betaald.jpg'),'paid'],['P handjes',plate('hand'),'paid'],['P rolstoel',plate('rolstoel'),'p'],['P kaal',plate(),'p'],['P 2 uur',plate('2 u'),'p'],['P 24',plate('24'),'p'],['foto E1',await photo('/test/prive/e1.webp'),'e1'],['E1',round('e1'),'e1'],['E2',round('e2'),'e2'],['30',round('30'),null],['tekst gratis',text(['Gehandicapten','parkeren gratis','max. 3 uur'],'#fff','#1456a0'),null],['tekst P',text(['Parkeren','alleen voor','personeel'],'#fff','#1456a0'),null]].filter(x=>x[1]))
+  for(const v of['scherp','scheef','donker','klein','wazig']){const got=all(vary(s,v));out.push([n,v,got===want,got])}
+ return out}
+export async function run(){
+ const R=SignReader,V=['scherp','scheef','donker','klein','wazig'],out=[];
+ const img=await photo('/test/prive/e1.webp');
+ for(const[n,s,want]of[['foto E1',img,'e1'],['E1',round('e1'),'e1'],['E2',round('e2'),'e2'],['30-bord',round('30'),null]].filter(x=>x[1]))for(const v of V){const got=R.shape(vary(s,v));out.push([n,v,got===want,got])}
+ const W='#fff',B='#1456a0';
+ for(const[n,l,f,b,want]of[['gratis',['Gehandicapten','parkeren gratis','max. 3 uur'],W,B,'free'],['niet gratis',['Gehandicapten','parkeren hier','niet gratis'],W,B,null],['betaald',['Betaald parkeren','ma t/m za','08.00 - 21.00 uur'],'#111',W,'paid'],['vergunning',['Uitsluitend','vergunninghouders'],'#111',W,'permit']])
+  for(const v of V){const t0=performance.now();let t='',got;try{t=await R.words(vary(text(l,f,b),v));got=R.meaning(t).kind}catch(e){got=String(e)}out.push([n,v,got===want,got,t,Math.round(performance.now()-t0)])}
+ return out}

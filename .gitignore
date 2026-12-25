@@ -1,0 +1,5 @@
+# Foto's van anderen of met kentekens of mensen: alleen op deze computer
+test/prive/
+node_modules/
+.env*
+.claude/settings.local.json
