@@ -19,11 +19,14 @@ Richt je op WCAG 2.2 AA. Knoppen minstens 44 px hoog, alles werkt met toetsenbor
 
 - Gewone HTML, CSS en JavaScript. Geen framework en geen bouwstap.
 - `docs/` gaat online via GitHub Pages. Gebruik relatieve paden: de site staat in een submap.
-- `docs/index.html`: scherm en regels (`R`) en keuzes (`O`).
+- `docs/regels/`: parkeerregels als data. `landelijk.json` geldt overal, `<gemeente>.json` gaat daarvoor. Elke regel verwijst naar een bron, elke bron heeft een controledatum. Een regel zonder bron krijgt `bronOntbreekt`.
+- `docs/index.html`: scherm en keuzes (`O`). Laadt nu altijd Harderwijk.
 - `docs/reader.js`: `shape` (rond bord), `panel` (blauw P-bord), `words` (tekst lezen), `meaning` (tekst naar regel).
 - `docs/lib/`: Tesseract.js 7.0.0. Niet met de hand aanpassen.
 
 ## Testen
+
+Na elke wijziging aan regels: `node --test test/regels.test.mjs`.
 
 Start `node serve.js`, open http://localhost:4173 en voer uit in de browserconsole:
 
@@ -36,7 +39,8 @@ Elke regel is `[bord, variant, goed, uitkomst]`. Bekende missers zijn kleine of 
 
 1. Regel bij "Verboden stil te staan" (E2) controleren in een officiële bron. Die ontbreekt nu.
 2. Testen op echte telefoons en met eigen straatfoto's.
-3. Meer gemeenten: regels als data, los van het scherm, elk met bron en datum.
+3. Meer gemeenten toevoegen in `docs/regels/`, met een keuze op het scherm.
+   Waarschuwen als een controledatum te oud is.
 4. Installeerbaar maken (PWA) en offline laten werken.
 5. Lettertype zelf meeleveren in plaats van via Google Fonts.
 6. Locatie gebruiken om de gemeente te kiezen.

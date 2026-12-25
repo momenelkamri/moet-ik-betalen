@@ -42,7 +42,7 @@ small{font-size:1rem}
 </style></head><body>
 <header><div><h1>Moet ik betalen?</h1><button id="size" aria-pressed="false">Grotere tekst</button></div></header>
 <main>
-<section id="answer"><div class="sign"><div aria-live="polite" aria-atomic="true"><p id="place">Harderwijk</p><p id="head">Ja, meestal wel</p><p id="why"></p></div>
+<section id="answer"><div class="sign"><div aria-live="polite" aria-atomic="true"><p id="place">Harderwijk</p><p id="head">Even laden…</p><p id="why"></p></div>
 <svg viewBox="0 0 120 150" aria-hidden="true"><rect x="2" y="2" width="116" height="146" rx="10" fill="#fff"/><rect x="7" y="7" width="106" height="136" rx="7" fill="#0b4ea2"/><path d="M45 70V18h18a16 16 0 0 1 0 32H45" fill="none" stroke="#fff" stroke-width="11"/><g fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"><path d="M56 93v20h19l9 18 7-3M56 100h16"/><path d="M48 105a16 16 0 1 0 23 20"/></g><circle cx="56" cy="83" r="5.5" fill="#fff"/></svg></div>
 <ul id="todo"></ul><button id="say">Lees voor</button><p id="msg" role="status"></p></section>
 <section><h2>Weet je niet welk bord het is?</h2>
@@ -56,32 +56,29 @@ small{font-size:1rem}
 <div class="row" id="free"><button data-f="ja">Ja</button><button data-f="nee">Nee</button><button data-f="?">Weet ik niet</button></div></section>
 </main>
 <footer><p><b>Dit is een prototype.</b> Het kent alleen Harderwijk en gebruikt je locatie nog niet. De app leest je foto op je eigen apparaat. De foto wordt nergens naartoe gestuurd. De app kan zich vergissen, dus kijk altijd zelf naar het bord.</p>
-<p>Regels gecontroleerd op 23 december 2026 bij de gemeente: <a href="https://www.harderwijk.nl/parkeren-en-vervoer/gehandicaptenparkeerplaatsen">gehandicaptenparkeerplaatsen</a> en <a href="https://www.harderwijk.nl/parkeren-en-vervoer/parkeren/parkeren-en-parkeerterreinen">tijden en tarieven</a>. De regel bij een parkeerverbod komt van de <a href="https://www.rijksoverheid.nl/vraag-en-antwoord/verkeersveiligheid/waar-mag-ik-met-een-gehandicaptenparkeerkaart-parkeren">Rijksoverheid</a>.</p>
-<p>Het bord en de regels van de gemeente gaan altijd voor. Twijfel je? Bel de gemeente: 0341 411 911.</p></footer>
+<p id="srch"><b>Hier komen de regels vandaan:</b></p><ul id="sources" aria-labelledby="srch"></ul>
+<p>Het bord en de regels van de gemeente gaan altijd voor.<span id="tel"></span></p></footer>
 <script src="reader.js"></script>
 <script>{
 const $=i=>document.getElementById(i);
-const card='Leg je kaart goed zichtbaar achter de voorruit.',disc='Leg ook je parkeerschijf neer, met je aankomsttijd.';
-const pay=['Betaal met een pas bij de automaat of met een parkeerapp. Contant kan niet.','Op de terreinen in het centrum kost het € 2,20 per uur, maximaal € 12 per dag.',card];
-const R={
- start:['Ja, meestal wel','Bij betaald parkeren betaal je ook op een gehandicaptenparkeerplaats. Tik hieronder aan wat je ziet.',pay],
- paid:['Ja, betalen','Ook op een gehandicaptenparkeerplaats. Op de parkeerterreinen geldt dit van 08.00 tot 21.00 uur.',pay],
- free:['Nee, gratis','Op het bord staat dat gehandicapten hier gratis mogen parkeren.',['Kijk of er ook een maximale tijd op het bord staat.',card]],
- unsure:['Betaal voor de zekerheid','Alleen als het bord duidelijk zegt dat het gratis is, hoef je niet te betalen.',pay],
- blue:['Zo lang je wilt','In een blauwe zone geldt voor jou geen tijdslimiet.',[card,'Een parkeerschijf is niet nodig.','Staat er ook een betaalautomaat? Kies dan "Betaald parkeren".']],
- permit:['Maximaal 3 uur','Je mag op een plek voor vergunninghouders staan.',[card,disc,'Staat er ook een betaalautomaat? Kies dan "Betaald parkeren".']],
- e1:['Ja, maximaal 3 uur','Met jouw kaart mag je bij dit parkeerverbod parkeren. Het moet wel gaan om vervoer van jou als kaarthouder.',[card,disc,'Zorg dat je niemand hindert en niet gevaarlijk staat.','Hangt er een bordje onder? Lees dat ook.']],
- e2:['Hier niet parkeren','Bij een rood kruis mag je niet stilstaan. Je kaart verandert daar niets aan.',['Zoek een andere plek.']],
- yellow:['Maximaal 3 uur','Dit mag alleen als het echt nodig is, en als je niemand hindert.',[card,disc]],
- solid:['Hier niet parkeren','Langs een doorgetrokken gele streep mag je nooit staan, ook niet met je kaart.',['Zoek een andere plek.']],
- none:['Dat weet ik niet zeker','Zoek eerst een betaalautomaat of een bord bij de ingang van het terrein.',['Zie je een automaat? Dan moet je meestal betalen.','Vind je niets? Bel de gemeente: 0341 411 911.',card]]};
+// De regels staan in regels/*.json. Regels van de gemeente gaan voor de landelijke regels.
+const plain=(kop,uitleg)=>({start:{kop,uitleg,doen:[]}});
+let R=plain('Even laden…',''),G={naam:'Harderwijk'};
+async function load(gemeente){
+ const get=async n=>{const r=await fetch('regels/'+n+'.json');if(!r.ok)throw Error(n);return r.json()};
+ const [land,gem]=await Promise.all([get('landelijk'),get(gemeente)]);
+ G=gem;R={...land.regels,...gem.regels};
+ $('place').textContent=G.naam;$('tel').textContent=' Twijfel je? Bel de gemeente: '+G.telefoon+'.';
+ $('sources').replaceChildren(...Object.values({...gem.bronnen,...land.bronnen}).map(b=>{
+  const li=document.createElement('li'),a=document.createElement('a');a.href=b.url;a.textContent=b.titel;
+  li.append(a,', gecontroleerd op '+new Date(b.gecontroleerd+'T12:00').toLocaleDateString('nl-NL',{day:'numeric',month:'long',year:'numeric'}));return li}))}
 const O=[['paid','Betaald parkeren','Automaat, slagboom, bord met "betaald parkeren" of handjes met een pas en een munt'],['blue','Blauwe zone','Blauwe streep of bord met parkeerschijf'],['permit','Vergunninghouders','Bord met "vergunninghouders"'],['e1','Parkeerverbod','Rond bord met één rode streep'],['e2','Verboden stil te staan','Rond bord met een rood kruis'],['yellow','Onderbroken gele streep','Streepjes langs de stoeprand'],['solid','Doorgetrokken gele streep','Een lange streep zonder onderbreking'],['none','Ik zie niets of weet het niet','']];
 let s={o:null,f:null,big:false};
 const icon=k=>k==='e1'||k==='e2'?`<svg viewBox="0 0 60 60" aria-hidden="true"><circle cx="30" cy="30" r="30" fill="#fff"/><circle cx="30" cy="30" r="24" fill="#1f64ad" stroke="#cc2229" stroke-width="9"/><path d="M14 14 46 46${k==='e2'?'M46 14 14 46':''}" stroke="#cc2229" stroke-width="6"/></svg>`:'';
 $('opts').innerHTML=O.map(([k,a,b])=>`<button data-o="${k}">${icon(k)}<div>${a}${b?`<span>${b}</span>`:''}</div></button>`).join('');
 const stop=()=>{try{speechSynthesis.cancel()}catch{} $('say').textContent='Lees voor'};
-const cur=()=>R[s.o==='paid'?(s.f==='ja'?'free':s.f==='?'?'unsure':'paid'):s.o||'start'];
-function draw(){const[h,w,t]=cur();$('head').textContent=h;$('why').textContent=w;$('todo').innerHTML=t.map(x=>`<li>${x}</li>`).join('');
+const cur=()=>R[s.o==='paid'?(s.f==='ja'?'free':s.f==='?'?'unsure':'paid'):s.o||'start']||R.start;
+function draw(){const c=cur();$('head').textContent=c.kop;$('why').textContent=c.uitleg;$('todo').replaceChildren(...c.doen.map(x=>{const li=document.createElement('li');li.textContent=x;return li}));
  document.querySelectorAll('[data-o]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.o===s.o));
  document.querySelectorAll('[data-f]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.f===s.f));
  $('sign').hidden=s.o!=='paid';$('msg').textContent='';
@@ -106,7 +103,7 @@ $('ok').onclick=e=>{const b=e.target.closest('button');if(!b)return;$('ok').hidd
  if(b.dataset.k==='nee'){tell('Kies hieronder zelf wat je ziet.');$('pick').scrollIntoView();return}
  stop();s.o=guess==='free'?'paid':guess;s.f=guess==='free'?'ja':null;draw();go()};
 $('say').onclick=()=>{const no=()=>{$('say').textContent='Lees voor';$('msg').textContent='Voorlezen lukt niet op dit apparaat.'};
- try{if(speechSynthesis.speaking)return stop();const[h,w,t]=cur(),u=new SpeechSynthesisUtterance(['Harderwijk',h,w,...t].join('. ').replace(/€ 2,20/,'2 euro 20').replace(/€ 12/,'12 euro'));
+ try{if(speechSynthesis.speaking)return stop();const c=cur(),u=new SpeechSynthesisUtterance([G.naam,c.kop,c.uitleg,...c.doen].join('. ').replace(/€ (\d+),(\d\d)/g,'$1 euro $2').replace(/€ (\d+)/g,'$1 euro'));
  u.lang='nl-NL';u.rate=.95;const v=speechSynthesis.getVoices().find(v=>/^nl/i.test(v.lang));if(v)u.voice=v;
  u.onend=()=>$('say').textContent='Lees voor';u.onerror=e=>{if(!/cancel|interrupt/.test(e.error))no()};
  $('msg').textContent='';$('say').textContent='Stop met voorlezen';speechSynthesis.speak(u)}catch{no()}};
@@ -114,4 +111,5 @@ try{s.big=!!localStorage.big}catch{}
 const h=window.claude?.hot;h?.snapshot?.(()=>s);
 const start=d=>{if(d&&'o'in d)s={...s,...d};draw()};
 draw();h?.ready?h.ready(start):start(h?.data);
+load('harderwijk').catch(()=>{R=plain('Dat weet ik nu niet','De regels konden niet laden. Kijk zelf op het bord, of probeer het later opnieuw.')}).then(draw);
 }</script></body></html>

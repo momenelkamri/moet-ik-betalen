@@ -1,0 +1,125 @@
+{
+  "naam": "Harderwijk",
+  "telefoon": "0341 411 911",
+  "bronnen": {
+    "gehandicaptenparkeerplaatsen": {
+      "titel": "Gemeente Harderwijk: gehandicaptenparkeerplaatsen",
+      "url": "https://www.harderwijk.nl/parkeren-en-vervoer/gehandicaptenparkeerplaatsen",
+      "gecontroleerd": "2026-12-25"
+    },
+    "tarieven": {
+      "titel": "Gemeente Harderwijk: tijden en tarieven",
+      "url": "https://www.harderwijk.nl/parkeren-en-vervoer/parkeren/parkeren-en-parkeerterreinen",
+      "gecontroleerd": "2026-12-25"
+    }
+  },
+  "regels": {
+    "start": {
+      "kop": "Ja, meestal wel",
+      "uitleg": "Bij betaald parkeren betaal je ook op een gehandicaptenparkeerplaats. Tik hieronder aan wat je ziet.",
+      "doen": [
+        "Betaal met een pas bij de automaat of met een parkeerapp. Contant kan niet.",
+        "Op de terreinen in het centrum kost het € 2,20 per uur, maximaal € 12 per dag.",
+        "Leg je kaart goed zichtbaar achter de voorruit."
+      ],
+      "bronnen": [
+        "gehandicaptenparkeerplaatsen",
+        "tarieven"
+      ]
+    },
+    "paid": {
+      "kop": "Ja, betalen",
+      "uitleg": "Ook op een gehandicaptenparkeerplaats. Op de parkeerterreinen geldt dit van 08.00 tot 21.00 uur.",
+      "doen": [
+        "Betaal met een pas bij de automaat of met een parkeerapp. Contant kan niet.",
+        "Op de terreinen in het centrum kost het € 2,20 per uur, maximaal € 12 per dag.",
+        "Leg je kaart goed zichtbaar achter de voorruit."
+      ],
+      "bronnen": [
+        "gehandicaptenparkeerplaatsen",
+        "tarieven"
+      ]
+    },
+    "free": {
+      "kop": "Nee, gratis",
+      "uitleg": "Op het bord staat dat gehandicapten hier gratis mogen parkeren.",
+      "doen": [
+        "Kijk of er ook een maximale tijd op het bord staat.",
+        "Leg je kaart goed zichtbaar achter de voorruit."
+      ],
+      "bronnen": [
+        "gehandicaptenparkeerplaatsen"
+      ]
+    },
+    "unsure": {
+      "kop": "Betaal voor de zekerheid",
+      "uitleg": "Alleen als het bord duidelijk zegt dat het gratis is, hoef je niet te betalen.",
+      "doen": [
+        "Betaal met een pas bij de automaat of met een parkeerapp. Contant kan niet.",
+        "Op de terreinen in het centrum kost het € 2,20 per uur, maximaal € 12 per dag.",
+        "Leg je kaart goed zichtbaar achter de voorruit."
+      ],
+      "bronnen": [
+        "gehandicaptenparkeerplaatsen",
+        "tarieven"
+      ]
+    },
+    "blue": {
+      "kop": "Zo lang je wilt",
+      "uitleg": "In een blauwe zone geldt voor jou geen tijdslimiet.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "Een parkeerschijf is niet nodig.",
+        "Staat er ook een betaalautomaat? Kies dan \"Betaald parkeren\"."
+      ],
+      "bronnen": [
+        "gehandicaptenparkeerplaatsen"
+      ]
+    },
+    "permit": {
+      "kop": "Maximaal 3 uur",
+      "uitleg": "Je mag op een plek voor vergunninghouders staan.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "Leg ook je parkeerschijf neer, met je aankomsttijd.",
+        "Staat er ook een betaalautomaat? Kies dan \"Betaald parkeren\"."
+      ],
+      "bronnen": [
+        "gehandicaptenparkeerplaatsen"
+      ]
+    },
+    "yellow": {
+      "kop": "Maximaal 3 uur",
+      "uitleg": "Dit mag alleen als het echt nodig is, en als je niemand hindert.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "Leg ook je parkeerschijf neer, met je aankomsttijd."
+      ],
+      "bronnen": [
+        "gehandicaptenparkeerplaatsen"
+      ]
+    },
+    "solid": {
+      "kop": "Hier niet parkeren",
+      "uitleg": "Langs een doorgetrokken gele streep mag je nooit staan, ook niet met je kaart.",
+      "doen": [
+        "Zoek een andere plek."
+      ],
+      "bronnen": [
+        "gehandicaptenparkeerplaatsen"
+      ]
+    },
+    "none": {
+      "kop": "Dat weet ik niet zeker",
+      "uitleg": "Zoek eerst een betaalautomaat of een bord bij de ingang van het terrein.",
+      "doen": [
+        "Zie je een automaat? Dan moet je meestal betalen.",
+        "Vind je niets? Bel de gemeente: 0341 411 911.",
+        "Leg je kaart goed zichtbaar achter de voorruit."
+      ],
+      "bronnen": [
+        "gehandicaptenparkeerplaatsen"
+      ]
+    }
+  }
+}

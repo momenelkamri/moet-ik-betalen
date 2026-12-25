@@ -1,0 +1,33 @@
+{
+  "bronnen": {
+    "rijksoverheid": {
+      "titel": "Rijksoverheid: parkeren met een gehandicaptenparkeerkaart",
+      "url": "https://www.rijksoverheid.nl/vraag-en-antwoord/verkeersveiligheid/waar-mag-ik-met-een-gehandicaptenparkeerkaart-parkeren",
+      "gecontroleerd": "2026-12-25"
+    }
+  },
+  "regels": {
+    "e1": {
+      "kop": "Ja, maximaal 3 uur",
+      "uitleg": "Met jouw kaart mag je bij dit parkeerverbod parkeren. Het moet wel gaan om vervoer van jou als kaarthouder.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "Leg ook je parkeerschijf neer, met je aankomsttijd.",
+        "Zorg dat je niemand hindert en niet gevaarlijk staat.",
+        "Hangt er een bordje onder? Lees dat ook."
+      ],
+      "bronnen": [
+        "rijksoverheid"
+      ]
+    },
+    "e2": {
+      "kop": "Hier niet parkeren",
+      "uitleg": "Bij een rood kruis mag je niet stilstaan. Je kaart verandert daar niets aan.",
+      "doen": [
+        "Zoek een andere plek."
+      ],
+      "bronnen": [],
+      "bronOntbreekt": "Nog niet gecontroleerd in een officiële bron."
+    }
+  }
+}

@@ -23,10 +23,11 @@ De app leest je foto op je eigen apparaat en stuurt de foto nergens naartoe. Het
 | Map of bestand | Inhoud |
 | --- | --- |
 | `docs/` | De app. Dit is wat GitHub Pages online zet. |
-| `docs/index.html` | Scherm, vragen en parkeerregels |
+| `docs/index.html` | Scherm en vragen |
+| `docs/regels/` | Parkeerregels, elk met bron en controledatum |
 | `docs/reader.js` | Herkent borden aan vorm en tekst |
 | `docs/lib/` | Software van anderen voor het lezen van tekst |
-| `test/` | Proef met nagemaakte borden |
+| `test/` | Controle van de regels en proef met nagemaakte borden |
 
 ## Software van anderen
 
