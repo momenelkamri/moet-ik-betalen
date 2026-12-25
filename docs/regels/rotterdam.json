@@ -1,0 +1,55 @@
+{
+  "code": "GM0599",
+  "naam": "Rotterdam",
+  "telefoon": "14 010",
+  "bronnen": {
+    "kaart": {
+      "titel": "Gemeente Rotterdam: Europese gehandicaptenparkeerkaart",
+      "url": "https://www.rotterdam.nl/europese-gehandicaptenparkeerkaart-aanvragen",
+      "gecontroleerd": "2026-12-25"
+    },
+    "parkeren": {
+      "titel": "Gemeente Rotterdam: parkeren gehandicapten",
+      "url": "https://www.rotterdam.nl/parkeren-gehandicapten",
+      "gecontroleerd": "2026-12-25"
+    }
+  },
+  "regels": {
+    "start": {
+      "kop": "Dat hangt af van je plek",
+      "uitleg": "Op een gehandicaptenplek op straat betaal je niet. Op een gewone betaalde plek, in een garage of op een parkeerterrein wel. Tik hieronder aan wat je ziet.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit."
+      ],
+      "bronnen": [
+        "kaart"
+      ]
+    },
+    "gpk": {
+      "kop": "Nee, niet op straat",
+      "uitleg": "Op een algemene gehandicaptenplek op straat parkeer je in Rotterdam gratis.",
+      "doen": [
+        "Sta je in een parkeergarage of op een parkeerterrein waar je moet betalen? Dan betaal je ook op een gehandicaptenplek.",
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "Staat er een maximale tijd op het bord? Leg dan ook je parkeerschijf neer.",
+        "Staat er een kenteken onder het bord? Dan is de plek van iemand anders."
+      ],
+      "bronnen": [
+        "kaart",
+        "parkeren"
+      ]
+    },
+    "paid": {
+      "kop": "Ja, betalen",
+      "uitleg": "Waar betaald parkeren geldt, betaal je ook met je kaart.",
+      "doen": [
+        "Sta je op een gehandicaptenplek? Kies die dan hieronder.",
+        "Woon je in Rotterdam? Dan kun je een stadsbrede vergunning aanvragen. Daarmee hoef je niet te betalen."
+      ],
+      "bronnen": [
+        "kaart",
+        "parkeren"
+      ]
+    }
+  }
+}
