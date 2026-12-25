@@ -1,5 +1,10 @@
 {
   "bronnen": {
+    "rvv": {
+      "titel": "Verkeersregels (RVV 1990), artikel 23 tot en met 26, 62 en 85",
+      "url": "https://wetten.overheid.nl/BWBR0004825/",
+      "gecontroleerd": "2026-12-25"
+    },
     "rijksoverheid": {
       "titel": "Rijksoverheid: parkeren met een gehandicaptenparkeerkaart",
       "url": "https://www.rijksoverheid.nl/vraag-en-antwoord/verkeersveiligheid/waar-mag-ik-met-een-gehandicaptenparkeerkaart-parkeren",
@@ -7,6 +12,65 @@
     }
   },
   "regels": {
+    "start": {
+      "kop": "Kies wat je ziet",
+      "uitleg": "De regels voor betalen in {gemeente} kennen we nog niet. De landelijke regels wel. Tik hieronder aan wat je ziet.",
+      "doen": [
+        "Kijk altijd op het bord en bij de automaat.",
+        "Leg je kaart goed zichtbaar achter de voorruit."
+      ],
+      "bronnen": [],
+      "advies": true
+    },
+    "gpk": {
+      "kop": "Je mag hier staan",
+      "uitleg": "Of je moet betalen, weten we in {gemeente} nog niet. Dat verschilt per gemeente.",
+      "doen": [
+        "Kijk op het bord en bij de automaat of je moet betalen.",
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "Staat er een maximale tijd op het bord? Leg dan ook je parkeerschijf neer.",
+        "Staat er een kenteken onder het bord? Dan is de plek van iemand anders."
+      ],
+      "bronnen": [
+        "rvv",
+        "rijksoverheid"
+      ]
+    },
+    "paid": {
+      "kop": "Betaal voor de zekerheid",
+      "uitleg": "In sommige gemeenten is dit gratis met je kaart, in andere niet. Voor {gemeente} weten we dat nog niet.",
+      "doen": [
+        "Kijk op het bord en bij de automaat.",
+        "Bel de gemeente als je het zeker wilt weten.",
+        "Leg je kaart goed zichtbaar achter de voorruit."
+      ],
+      "bronnen": [
+        "rijksoverheid"
+      ]
+    },
+    "blue": {
+      "kop": "Zo lang je wilt",
+      "uitleg": "In een blauwe zone geldt voor jou geen tijdslimiet.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "Een parkeerschijf is niet nodig.",
+        "Staat er ook een betaalautomaat? Kies dan \"Gewone betaalde plek\"."
+      ],
+      "bronnen": [
+        "rvv"
+      ]
+    },
+    "permit": {
+      "kop": "Hier niet parkeren",
+      "uitleg": "Deze plek is alleen voor auto's met een vergunning voor deze plek. Je kaart is daarvoor niet genoeg.",
+      "doen": [
+        "Zoek een andere plek.",
+        "Sommige gemeenten maken een uitzondering. Vraag dat na bij de gemeente."
+      ],
+      "bronnen": [
+        "rvv"
+      ]
+    },
     "e1": {
       "kop": "Ja, maximaal 3 uur",
       "uitleg": "Met jouw kaart mag je bij dit parkeerverbod parkeren. Het moet wel gaan om vervoer van jou als kaarthouder.",
@@ -17,6 +81,7 @@
         "Hangt er een bordje onder? Lees dat ook."
       ],
       "bronnen": [
+        "rvv",
         "rijksoverheid"
       ]
     },
@@ -26,8 +91,41 @@
       "doen": [
         "Zoek een andere plek."
       ],
+      "bronnen": [
+        "rvv"
+      ]
+    },
+    "yellow": {
+      "kop": "Maximaal 3 uur",
+      "uitleg": "Met jouw kaart mag je hier parkeren. Het moet wel gaan om vervoer van jou als kaarthouder.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "Leg ook je parkeerschijf neer, met je aankomsttijd.",
+        "Zorg dat je niemand hindert en niet gevaarlijk staat."
+      ],
+      "bronnen": [
+        "rvv"
+      ]
+    },
+    "solid": {
+      "kop": "Hier niet parkeren",
+      "uitleg": "Langs een doorgetrokken gele streep mag je nooit staan, ook niet met je kaart.",
+      "doen": [
+        "Zoek een andere plek."
+      ],
+      "bronnen": [
+        "rvv"
+      ]
+    },
+    "none": {
+      "kop": "Dat weet ik niet zeker",
+      "uitleg": "Zoek eerst een bord of een betaalautomaat, ook aan het begin van de straat of het terrein.",
+      "doen": [
+        "Vind je niets? Bel de gemeente.",
+        "Leg je kaart goed zichtbaar achter de voorruit."
+      ],
       "bronnen": [],
-      "bronOntbreekt": "Nog niet gecontroleerd in een officiële bron."
+      "advies": true
     }
   }
 }

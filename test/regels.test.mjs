@@ -6,10 +6,9 @@ import { readFileSync, readdirSync } from 'node:fs';
 const map = new URL('../docs/regels/', import.meta.url);
 const lees = naam => JSON.parse(readFileSync(new URL(naam, map), 'utf8'));
 const landelijk = lees('landelijk.json');
-const gemeenten = readdirSync(map).filter(f => f.endsWith('.json') && f !== 'landelijk.json');
-const NODIG = ['start', 'paid', 'free', 'unsure', 'blue', 'permit', 'e1', 'e2', 'yellow', 'solid', 'none'];
-// Regels zonder bron die we kennen. Deze lijst mag alleen korter worden.
-const ZONDER_BRON = ['landelijk.json:e2'];
+const gemeenten = readdirSync(map).filter(f => f.endsWith('.json') && !['landelijk.json', 'index.json'].includes(f));
+const NODIG = ['start', 'gpk', 'paid', 'blue', 'permit', 'e1', 'e2', 'yellow', 'solid', 'none'];
+const index = lees('index.json');
 
 function controleer(bestand, data) {
   for (const [id, bron] of Object.entries(data.bronnen)) {
@@ -22,7 +21,8 @@ function controleer(bestand, data) {
     const plek = `${bestand}:${id}`;
     assert.ok(regel.kop && regel.uitleg && regel.doen.length, `${plek} is niet compleet`);
     for (const b of regel.bronnen) assert.ok(data.bronnen[b], `${plek} verwijst naar onbekende bron ${b}`);
-    if (ZONDER_BRON.includes(plek)) assert.ok(regel.bronOntbreekt, `${plek} moet zeggen dat de bron ontbreekt`);
+    // "advies" is geen regel maar uitleg, zoals "kijk op het bord". Alleen start en none mogen dat zijn.
+    if (regel.advies) assert.ok(bestand === 'landelijk.json' && ['start', 'none'].includes(id), `${plek} mag geen advies zijn`);
     else assert.ok(regel.bronnen.length, `${plek} heeft geen bron`);
   }
 }
@@ -35,6 +35,9 @@ for (const bestand of gemeenten) test(bestand, () => {
   assert.ok(data.naam && data.telefoon, `${bestand}: naam of telefoon ontbreekt`);
   const alle = { ...landelijk.regels, ...data.regels };
   for (const id of NODIG) assert.ok(alle[id], `${bestand}: regel ${id} ontbreekt`);
+  assert.equal(index[data.code], bestand.replace('.json', ''), `${bestand} staat niet goed in index.json`);
   const nummers = JSON.stringify(data.regels).match(/\b0\d{2,3} \d{3} \d{3,4}\b/g) || [];
   for (const n of nummers) assert.equal(n, data.telefoon, `${bestand}: ander telefoonnummer in een regel`);
 });
+
+test('index.json', () => assert.equal(Object.keys(index).length, gemeenten.length));

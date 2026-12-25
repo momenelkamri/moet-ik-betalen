@@ -1,0 +1,65 @@
+{
+  "code": "GM0344",
+  "naam": "Utrecht",
+  "telefoon": "14 030",
+  "bronnen": {
+    "gebruik": {
+      "titel": "Gemeente Utrecht: gebruiksaanwijzing gehandicaptenparkeerkaart",
+      "url": "https://www.utrecht.nl/wonen-en-leven/parkeren/gehandicapte/gebruiksaanwijzing-gehandicaptenparkeerkaart",
+      "gecontroleerd": "2026-12-25"
+    },
+    "belasting": {
+      "titel": "Verordening parkeerbelastingen Utrecht 2027, artikel 4",
+      "url": "https://lokaleregelgeving.overheid.nl/CVDR769624",
+      "gecontroleerd": "2026-12-25"
+    }
+  },
+  "regels": {
+    "start": {
+      "kop": "Dat hangt af van je plek",
+      "uitleg": "Op een gehandicaptenplek op straat mag je met je kaart staan. Op andere plekken betaal je gewoon. Tik hieronder aan wat je ziet.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit."
+      ],
+      "bronnen": [
+        "gebruik"
+      ]
+    },
+    "gpk": {
+      "kop": "Nee, niet op straat",
+      "uitleg": "Op een algemene gehandicaptenplek op straat is je kaart genoeg.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "Staat er een maximale tijd op het bord? Leg dan ook je parkeerschijf neer. Staat er geen tijd? Dan mag je blijven zo lang je wilt.",
+        "Staat er een kenteken onder het bord? Dan is de plek van iemand anders.",
+        "In een parkeergarage betaal je gewoon, ook op een gehandicaptenplek."
+      ],
+      "bronnen": [
+        "gebruik"
+      ]
+    },
+    "paid": {
+      "kop": "Ja, betalen",
+      "uitleg": "Je kaart alleen is op een gewone betaalde plek niet genoeg. Met een aparte parkeervergunning voor gehandicapten hoef je niet te betalen.",
+      "doen": [
+        "Sta je op een gehandicaptenplek? Kies die dan hieronder.",
+        "Heb je die vergunning nog niet? Je vraagt hem gratis aan bij de gemeente.",
+        "In een parkeergarage betaal je gewoon."
+      ],
+      "bronnen": [
+        "gebruik",
+        "belasting"
+      ]
+    },
+    "permit": {
+      "kop": "Hier niet parkeren",
+      "uitleg": "In Utrecht mag je met je kaart niet op plekken voor vergunninghouders staan.",
+      "doen": [
+        "Zoek een andere plek."
+      ],
+      "bronnen": [
+        "gebruik"
+      ]
+    }
+  }
+}

@@ -1,4 +1,5 @@
 {
+  "code": "GM0243",
   "naam": "Harderwijk",
   "telefoon": "0341 411 911",
   "bronnen": {
@@ -21,6 +22,20 @@
         "Betaal met een pas bij de automaat of met een parkeerapp. Contant kan niet.",
         "Op de terreinen in het centrum kost het € 2,20 per uur, maximaal € 12 per dag.",
         "Leg je kaart goed zichtbaar achter de voorruit."
+      ],
+      "bronnen": [
+        "gehandicaptenparkeerplaatsen",
+        "tarieven"
+      ]
+    },
+    "gpk": {
+      "kop": "Ja, meestal wel",
+      "uitleg": "Geldt hier betaald parkeren? Dan betaal je ook op een gehandicaptenplek. Alleen als het bord zegt dat het gratis is, hoef je niet te betalen.",
+      "doen": [
+        "Betaal met een pas bij de automaat of met een parkeerapp. Contant kan niet.",
+        "Op de terreinen in het centrum kost het € 2,20 per uur, maximaal € 12 per dag.",
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "Staat er een kenteken onder het bord? Dan is de plek van iemand anders."
       ],
       "bronnen": [
         "gehandicaptenparkeerplaatsen",
@@ -70,7 +85,7 @@
       "doen": [
         "Leg je kaart goed zichtbaar achter de voorruit.",
         "Een parkeerschijf is niet nodig.",
-        "Staat er ook een betaalautomaat? Kies dan \"Betaald parkeren\"."
+        "Staat er ook een betaalautomaat? Kies dan \"Gewone betaalde plek\"."
       ],
       "bronnen": [
         "gehandicaptenparkeerplaatsen"
@@ -82,7 +97,7 @@
       "doen": [
         "Leg je kaart goed zichtbaar achter de voorruit.",
         "Leg ook je parkeerschijf neer, met je aankomsttijd.",
-        "Staat er ook een betaalautomaat? Kies dan \"Betaald parkeren\"."
+        "Staat er ook een betaalautomaat? Kies dan \"Gewone betaalde plek\"."
       ],
       "bronnen": [
         "gehandicaptenparkeerplaatsen"

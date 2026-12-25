@@ -1,0 +1,49 @@
+{
+  "code": "GM0363",
+  "naam": "Amsterdam",
+  "telefoon": "14 020",
+  "bronnen": {
+    "verordening": {
+      "titel": "Parkeerverordening Amsterdam, artikel 1.3, 1.4 en 7.6 en bijlage VI",
+      "url": "https://lokaleregelgeving.overheid.nl/CVDR732612",
+      "gecontroleerd": "2026-12-25"
+    }
+  },
+  "regels": {
+    "start": {
+      "kop": "Dat hangt af van je plek",
+      "uitleg": "Op een gehandicaptenplek op straat betaal je niet. Op een gewone betaalde plek wel, of je hebt een gratis vergunning nodig. Tik hieronder aan wat je ziet.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit."
+      ],
+      "bronnen": [
+        "verordening"
+      ]
+    },
+    "gpk": {
+      "kop": "Nee, niet op straat",
+      "uitleg": "Op een gehandicaptenplek op straat betaal je in Amsterdam geen parkeergeld.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "Staat er een maximale tijd op het bord? Leg dan ook je parkeerschijf neer.",
+        "Staat er een kenteken onder het bord? Dan is de plek van iemand anders.",
+        "In een garage of achter een slagboom kan dit anders zijn. Kijk daar bij de ingang."
+      ],
+      "bronnen": [
+        "verordening"
+      ]
+    },
+    "paid": {
+      "kop": "Ja, betalen",
+      "uitleg": "Je kaart alleen is op een gewone betaalde plek niet genoeg. Met een aparte parkeervergunning voor gehandicapten hoef je niet te betalen.",
+      "doen": [
+        "Sta je op een gehandicaptenplek? Kies die dan hieronder.",
+        "Heb je die vergunning nog niet? Je vraagt hem gratis aan bij de gemeente. Dat kan ook als je niet in Amsterdam woont.",
+        "Kijk bij de automaat op welke tijden je moet betalen."
+      ],
+      "bronnen": [
+        "verordening"
+      ]
+    }
+  }
+}
