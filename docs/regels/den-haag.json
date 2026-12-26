@@ -1,0 +1,54 @@
+{
+  "code": "GM0518",
+  "naam": "Den Haag",
+  "telefoon": "14 070",
+  "bronnen": {
+    "kaart": {
+      "titel": "Gemeente Den Haag: Europese parkeerkaart gehandicapten",
+      "url": "https://www.denhaag.nl/nl/parkeren/europese-parkeerkaart-gehandicapten-aanvragen/",
+      "gecontroleerd": "2026-12-26"
+    },
+    "vergunning": {
+      "titel": "Gemeente Den Haag: parkeervergunning voor gehandicapten",
+      "url": "https://www.denhaag.nl/nl/parkeren/parkeervergunning-voor-gehandicapten-aanvragen/",
+      "gecontroleerd": "2026-12-26"
+    }
+  },
+  "regels": {
+    "start": {
+      "kop": "Dat hangt af van je plek",
+      "uitleg": "Op een gehandicaptenplek op straat betaal je niet. Op een gewone betaalde plek en in een garage wel. Tik hieronder aan wat je ziet.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit."
+      ],
+      "bronnen": [
+        "kaart"
+      ]
+    },
+    "gpk": {
+      "kop": "Nee, niet op straat",
+      "uitleg": "Op een algemene gehandicaptenplek op straat parkeer je in Den Haag gratis.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "Staat er een maximale tijd op het bord? Leg dan ook je parkeerschijf neer.",
+        "Staat er een kenteken onder het bord? Dan is de plek van iemand anders.",
+        "In een parkeergarage betaal je gewoon."
+      ],
+      "bronnen": [
+        "kaart"
+      ]
+    },
+    "paid": {
+      "kop": "Ja, betalen",
+      "uitleg": "Op een gewone betaalde plek en in een garage betaal je ook met je kaart.",
+      "doen": [
+        "Sta je op een gehandicaptenplek? Kies die dan hieronder.",
+        "Woon je in Den Haag en heb je een kaart voor bestuurders? Dan kun je een vergunning aanvragen. Daarmee hoef je op straat niet te betalen. De vergunning zelf kost wel geld."
+      ],
+      "bronnen": [
+        "kaart",
+        "vergunning"
+      ]
+    }
+  }
+}

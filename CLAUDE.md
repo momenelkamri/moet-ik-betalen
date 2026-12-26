@@ -19,7 +19,7 @@ Richt je op WCAG 2.2 AA. Knoppen minstens 44 px hoog, alles werkt met toetsenbor
 
 - Gewone HTML, CSS en JavaScript. Geen framework en geen bouwstap.
 - `docs/` gaat online via GitHub Pages. Gebruik relatieve paden: de site staat in een submap.
-- `docs/regels/`: parkeerregels als data. `landelijk.json` geldt overal, `<gemeente>.json` gaat daarvoor. `index.json` koppelt de CBS-code aan het bestand. Elke regel verwijst naar een bron, elke bron heeft een controledatum. Alleen `start` en `none` in `landelijk.json` mogen `advies` zijn, zonder bron.
+- `docs/regels/`: parkeerregels als data. `landelijk.json` geldt overal, `<gemeente>.json` gaat daarvoor. `index.json` koppelt de CBS-code aan het bestand. Elke regel verwijst naar een bron, elke bron heeft een controledatum. Na een half jaar (`OUD_NA` in `index.html`) toont de app een waarschuwing. Pas de datum alleen aan als je de bron echt opnieuw hebt gelezen. Alleen `start` en `none` in `landelijk.json` mogen `advies` zijn, zonder bron.
 - `docs/plaats.js`: zoekt de gemeente bij een locatie of naam, helemaal op het apparaat. Locatie nooit versturen of bewaren.
 - `docs/kaart/`: gemeentegrenzen en plaatsnamen. Niet met de hand aanpassen, maar elk jaar opnieuw maken met `node hulp/maak-kaart.mjs <jaar>`.
 - `docs/index.html`: scherm en keuzes (`O`).
@@ -42,6 +42,6 @@ Elke regel is `[bord, variant, goed, uitkomst]`. Bekende missers zijn kleine of 
 1. Amsterdam: amsterdam.nl zelf nalezen (blokkeert automatisch lezen). De regels komen nu alleen uit de verordening. Garages en terreinen met slagboom ontbreken daardoor.
 2. Testen op echte telefoons en met eigen straatfoto's.
 3. Meer gemeenten toevoegen in `docs/regels/`. Let op: op lokaleregelgeving.overheid.nl altijd kijken welke versie nu geldt.
-   Waarschuwen als een controledatum te oud is.
+   Arnhem, Groningen en Zwolle: hun websites blokkeren automatisch lezen, dus zelf nalezen. Amstelveen stapt over op een digitale kaart: ingangsdatum nog uitzoeken.
 4. Installeerbaar maken (PWA) en offline laten werken.
 5. Lettertype zelf meeleveren in plaats van via Google Fonts.

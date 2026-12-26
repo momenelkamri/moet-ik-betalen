@@ -1,0 +1,56 @@
+{
+  "code": "GM0479",
+  "naam": "Zaanstad",
+  "telefoon": "14 075",
+  "bronnen": {
+    "kaart": {
+      "titel": "Gemeente Zaanstad: gehandicaptenparkeerkaart",
+      "url": "https://www.zaanstad.nl/direct-regelen/parkeren-verkeer-havens-vaarwegen/parkeervergunningen/gehandicaptenparkeerkaart/",
+      "gecontroleerd": "2026-12-26"
+    },
+    "vergunning": {
+      "titel": "Gemeente Zaanstad: parkeervergunning voor gehandicapten",
+      "url": "https://www.zaanstad.nl/direct-regelen/parkeren-verkeer-havens-vaarwegen/parkeervergunningen/parkeervergunning-voor-gehandicapten/",
+      "gecontroleerd": "2026-12-26"
+    }
+  },
+  "regels": {
+    "start": {
+      "kop": "Dat hangt af van je plek",
+      "uitleg": "Op een gehandicaptenplek op straat betaal je niet. Op een gewone betaalde plek wel, of je hebt een gratis vergunning nodig. Tik hieronder aan wat je ziet.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit."
+      ],
+      "bronnen": [
+        "kaart"
+      ]
+    },
+    "gpk": {
+      "kop": "Nee, niet op straat",
+      "uitleg": "Op een algemene gehandicaptenplek op straat parkeer je in Zaanstad gratis.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "Staat er een maximale tijd op het bord? Leg dan ook je parkeerschijf neer.",
+        "Staat er een kenteken onder het bord? Dan is de plek van iemand anders.",
+        "In een parkeergarage of achter een slagboom betaal je gewoon."
+      ],
+      "bronnen": [
+        "kaart"
+      ]
+    },
+    "paid": {
+      "kop": "Ja, betalen",
+      "uitleg": "Je kaart alleen is op een gewone betaalde plek niet genoeg. Met een aparte parkeervergunning voor gehandicapten hoef je niet te betalen.",
+      "doen": [
+        "Sta je op een gehandicaptenplek? Kies die dan hieronder.",
+        "Heb je die vergunning nog niet? Je vraagt hem gratis aan bij de gemeente. Dat kan ook als je niet in Zaanstad woont.",
+        "De vergunning werkt pas na een paar werkdagen. Betaal tot die tijd.",
+        "In een parkeergarage of achter een slagboom betaal je gewoon."
+      ],
+      "bronnen": [
+        "kaart",
+        "vergunning"
+      ]
+    }
+  }
+}

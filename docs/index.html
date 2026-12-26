@@ -17,6 +17,7 @@ header>div{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;justify-c
 h1{font-size:1.25rem;line-height:1.2;margin:0}
 h2{font-size:1.5rem;line-height:1.2;margin:0 auto 14px}
 p{margin:0 auto 12px}
+#why{hyphens:auto;overflow-wrap:break-word}
 button,.photo{font:600 1.125rem/1.25 Overpass,Arial,sans-serif;min-height:56px;padding:12px 18px;border-radius:12px;border:2px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer;text-align:left}
 :focus-visible,.photo:focus-within{outline:4px solid var(--sun);outline-offset:3px;box-shadow:0 0 0 3px #111}
 #answer{background:var(--blue);color:#fff;padding-block:28px}
@@ -49,7 +50,7 @@ small{font-size:1rem}
 <form id="zoek" role="search" hidden><label for="q">Typ een gemeente, stad of dorp</label><input id="q" type="search" autocomplete="off" autocapitalize="words" spellcheck="false" enterkeyhint="search"><p id="qmsg" role="status"></p><div class="opts" id="qres"></div></form></section>
 <section id="answer"><div aria-live="polite" aria-atomic="true"><div class="sign"><div><p id="place"></p><p id="head">Even laden…</p><p id="why"></p></div>
 <svg viewBox="0 0 120 150" aria-hidden="true"><rect x="2" y="2" width="116" height="146" rx="10" fill="#fff"/><rect x="7" y="7" width="106" height="136" rx="7" fill="#0b4ea2"/><path d="M45 70V18h18a16 16 0 0 1 0 32H45" fill="none" stroke="#fff" stroke-width="11"/><g fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"><path d="M56 93v20h19l9 18 7-3M56 100h16"/><path d="M48 105a16 16 0 1 0 23 20"/></g><circle cx="56" cy="83" r="5.5" fill="#fff"/></svg></div>
-<ul id="todo"></ul></div><button id="say">Lees voor</button><p id="msg" role="status"></p></section>
+<ul id="todo"></ul><p id="oud" hidden></p></div><button id="say">Lees voor</button><p id="msg" role="status"></p></section>
 <section><h2>Weet je niet welk bord het is?</h2>
 <label class="photo">Maak een foto van het bord<input type="file" id="file" accept="image/*" capture="environment"></label>
 <img id="pic" alt="Jouw foto van het bord" hidden>
@@ -75,7 +76,12 @@ const FOUT=plain('Dat weet ik nu niet','De regels konden niet laden. Kijk zelf o
 const ONBEKEND={kop:'Dat weten we nog niet',uitleg:'Deze regel hebben we voor {gemeente} nog niet gecontroleerd.',doen:['Kijk goed op het bord en bij de automaat.','Twijfel je? Bel de gemeente.']};
 // Geen regel, maar wat er op het bord staat. Alleen nadat iemand "Ja, klopt" zegt.
 const BORD={kop:'Volgens het bord gratis',uitleg:'Op het bord staat dat gehandicapten hier gratis mogen parkeren. Dit hebben we voor {gemeente} niet apart gecontroleerd.',doen:['Kijk of er ook een maximale tijd of andere tijden op het bord staan.','Leg je kaart goed zichtbaar achter de voorruit.','Twijfel je? Bel de gemeente.']};
-let R=plain('Even laden…',''),G={naam:''},keuze=0;
+// Is een bron langer dan een half jaar niet gecontroleerd, dan zegt het antwoord dat erbij.
+const OUD_NA=183*24*60*60*1000;
+const datum=d=>new Date(d+'T12:00').toLocaleDateString('nl-NL',{day:'numeric',month:'long',year:'numeric'});
+const oud=ids=>{const d=(ids||[]).map(i=>B[i]?.gecontroleerd).filter(Boolean).sort()[0];
+ return d&&Date.now()-new Date(d+'T12:00')>OUD_NA?'Let op: deze regel is voor het laatst gecontroleerd op '+datum(d)+'. Kijk extra goed op het bord en bij de automaat.':''};
+let R=plain('Even laden…',''),G={naam:''},B={},keuze=0;
 const get=async n=>{const r=await fetch('regels/'+n+'.json');if(!r.ok)throw Error(n);return r.json()};
 // Een keuze blijft staan als de locatie of gemeente daarna pas komt. Na 10 minuten sta je misschien ergens anders.
 const KEUZE_GELDIG=10*60*1000;
@@ -88,7 +94,7 @@ async function kies(code){
   if(code&&!naam)code=null;
   const gem=index[code]?await get(index[code]):{naam:naam||'',bronnen:{},regels:{}};
   if(mijn!==keuze)return;
-  G=gem;R={...land.regels,...gem.regels};if(!code)R.start=WAAR.start;
+  G=gem;B={...land.bronnen,...gem.bronnen};R={...land.regels,...gem.regels};if(!code)R.start=WAAR.start;
   if(s.f==='?'&&!R.unsure)s.f=null; // die vraag bestaat hier niet
   s.g=code||null;try{code?localStorage.gemeente=code:localStorage.removeItem('gemeente')}catch{}
   $('place').textContent=!code?'':index[code]?G.naam:G.naam+' (alleen landelijke regels)';
@@ -96,7 +102,7 @@ async function kies(code){
   $('known').textContent='We kennen nu de regels van '+Object.values(index).length+' gemeenten. Voor andere gemeenten zie je alleen landelijke regels.';
   $('sources').replaceChildren(...Object.values({...gem.bronnen,...land.bronnen}).map(b=>{
    const li=document.createElement('li'),a=document.createElement('a');a.href=b.url;a.textContent=b.titel;
-   li.append(a,', gecontroleerd op '+new Date(b.gecontroleerd+'T12:00').toLocaleDateString('nl-NL',{day:'numeric',month:'long',year:'numeric'}));return li}));
+   li.append(a,', gecontroleerd op '+datum(b.gecontroleerd));return li}));
  }catch{if(mijn!==keuze)return;R=FOUT;G={naam:''};$('place').textContent=''}
  draw()}
 const knop=(naam,extra,code,klaar)=>{const b=document.createElement('button');b.type='button';b.textContent=naam;
@@ -143,10 +149,10 @@ const invul=x=>x.replaceAll('{gemeente}',G.naam||'deze gemeente');
 const MET_MAX=['free','paid','e1'];
 function cur(){const k=betaald()&&s.f==='ja'?'free':betaald()&&s.f==='?'?'unsure':s.o||'start';let c=R[k]||(R===FOUT?R.start:k==='free'?BORD:ONBEKEND);
  if(s.max&&R!==FOUT&&MET_MAX.includes(k))c={...c,doen:['Op het bord staat: maximaal '+s.max+'. Dat gaat voor.',...c.doen]};
- return {kop:c.kop,uitleg:invul(c.uitleg),doen:c.doen.map(invul)}}
+ return {kop:c.kop,uitleg:invul(c.uitleg),doen:c.doen.map(invul),oud:oud(c.bronnen)}}
 // Verandert alleen wat nieuw is. Anders leest een schermlezer het hele antwoord opnieuw voor, bijvoorbeeld na "Grotere tekst".
 let getoond='';
-function draw(){const c=cur(),nu=JSON.stringify(c);if(nu!==getoond){getoond=nu;$('head').textContent=c.kop;$('why').textContent=c.uitleg;$('todo').replaceChildren(...c.doen.map(x=>{const li=document.createElement('li');li.textContent=x;return li}))}
+function draw(){const c=cur(),nu=JSON.stringify(c);if(nu!==getoond){getoond=nu;$('head').textContent=c.kop;$('why').textContent=c.uitleg;$('todo').replaceChildren(...c.doen.map(x=>{const li=document.createElement('li');li.textContent=x;return li}));$('oud').textContent=c.oud;$('oud').hidden=!c.oud}
  document.querySelectorAll('[data-o]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.o===s.o));
  document.querySelectorAll('[data-f]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.f===s.f));
  $('sign').hidden=!(betaald()&&R.free);$('msg').textContent='';
@@ -172,7 +178,7 @@ $('ok').onclick=e=>{const b=e.target.closest('button');if(!b)return;$('ok').hidd
  if(b.dataset.k==='nee'){tell('Kies hieronder zelf wat je ziet.');$('pick').scrollIntoView();return}
  stop();s.o=guess==='free'?'paid':guess;s.f=guess==='free'?'ja':null;s.max=max;draw();go()};
 $('say').onclick=()=>{const no=()=>{$('say').textContent='Lees voor';$('msg').textContent='Voorlezen lukt niet op dit apparaat.'};
- try{if(speechSynthesis.speaking)return stop();const c=cur(),u=new SpeechSynthesisUtterance([G.naam,c.kop,c.uitleg,...c.doen].filter(Boolean).map(x=>x.replace(/[.]$/,'')).join('. ').replace(/€ (\d+),(\d\d)/g,'$1 euro $2').replace(/€ (\d+)/g,'$1 euro'));
+ try{if(speechSynthesis.speaking)return stop();const c=cur(),u=new SpeechSynthesisUtterance([G.naam,c.kop,c.uitleg,...c.doen,c.oud].filter(Boolean).map(x=>x.replace(/[.]$/,'')).join('. ').replace(/€ (\d+),(\d\d)/g,'$1 euro $2').replace(/€ (\d+)/g,'$1 euro'));
  u.lang='nl-NL';u.rate=.95;const v=speechSynthesis.getVoices().find(v=>/^nl/i.test(v.lang));if(v)u.voice=v;
  u.onend=()=>$('say').textContent='Lees voor';u.onerror=e=>{if(!/cancel|interrupt/.test(e.error))no()};
  $('msg').textContent='';$('say').textContent='Stop met voorlezen';speechSynthesis.speak(u)}catch{no()}};
