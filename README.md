@@ -1,6 +1,6 @@
 # Moet ik betalen?
 
-Een toegankelijke parkeerhulp voor mensen met een gehandicaptenparkeerkaart. Je tikt aan wat je op straat ziet, of maakt een foto van het bord. Daarna zie je in grote letters of je moet betalen, hoe lang je mag staan en wat je achter de voorruit legt.
+Een toegankelijke parkeerhulp voor mensen met een gehandicaptenparkeerkaart. Je tikt aan wat je op straat ziet, of maakt een foto van het bord. Je kunt ook een foto uit je galerij kiezen. Daarna zie je in grote letters of je moet betalen, hoe lang je mag staan en wat je achter de voorruit legt.
 
 **Dit is een prototype.** Het kent de regels van de gemeenten in `docs/regels/`. Voor andere gemeenten toont het alleen landelijke regels. Het kan zich vergissen. Het bord en de regels van de gemeente gaan altijd voor.
 
