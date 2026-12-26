@@ -1,0 +1,56 @@
+{
+  "code": "GM0983",
+  "naam": "Venlo",
+  "telefoon": "14 077",
+  "bronnen": {
+    "kaart": {
+      "titel": "Gemeente Venlo: gehandicaptenparkeerkaart",
+      "url": "https://www.venlo.nl/gehandicaptenparkeerkaart",
+      "gecontroleerd": "2026-12-26"
+    },
+    "verordening": {
+      "titel": "Verordening parkeerbelastingen Venlo 2027, artikel 3",
+      "url": "https://lokaleregelgeving.overheid.nl/CVDR769770",
+      "gecontroleerd": "2026-12-26"
+    }
+  },
+  "regels": {
+    "start": {
+      "kop": "Nee, niet op straat",
+      "uitleg": "Met je kaart parkeer je in Venlo gratis op straat. Achter een slagboom betaal je wel. Tik hieronder aan wat je ziet.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit."
+      ],
+      "bronnen": [
+        "kaart",
+        "verordening"
+      ]
+    },
+    "gpk": {
+      "kop": "Nee, niet op straat",
+      "uitleg": "Met je kaart parkeer je in Venlo gratis op straat.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "Staat er een maximale tijd op het bord? Leg dan ook je parkeerschijf neer.",
+        "Staat er een kenteken onder het bord? Dan is de plek van iemand anders.",
+        "In een parkeergarage of achter een slagboom betaal je gewoon."
+      ],
+      "bronnen": [
+        "kaart",
+        "verordening"
+      ]
+    },
+    "paid": {
+      "kop": "Nee, niet op straat",
+      "uitleg": "Met je kaart parkeer je gratis op een betaalde plek op straat.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "In een parkeergarage of achter een slagboom betaal je gewoon."
+      ],
+      "bronnen": [
+        "kaart",
+        "verordening"
+      ]
+    }
+  }
+}

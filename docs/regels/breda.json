@@ -1,0 +1,54 @@
+{
+  "code": "GM0758",
+  "naam": "Breda",
+  "telefoon": "14 076",
+  "bronnen": {
+    "bezoek": {
+      "titel": "Gemeente Breda: parkeren voor bezoekers",
+      "url": "https://www.breda.nl/parkeren-voor-bezoekers",
+      "gecontroleerd": "2026-12-26"
+    },
+    "kaart": {
+      "titel": "Gemeente Breda: gehandicaptenparkeerkaart",
+      "url": "https://www.breda.nl/gehandicaptenparkeerkaart",
+      "gecontroleerd": "2026-12-26"
+    }
+  },
+  "regels": {
+    "start": {
+      "kop": "Dat hangt af van je plek",
+      "uitleg": "Op een gehandicaptenplek op straat betaal je niet. Op een gewone betaalde plek wel. Tik hieronder aan wat je ziet.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit."
+      ],
+      "bronnen": [
+        "bezoek"
+      ]
+    },
+    "gpk": {
+      "kop": "Nee, niet op straat",
+      "uitleg": "Op een algemene gehandicaptenplek op straat parkeer je in Breda gratis.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "Staat er een maximale tijd op het bord? Leg dan ook je parkeerschijf neer.",
+        "Staat er een kenteken onder het bord? Dan is de plek van iemand anders.",
+        "In een garage of achter een slagboom kan dit anders zijn. Kijk daar bij de ingang."
+      ],
+      "bronnen": [
+        "kaart",
+        "bezoek"
+      ]
+    },
+    "paid": {
+      "kop": "Ja, betalen",
+      "uitleg": "Op een gewone betaalde plek betaal je ook met je kaart.",
+      "doen": [
+        "Sta je op een gehandicaptenplek? Kies die dan hieronder.",
+        "Betaal bij de automaat of met een parkeerapp."
+      ],
+      "bronnen": [
+        "bezoek"
+      ]
+    }
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "code": "GM0935",
+  "naam": "Maastricht",
+  "telefoon": "14 043",
+  "bronnen": {
+    "gehandicapten": {
+      "titel": "Gemeente Maastricht: parkeren voor gehandicapten",
+      "url": "https://www.gemeentemaastricht.nl/parkeren-en-verkeer/parkeren-voor-gehandicapten",
+      "gecontroleerd": "2026-12-26"
+    }
+  },
+  "regels": {
+    "start": {
+      "kop": "Dat hangt af van je plek",
+      "uitleg": "Op een gehandicaptenplek op straat betaal je niet. Op een gewone betaalde plek wel, of je gebruikt de app ParkerenPlus. Tik hieronder aan wat je ziet.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit."
+      ],
+      "bronnen": [
+        "gehandicapten"
+      ]
+    },
+    "gpk": {
+      "kop": "Nee, niet op straat",
+      "uitleg": "Op een algemene gehandicaptenplek op straat parkeer je in Maastricht gratis.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "Staat er een maximale tijd op het bord? Leg dan ook je parkeerschijf neer.",
+        "Staat er een kenteken onder het bord? Dan is de plek van iemand anders.",
+        "In een parkeergarage geldt je kaart niet."
+      ],
+      "bronnen": [
+        "gehandicapten"
+      ]
+    },
+    "paid": {
+      "kop": "Ja, of gebruik de app",
+      "uitleg": "Je kaart alleen is niet genoeg. Met de app ParkerenPlus zijn de eerste 3 uur gratis.",
+      "doen": [
+        "Sta je op een gehandicaptenplek? Kies die dan hieronder.",
+        "De app werkt alleen als de gemeente waar je woont meedoet.",
+        "Meld je in de app aan als je parkeert, en weer af als je weggaat.",
+        "In een parkeergarage geldt je kaart niet."
+      ],
+      "bronnen": [
+        "gehandicapten"
+      ]
+    },
+    "permit": {
+      "kop": "Hier niet parkeren",
+      "uitleg": "In Maastricht mag je met je kaart niet op plekken voor vergunninghouders staan.",
+      "doen": [
+        "Zoek een andere plek."
+      ],
+      "bronnen": [
+        "gehandicapten"
+      ]
+    }
+  }
+}

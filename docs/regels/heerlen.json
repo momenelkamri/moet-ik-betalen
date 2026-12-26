@@ -1,0 +1,45 @@
+{
+  "code": "GM0917",
+  "naam": "Heerlen",
+  "telefoon": "045 560 4004",
+  "bronnen": {
+    "bereikbaarheid": {
+      "titel": "Gemeente Heerlen: bereikbaarheid en parkeren",
+      "url": "https://www.heerlen.nl/bereikbaarheid",
+      "gecontroleerd": "2026-12-26"
+    },
+    "verordening": {
+      "titel": "Verordening parkeerbelastingen Heerlen 2027, artikel 4",
+      "url": "https://lokaleregelgeving.overheid.nl/CVDR769213",
+      "gecontroleerd": "2026-12-26"
+    }
+  },
+  "regels": {
+    "start": {
+      "kop": "De eerste 3 uur niet",
+      "uitleg": "Met je kaart en je parkeerschijf parkeer je in Heerlen maximaal 3 uur gratis op een betaalde plek. Tik hieronder aan wat je ziet.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "Leg ook je parkeerschijf neer, met je aankomsttijd."
+      ],
+      "bronnen": [
+        "bereikbaarheid",
+        "verordening"
+      ]
+    },
+    "paid": {
+      "kop": "De eerste 3 uur niet",
+      "uitleg": "Met je kaart en je parkeerschijf parkeer je hier maximaal 3 uur gratis.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "Leg ook je parkeerschijf neer, met je aankomsttijd.",
+        "Blijf je langer dan 3 uur? Dan moet je betalen.",
+        "In een garage of achter een slagboom kan dit anders zijn. Kijk daar bij de ingang."
+      ],
+      "bronnen": [
+        "bereikbaarheid",
+        "verordening"
+      ]
+    }
+  }
+}

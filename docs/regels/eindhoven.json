@@ -1,0 +1,61 @@
+{
+  "code": "GM0772",
+  "naam": "Eindhoven",
+  "telefoon": "14 040",
+  "bronnen": {
+    "kaart": {
+      "titel": "Gemeente Eindhoven: gehandicaptenparkeerkaart",
+      "url": "https://www.eindhoven.nl/stad-en-wonen/stad/parkeren/gehandicaptenparkeren/gehandicaptenparkeerkaart",
+      "gecontroleerd": "2026-12-26"
+    }
+  },
+  "regels": {
+    "start": {
+      "kop": "Dat hangt af van je plek",
+      "uitleg": "Op een gehandicaptenplek op straat betaal je niet. Op een gewone betaalde plek is het alleen gratis met de app ParkerenPlus. Tik hieronder aan wat je ziet.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit."
+      ],
+      "bronnen": [
+        "kaart"
+      ]
+    },
+    "gpk": {
+      "kop": "Nee, niet op straat",
+      "uitleg": "Op een algemene gehandicaptenplek op straat parkeer je in Eindhoven gratis.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "Staat er een maximale tijd op het bord? Leg dan ook je parkeerschijf neer.",
+        "Staat er een kenteken onder het bord? Dan is de plek van iemand anders.",
+        "In een parkeergarage of achter een slagboom betaal je gewoon."
+      ],
+      "bronnen": [
+        "kaart"
+      ]
+    },
+    "paid": {
+      "kop": "Ja, of gebruik de app",
+      "uitleg": "Je kaart alleen is niet genoeg. Met de app ParkerenPlus parkeer je hier gratis.",
+      "doen": [
+        "Sta je op een gehandicaptenplek? Kies die dan hieronder.",
+        "Gebruik je ParkerenPlus? Meld je auto aan en start het parkeren in de app.",
+        "Heb je geen app? Bel ParkerenPlus: 085 212 61 90. Dat kan dag en nacht.",
+        "In een parkeergarage of achter een slagboom betaal je gewoon."
+      ],
+      "bronnen": [
+        "kaart"
+      ]
+    },
+    "permit": {
+      "kop": "Hier niet parkeren",
+      "uitleg": "In Eindhoven mag je met je kaart niet op plekken voor vergunninghouders staan.",
+      "doen": [
+        "Zoek een andere plek.",
+        "Is er een algemene gehandicaptenplek in deze zone? Daar mag je wel gratis staan."
+      ],
+      "bronnen": [
+        "kaart"
+      ]
+    }
+  }
+}

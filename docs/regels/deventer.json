@@ -1,0 +1,56 @@
+{
+  "code": "GM0150",
+  "naam": "Deventer",
+  "telefoon": "14 0570",
+  "bronnen": {
+    "kaart": {
+      "titel": "Gemeente Deventer: parkeren met een gehandicaptenparkeerkaart",
+      "url": "https://www.deventer.nl/parkeren/gehandicapt-en-parkeren/parkeren-met-een-gehandicaptenparkeerkaart",
+      "gecontroleerd": "2026-12-26"
+    },
+    "verordening": {
+      "titel": "Verordening parkeerbelastingen Deventer 2027, artikel 7",
+      "url": "https://lokaleregelgeving.overheid.nl/CVDR769415",
+      "gecontroleerd": "2026-12-26"
+    }
+  },
+  "regels": {
+    "start": {
+      "kop": "Nee, niet op straat",
+      "uitleg": "Met je kaart parkeer je in Deventer gratis op straat. In een garage betaal je wel. Tik hieronder aan wat je ziet.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit."
+      ],
+      "bronnen": [
+        "kaart",
+        "verordening"
+      ]
+    },
+    "gpk": {
+      "kop": "Nee, niet op straat",
+      "uitleg": "Met je kaart parkeer je in Deventer gratis op straat.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "Staat er een maximale tijd op het bord? Leg dan ook je parkeerschijf neer.",
+        "Staat er een kenteken onder het bord? Dan is de plek van iemand anders.",
+        "In een parkeergarage betaal je gewoon."
+      ],
+      "bronnen": [
+        "kaart",
+        "verordening"
+      ]
+    },
+    "paid": {
+      "kop": "Nee, niet op straat",
+      "uitleg": "Met je kaart parkeer je gratis op een betaalde plek op straat.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "In een parkeergarage betaal je gewoon."
+      ],
+      "bronnen": [
+        "kaart",
+        "verordening"
+      ]
+    }
+  }
+}

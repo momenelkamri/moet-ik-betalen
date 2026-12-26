@@ -1,0 +1,48 @@
+{
+  "code": "GM0268",
+  "naam": "Nijmegen",
+  "telefoon": "14 024",
+  "bronnen": {
+    "kaart": {
+      "titel": "Gemeente Nijmegen: gehandicaptenparkeerkaart",
+      "url": "https://www.nijmegen.nl/diensten/parkeren-verkeer-en-vervoer/gehandicaptenparkeerkaart/",
+      "gecontroleerd": "2026-12-26"
+    }
+  },
+  "regels": {
+    "start": {
+      "kop": "Nee, meestal niet",
+      "uitleg": "Met je kaart parkeer je in Nijmegen gratis op straat en op terreinen zonder slagboom. Tik hieronder aan wat je ziet.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit."
+      ],
+      "bronnen": [
+        "kaart"
+      ]
+    },
+    "gpk": {
+      "kop": "Nee, niet op straat",
+      "uitleg": "Met je kaart parkeer je in Nijmegen gratis op straat.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "Staat er een maximale tijd op het bord? Leg dan ook je parkeerschijf neer.",
+        "Staat er een kenteken onder het bord? Dan is de plek van iemand anders.",
+        "Is er een slagboom, of sta je in een garage? Kijk dan bij de ingang of je moet betalen."
+      ],
+      "bronnen": [
+        "kaart"
+      ]
+    },
+    "paid": {
+      "kop": "Nee, niet op straat",
+      "uitleg": "Met je kaart parkeer je gratis op betaalde plekken op straat en op terreinen zonder slagboom.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "Is er een slagboom, of sta je in een garage? Kijk dan bij de ingang of je moet betalen."
+      ],
+      "bronnen": [
+        "kaart"
+      ]
+    }
+  }
+}
