@@ -85,6 +85,7 @@ small{font-size:1rem}
 <div class="row" id="free"><button data-f="ja">Ja</button><button data-f="nee">Nee</button><button data-f="?">Weet ik niet</button></div></section>
 </main>
 <footer><p><b>Goed om te weten.</b> <span id="known"></span> De app leest je foto op je eigen apparaat. Ook je locatie wordt alleen op je eigen apparaat gebruikt. Je foto en je locatie worden nergens naartoe gestuurd. De app kan zich vergissen, dus kijk altijd zelf naar het bord.</p>
+<p id="telling" hidden>We tellen hoe vaak de app wordt gebruikt en of er iets misgaat. Dat doen we met <a href="https://www.goatcounter.com/privacy">GoatCounter</a>, zonder cookies. Je plaats, je locatie en je foto sturen we niet mee.</p>
 <p id="srch"><b>Hier komen de regels vandaan:</b></p><ul id="sources" aria-labelledby="srch"></ul>
 <p>Het bord en de regels van de gemeente gaan altijd voor.<span id="tel"></span></p>
 <p>Gemeentegrenzen: CBS en Kadaster, via PDOK (<a href="https://creativecommons.org/licenses/by/4.0/deed.nl">CC BY 4.0</a>).</p></footer>
@@ -103,6 +104,15 @@ const BORD={kop:'Volgens het bord gratis',uitleg:'Op het bord staat dat gehandic
 const GEMEENTEN=342; // alle gemeenten in kaart/grenzen.json, de test controleert dit
 // Hier komen meldingen van "Klopt dit niet?" binnen. Iedereen kan dit adres zien. Zonder adres is de knop er niet.
 const MELDADRES='';
+// Telt bezoeken en fouten bij GoatCounter, zonder cookies. Zonder code telt de app niets.
+// Stuur alleen vaste woorden mee. Nooit een plaats, gemeente, locatie, keuze, foto of foutmelding.
+const TELCODE='moetikbetalen';
+const TELT=TELCODE&&!navigator.globalPrivacyControl&&!/^(localhost|127\.0\.0\.1)$|\.netlify\.app$/.test(location.hostname);
+const geteld=new Set();
+function tel(naam){if(!TELT||geteld.has(naam))return;geteld.add(naam); // elke fout hooguit één keer per bezoek
+ try{fetch('https://'+TELCODE+'.goatcounter.com/count?'+new URLSearchParams(naam==='bezoek'?{p:'/'}:{p:naam,e:'true'}),{mode:'no-cors',credentials:'omit',referrerPolicy:'no-referrer',keepalive:true}).catch(()=>{})}catch{}}
+addEventListener('error',()=>tel('fout-app'));addEventListener('unhandledrejection',()=>tel('fout-app'));
+$('telling').hidden=!TELCODE;tel('bezoek');
 const OUD_NA=183*24*60*60*1000;
 const datum=d=>new Date(d+'T12:00').toLocaleDateString('nl-NL',{day:'numeric',month:'long',year:'numeric'});
 const oud=ids=>{const d=(ids||[]).map(i=>B[i]?.gecontroleerd).filter(Boolean).sort()[0];
@@ -136,7 +146,7 @@ async function kies(code,plaats=''){
   $('sources').replaceChildren(...Object.values({...gem.bronnen,...land.bronnen}).map(b=>{
    const li=document.createElement('li'),a=document.createElement('a');a.href=b.url;a.textContent=b.titel;
    li.append(a,', gecontroleerd op '+datum(b.gecontroleerd));return li}));
- }catch{if(mijn!==keuze)return;R=FOUT;G={naam:''};plek='';$('place').textContent=''}
+ }catch{if(mijn!==keuze)return;tel('fout-regels-laden');R=FOUT;G={naam:''};plek='';$('place').textContent=''}
  draw()}
 const knop=(naam,extra,code,klaar,plaats)=>{const b=document.createElement('button');b.type='button';b.textContent=naam;
  if(extra){const x=document.createElement('span');x.textContent=extra;b.append(x)}
@@ -159,7 +169,7 @@ function vind(vanzelf=false){
    if(l.length>6)return zeg('Je locatie is niet precies genoeg. Zoek je plaats zelf.',true);
    zeg('Ik weet het niet zeker. In welke gemeente ben je?');
    $('near').replaceChildren(...l.map(g=>knop(g.naam,'',g.code,()=>{$('near').replaceChildren();zeg('')})));
-  }catch{if(mijn===zoekbeurt)zeg('De kaart kon niet laden. Probeer het later opnieuw.',true)}
+  }catch{tel('fout-kaart-laden');if(mijn===zoekbeurt)zeg('De kaart kon niet laden. Probeer het later opnieuw.',true)}
  },e=>{if(mijn===zoekbeurt)zeg(e.code===1?'Je locatie mag niet worden gebruikt. Zoek je plaats zelf.':'Je locatie is niet gevonden. Zoek je plaats zelf.',true)},
  {enableHighAccuracy:true,timeout:15000,maximumAge:60000})}
 $('loc').onclick=()=>vind();
@@ -170,7 +180,7 @@ $('q').oninput=async()=>{const mijn=++typ,q=$('q').value.trim();
  try{const l=await Plaats.zoek(q);if(mijn!==typ)return;
   $('qmsg').textContent=l.length?'':'Niets gevonden. Kijk of je de naam goed hebt getypt.';
   $('qres').replaceChildren(...l.map(x=>knop(x.naam,x.naam===x.gemeente?'':'Gemeente '+x.gemeente,x.code,()=>{zoekbeurt++;$('locmsg').textContent='';$('near').replaceChildren();$('q').value='';$('qres').replaceChildren();open(false)},x.naam)));
- }catch{if(mijn===typ)$('qmsg').textContent='Zoeken lukt nu niet. Probeer het later opnieuw.'}};
+ }catch{tel('fout-zoeken');if(mijn===typ)$('qmsg').textContent='Zoeken lukt nu niet. Probeer het later opnieuw.'}};
 $('zoek').onsubmit=e=>{e.preventDefault();$('qres').querySelector('button')?.focus()};
 const O=[['gpk','Gehandicaptenplek','Blauw bord met een P en een rolstoel'],['paid','Gewone betaalde plek','Automaat, slagboom, bord met "betaald parkeren" of handjes met een pas en een munt'],['blue','Blauwe zone','Blauwe streep of bord met parkeerschijf'],['permit','Vergunninghouders','Bord met "vergunninghouders"'],['e1','Parkeerverbod','Rond bord met één rode streep'],['e2','Verboden stil te staan','Rond bord met een rood kruis'],['yellow','Onderbroken gele streep','Streepjes langs de stoeprand'],['solid','Doorgetrokken gele streep','Een lange streep zonder onderbreking'],['none','Ik zie niets of weet het niet','']];
 let s={o:null,f:null,g:null,big:false};
@@ -205,11 +215,12 @@ const tell=(...a)=>{$('found').replaceChildren(...a.map(x=>{const p=document.cre
 async function read(galerij){const me=++turn;guess=max=null;$('ok').hidden=true;tell('Ik bekijk je foto…');
  let seen='',fail=false;
  // Niet elke browser kan elke foto openen, bijvoorbeeld HEIC.
- try{await $('pic').decode()}catch{if(me!==turn)return;$('pic').hidden=true;return tell('Deze foto kan ik niet openen.','Maak een nieuwe foto van het bord, of kies hieronder zelf wat je ziet.')}
+ try{await $('pic').decode()}catch{if(me!==turn)return;$('pic').hidden=true;tel('fout-foto-openen');return tell('Deze foto kan ik niet openen.','Maak een nieuwe foto van het bord, of kies hieronder zelf wat je ziet.')}
  if(me!==turn)return;
  try{guess=SignReader.shape($('pic'))||SignReader.panel($('pic'))}catch{fail=true}
  if(!fail)try{seen=await SignReader.words($('pic'));if(me!==turn)return;const m=SignReader.meaning(seen);max=m.max;if(m.kind&&(!guess||guess==='p'||guess==='paid'&&m.kind==='free'))guess=m.kind}catch{fail=true}
  if(me!==turn)return;
+ if(fail)tel('fout-foto-lezen');else if(!guess)tel('bord-niet-herkend');
  if(guess==='p')return tell('Ik zie een P-bord, maar niet of je hier moet betalen.','Staat er een rolstoel onder de P? Kies dan "Gehandicaptenplek". Staat er een automaat? Kies dan "Gewone betaalde plek".');
  if(!MET_MAX.includes(guess))max=null;
  if(!guess)return tell(fail?'Het lezen van de foto lukt hier niet.':'Ik herken dit bord niet.','Kies hieronder zelf wat je ziet, of maak de foto dichterbij en recht van voren.');
