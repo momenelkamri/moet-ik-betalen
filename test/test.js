@@ -12,16 +12,22 @@ function vary(s,k){const w=s.naturalWidth||s.width,h=s.naturalHeight||s.height,[
  if(k==='scheef'){x.translate(w/2,h/2);x.rotate(.2);x.scale(.75,.85);x.drawImage(s,-w/2,-h/2)}
  else if(k==='klein')x.drawImage(s,w*.4,h*.4,w*.25,h*.25);
  else{if(k==='wazig')x.filter=`blur(${w/250}px)`;x.drawImage(s,0,0);x.filter='none'}
+ // Licht op het bord: linksboven is het blauw valer
+ if(k==='valer'){const g=x.createLinearGradient(0,0,w,h);g.addColorStop(.3,'rgba(210,215,225,.22)');g.addColorStop(.7,'rgba(210,215,225,0)');x.fillStyle=g;x.fillRect(0,0,w,h)}
  if(k==='donker'){const d=x.getImageData(0,0,w,h);let q=7;for(let i=0;i<d.data.length;i+=4)for(let j=0;j<3;j++){q=q*16807%2147483647;d.data[i+j]=d.data[i+j]*.28+(q%25)-12}x.putImageData(d,0,0)}
  return c}
 function plate(kind){const[c,x]=X(1000,700,'#8fb4dc');x.fillStyle='#fff';x.fillRect(330,60,340,580);x.fillStyle='#0b56b4';x.fillRect(342,72,316,556);x.strokeStyle=x.fillStyle='#fff';x.lineWidth=38;x.beginPath();x.moveTo(440,370);x.lineTo(440,120);x.lineTo(500,120);x.arc(500,185,65,-1.571,1.571);x.lineTo(440,250);x.stroke();
  if(kind==='hand')for(const o of[370,520]){x.beginPath();x.ellipse(o+40,530,40,22,-.4,0,7);x.fill();x.fillRect(o+72,470,14,50)}
  if(/^\d/.test(kind||'')){x.font='700 130px Arial';x.textAlign='center';x.fillText(kind,500,560)}
- if(kind==='rolstoel'){x.lineWidth=16;x.beginPath();x.arc(495,545,45,-.3,4);x.stroke();x.beginPath();x.moveTo(490,430);x.lineTo(490,510);x.lineTo(550,510);x.lineTo(575,580);x.stroke()}
+ if(kind==='R'){x.font='700 200px Arial';x.textAlign='center';x.fillText('R',500,590)}
+ if(kind==='klok'){x.lineWidth=16;x.beginPath();x.arc(500,515,72,0,7);x.stroke();x.beginPath();x.moveTo(500,455);x.lineTo(500,515);x.lineTo(540,535);x.stroke()}
+ if(kind==='fiets'){x.lineWidth=12;for(const o of[430,560]){x.beginPath();x.arc(o,550,42,0,7);x.stroke()}x.beginPath();x.moveTo(430,550);x.lineTo(465,480);x.lineTo(540,480);x.lineTo(500,550);x.lineTo(430,550);x.moveTo(560,550);x.lineTo(535,450);x.stroke()}
+ if(kind==='rolstoel'){x.lineWidth=18;x.beginPath();x.arc(480,428,15,0,7);x.fill();x.beginPath();x.moveTo(482,445);x.lineTo(486,520);x.lineTo(545,520);x.lineTo(572,590);x.lineTo(598,580);x.moveTo(484,480);x.lineTo(538,480);x.stroke();x.beginPath();x.arc(486,548,52,.3,4.3);x.stroke()}
  return c}
 export async function shapes(){const R=SignReader,out=[],all=s=>R.shape(s)||R.panel(s);
- for(const[n,s,want]of[['foto betaald',await photo('/test/prive/betaald.jpg'),'paid'],['P handjes',plate('hand'),'paid'],['P rolstoel',plate('rolstoel'),'p'],['P kaal',plate(),'p'],['P 2 uur',plate('2 u'),'p'],['P 24',plate('24'),'p'],['foto E1',await photo('/test/prive/e1.webp'),'e1'],['E1',round('e1'),'e1'],['E2',round('e2'),'e2'],['30',round('30'),null],['tekst gratis',text(['Gehandicapten','parkeren gratis','max. 3 uur'],'#fff','#1456a0'),null],['tekst P',text(['Parkeren','alleen voor','personeel'],'#fff','#1456a0'),null]].filter(x=>x[1]))
-  for(const v of['scherp','scheef','donker','klein','wazig']){const got=all(vary(s,v));out.push([n,v,got===want,got])}
+ for(const[n,s,want]of[['foto betaald',await photo('/test/prive/betaald.jpg'),'paid'],['P handjes',plate('hand'),'paid'],['foto rolstoel',await photo('/test/prive/gpk-hoofddorp.png'),'gpk'],['P rolstoel',plate('rolstoel'),'gpk'],['P klok',plate('klok'),'p'],['P fiets',plate('fiets'),'p'],['P R',plate('R'),'p'],['P kaal',plate(),'p'],['P 2 uur',plate('2 u'),'p'],['P 24',plate('24'),'p'],['foto E1',await photo('/test/prive/e1.webp'),'e1'],['E1',round('e1'),'e1'],['E2',round('e2'),'e2'],['30',round('30'),null],['tekst gratis',text(['Gehandicapten','parkeren gratis','max. 3 uur'],'#fff','#1456a0'),null],['tekst P',text(['Parkeren','alleen voor','personeel'],'#fff','#1456a0'),null]].filter(x=>x[1]))
+  for(const v of['scherp','scheef','donker','klein','wazig','valer']){const got=all(vary(s,v));out.push([n,v,got===want,got])}
+ for(const[t,want]of[['max 3h','3 uur'],['max. 3 uur','3 uur'],['max 30 min','30 minuten'],['max 3 huizen',null]]){const got=R.meaning(t).max;out.push([t,'tijd',got===want,got])}
  return out}
 export async function run(){
  const R=SignReader,V=['scherp','scheef','donker','klein','wazig'],out=[];

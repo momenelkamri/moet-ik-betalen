@@ -28,11 +28,47 @@ window.SignReader=(()=>{
    if(sign&&(!best||n>best.n))best={sign,n}}
   return best&&best.sign}
 
- // Zoekt een fel blauw bord met een witte P. Twee tekens naast elkaar onder de P (hand met pas, hand met munt) = betaald.
+ // Vanaf deze gelijkenis is het een rolstoel. Gemeten: rolstoelen .63 en hoger, andere tekens en letters .56 en lager.
+ const LIKE=.6;
+ // De rolstoel als lijntekening, breedte x hoogte in hokjes. Licht vervaagd, zodat een kleine afwijking niet uitmaakt.
+ const soft=(a,W,H)=>{const o=new Float32Array(W*H);for(let y=0;y<H;y++)for(let x=0;x<W;x++){let n=0;for(let b=-1;b<2;b++)for(let e=-1;e<2;e++)if(y+b>=0&&y+b<H&&x+e>=0&&x+e<W)n+=a[(y+b)*W+x+e];o[y*W+x]=n/9}return o};
+ let chairs;
+ const chair=(W,H)=>{const c=document.createElement('canvas');c.width=W;c.height=H;const x=c.getContext('2d',{willReadFrequently:true});x.scale(W,H);x.fillStyle=x.strokeStyle='#fff';x.lineWidth=.09;x.lineJoin='round';
+  x.beginPath();x.arc(.36,.08,.08,0,7);x.fill();
+  x.beginPath();x.moveTo(.36,.16);x.lineTo(.38,.52);x.lineTo(.68,.52);x.lineTo(.84,.86);x.lineTo(.98,.8);x.moveTo(.37,.33);x.lineTo(.64,.33);x.stroke();
+  x.beginPath();x.ellipse(.37,.68,.32,.27,0,.35,4.25);x.stroke();
+  const d=x.getImageData(0,0,W,H).data;return{W,H,a:soft(Float32Array.from({length:W*H},(_,i)=>d[i*4+3]/255),W,H)}};
+ // De vier hoeken van een schuin bord: de grootste vierhoek in de omtrek
+ const corners=pts=>{pts.sort((a,b)=>a[0]-b[0]||a[1]-b[1]);const turn=(o,a,b)=>(a[0]-o[0])*(b[1]-o[1])-(a[1]-o[1])*(b[0]-o[0]);
+  const half=l=>{const v=[];for(const p of l){while(v.length>1&&turn(v.at(-2),v.at(-1),p)<=0)v.pop();v.push(p)}v.pop();return v};
+  const u=[...half(pts),...half(pts.slice().reverse())],n=u.length;let best=0,q=null;
+  for(let i=0;i<n;i++)for(let k=i+2;k<n;k++){let s=0,t=0,a,b;for(let j=i+1;j<k;j++){const z=Math.abs(turn(u[i],u[k],u[j]));if(z>s){s=z;a=j}}
+   for(let j=k+1;j<n+i;j++){const z=Math.abs(turn(u[i],u[k],u[j%n]));if(z>t){t=z;b=j%n}}if(a!=null&&b!=null&&s+t>best){best=s+t;q=[u[i],u[a],u[k],u[b]]}}
+  if(!q)return null;
+  // Begin linksboven, dan met de klok mee
+  const i=q.reduce((m,p,j)=>p[0]+p[1]<q[m][0]+q[m][1]?j:m,0);return[0,1,2,3].map(j=>q[(i+j)%4])};
+ // Hoe goed lijkt iets op het onderste deel van het bord op een rolstoel? 1 = precies gelijk. "white" zegt of een punt wit is.
+ function wheelchair(q,white){
+  const W=64,H=96,[[x0,y0],[x1,y1],[x2,y2],[x3,y3]]=q,dx=x0-x1+x2-x3,dy=y0-y1+y2-y3,D=(x1-x2)*(y3-y2)-(x3-x2)*(y1-y2);if(!D)return 0;
+  const g=(dx*(y3-y2)-(x3-x2)*dy)/D,k=((x1-x2)*dy-dx*(y1-y2))/D,flat=new Float32Array(W*H);
+  for(let y=0;y<H;y++)for(let x=0;x<W;x++){const u=(x+.5)/W,v=(y+.5)/H,z=g*u+k*v+1;
+   flat[y*W+x]=white(Math.round(((x1-x0+g*x1)*u+(x3-x0+k*x3)*v+x0)/z),Math.round(((y1-y0+g*y1)*u+(y3-y0+k*y3)*v+y0)/z))}
+  const a=soft(flat,W,H);chairs||=[24,28,32,36,40,44].flatMap(w=>[28,32,36,40,44,48].map(h=>chair(w,h)));let best=0;
+  for(const t of chairs){const n=t.W*t.H;let tm=0,tt=0;for(const v of t.a){tm+=v;tt+=v*v}tm/=n;tt-=n*tm*tm;
+   for(let Y=Math.round(H*.36);Y+t.H<=H;Y+=2)for(let X=2;X+t.W<=W-2;X+=2){let s=0,ss=0,st=0;
+    for(let y=0;y<t.H;y++)for(let x=0,i=(Y+y)*W+X,j=y*t.W;x<t.W;x++,i++,j++){const v=a[i];s+=v;ss+=v*v;st+=v*t.a[j]}
+    const e=ss-s*s/n;if(e>1)best=Math.max(best,(st-s*tm)/Math.sqrt(e*tt))}}
+  return best}
+
+ // Zoekt een blauw bord met een witte P. Twee tekens naast elkaar onder de P (hand met pas, hand met munt) = betaald. Een rolstoel = gehandicaptenplek.
+ // Eerst fel blauw. Lukt dat niet, dan ook valer blauw, door licht op het bord.
  function panel(src){
-  const c=canvas(src,480),w=c.width,h=c.height,d=c.getContext('2d').getImageData(0,0,w,h).data,m=new Uint8Array(w*h);
-  let top=0;for(let i=0;i<m.length;i++)top=Math.max(top,d[i*4+2]);
-  for(let i=0;i<m.length;i++){const r=d[i*4],g=d[i*4+1],b=d[i*4+2];m[i]=b>top*.35&&(b-r)/b>.7&&b>g*1.25?1:0}
+  const c=canvas(src,480),w=c.width,h=c.height,d=c.getContext('2d').getImageData(0,0,w,h).data;let found=null;
+  for(const pale of[.7,.62,.55]){const z=plain(d,w,h,pale);if(z==='paid'||z==='gpk')return z;found||=z}
+  return found}
+ function plain(d,w,h,pale){
+  const m=new Uint8Array(w*h);let top=0;for(let i=0;i<m.length;i++)top=Math.max(top,d[i*4+2]);
+  for(let i=0;i<m.length;i++){const r=d[i*4],g=d[i*4+1],b=d[i*4+2];m[i]=b>top*.35&&(b-r)/b>pale&&b>g*1.25?1:0}
   // Aaneengesloten vlakken met waarde v binnen een kader
   const parts=(a,W,H,v)=>{const s=new Uint8Array(W*H),out=[];for(let i=0;i<a.length;i++){if(a[i]!==v||s[i])continue;
     const p=[i];s[i]=1;let x0=W,x1=0,y0=H,y1=0;for(let n=0;n<p.length;n++){const j=p[n],x=j%W,y=(j-x)/W;if(x<x0)x0=x;if(x>x1)x1=x;if(y<y0)y0=y;if(y>y1)y1=y;
@@ -60,14 +96,16 @@ window.SignReader=(()=>{
    const all=gr.reduce((n,g)=>n+g.n,0),big=gr.filter(g=>g.n>all*.08);
    // Handjes zijn breed; cijfers en letters zijn smal en hoog
    const two=big.length===2&&big.every(g=>g.n>all*.25&&g.u1-g.u0>pw*.35&&g.u1-g.u0>(g.v1-g.v0)*.8);
-   if(two)return'paid';found='p'}
+   if(two)return'paid';found='p';
+   const own=new Set(P.p.map(j=>((j-j%W)/W+b.y0)*w+j%W+b.x0)),q=corners(b.p.map(j=>[j%w,(j-j%w)/w]));
+   if(q&&wheelchair(q,(x,y)=>x>=0&&y>=0&&x<w&&y<h&&m[y*w+x]!==1&&!own.has(y*w+x)?1:0)>LIKE)return'gpk'}
   return found}
 
  // Zekere woorden op het bord. Bij twijfel liever niets dan een verkeerd "gratis".
  function meaning(text){
   const t=text.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9.,:\-\s]/g,' ').replace(/\s+/g,' ');
   const card=/gehandi|invalide|\bgpk\b/.test(t),free=/\bgratis\b/.test(t)&&!/(niet|geen|nooit)\s(\w+\s){0,2}gratis/.test(t);
-  const max=t.match(/max[a-z.]*\s*(\d{1,2})\s*(uur|u\b|min)/);
+  const max=t.match(/max[a-z.]*\s*(\d{1,2})\s*(uur|u\b|h\b|min)/);
   let kind=null;
   if(card&&free)kind='free';
   else if(/betaald|betaal|automaat|parkeerapp|zonecode/.test(t))kind='paid';
