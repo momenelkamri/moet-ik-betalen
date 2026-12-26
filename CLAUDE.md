@@ -22,7 +22,7 @@ Richt je op WCAG 2.2 AA. Knoppen minstens 44 px hoog, alles werkt met toetsenbor
 - `docs/regels/`: parkeerregels als data. `landelijk.json` geldt overal, `<gemeente>.json` gaat daarvoor. `index.json` koppelt de CBS-code aan het bestand. Elke regel verwijst naar een bron, elke bron heeft een controledatum. Na een half jaar (`OUD_NA` in `index.html`) toont de app een waarschuwing. Pas de datum alleen aan als je de bron echt opnieuw hebt gelezen. Alleen `start` en `none` in `landelijk.json` mogen `advies` zijn, zonder bron.
 - `docs/plaats.js`: zoekt de gemeente bij een locatie of naam, helemaal op het apparaat. Locatie nooit versturen of bewaren.
 - `docs/kaart/`: gemeentegrenzen en plaatsnamen. Niet met de hand aanpassen, maar elk jaar opnieuw maken met `node hulp/maak-kaart.mjs <jaar>`.
-- `docs/index.html`: scherm en keuzes (`O`).
+- `docs/index.html`: scherm en keuzes (`O`). `MELDADRES` is het e-mailadres achter de knop "Klopt dit niet?" en `TELCODE` de code van het GoatCounter-account. Leeg betekent uit.
 - `docs/privacy.html`: privacyverklaring. Pas die aan als er iets verandert aan wat de app bewaart of verstuurt. Zet er nooit de naam of het adres van de eigenaar in.
 - `docs/reader.js`: `shape` (rond bord), `panel` (blauw P-bord, met rolstoel of handjes), `words` (tekst lezen), `meaning` (tekst naar regel).
 - `docs/beeld/`: icoon en voorbeeld bij delen. Niet met de hand aanpassen, maar maken met `node hulp/maak-beeld.cjs` (heeft Playwright nodig).
@@ -46,6 +46,4 @@ Elke regel is `[bord, variant, goed, uitkomst]`. Bekende missers zijn kleine of 
 3. Meer gemeenten toevoegen in `docs/regels/`. Let op: op lokaleregelgeving.overheid.nl altijd kijken welke versie nu geldt.
    Arnhem, Groningen en Zwolle: hun websites blokkeren automatisch lezen, dus zelf nalezen. Amstelveen stapt over op een digitale kaart: ingangsdatum nog uitzoeken.
 4. Installeerbaar maken (PWA) en offline laten werken.
-5. `MELDADRES` in `docs/index.html` invullen. Tot dan is de knop "Klopt dit niet?" er niet.
-   `TELCODE` is de code van het GoatCounter-account. Zonder code telt de app niets.
-6. Krijgt de site een eigen domein? Pas dan de `og:`-adressen in `docs/index.html` aan.
+5. Krijgt de site een eigen domein? Pas dan de `og:`-adressen in `docs/index.html` aan.
