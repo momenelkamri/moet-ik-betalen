@@ -106,7 +106,7 @@ const GEMEENTEN=342; // alle gemeenten in kaart/grenzen.json, de test controleer
 const MELDADRES='';
 // Telt bezoeken en fouten bij GoatCounter, zonder cookies. Zonder code telt de app niets.
 // Stuur alleen vaste woorden mee. Nooit een plaats, gemeente, locatie, keuze, foto of foutmelding.
-const TELCODE='';
+const TELCODE='moetikbetalen';
 const TELT=TELCODE&&!navigator.globalPrivacyControl&&!/^(localhost|127\.0\.0\.1)$|\.netlify\.app$/.test(location.hostname);
 const geteld=new Set();
 function tel(naam){if(!TELT||geteld.has(naam))return;geteld.add(naam); // elke fout hooguit één keer per bezoek
