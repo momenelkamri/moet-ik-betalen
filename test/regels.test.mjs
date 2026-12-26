@@ -40,4 +40,10 @@ for (const bestand of gemeenten) test(bestand, () => {
   for (const n of nummers) assert.equal(n, data.telefoon, `${bestand}: ander telefoonnummer in een regel`);
 });
 
+test('aantal gemeenten in de voettekst', () => {
+  const { gemeenten: alle } = JSON.parse(readFileSync(new URL('../kaart/grenzen.json', map), 'utf8'));
+  const html = readFileSync(new URL('../index.html', map), 'utf8');
+  assert.equal(+html.match(/const GEMEENTEN=(\d+)/)[1], alle.length);
+});
+
 test('index.json', () => assert.equal(Object.keys(index).length, gemeenten.length));

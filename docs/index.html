@@ -1,10 +1,26 @@
 <!DOCTYPE html>
 <html lang="nl"><head><meta charset="utf-8">
-<title>Moet ik betalen</title>
-<meta name="claude:search" content="Prototype van een parkeerhulp voor houders van een gehandicaptenparkeerkaart in Harderwijk. Je tikt aan wat je op straat ziet, of maakt of kiest een foto van het bord die op je eigen apparaat wordt gelezen. Je ziet in grote letters of je moet betalen, hoe lang je mag staan en wat je achter de voorruit legt. Blauw en wit als een parkeerbord, met voorleesknop en grotere tekst. Ook: GPK parkeerhulp.">
+<title>Moet ik betalen? Parkeren met een gehandicaptenparkeerkaart</title>
+<meta name="description" content="Heb je een gehandicaptenparkeerkaart? Zie ter plekke in een paar seconden of je moet betalen, hoe lang je mag staan en wat je achter de voorruit legt.">
+<!-- Voorbeeld bij delen. Deze adressen moeten volledig zijn: pas ze aan als de site een eigen domein krijgt. -->
+<meta property="og:type" content="website">
+<meta property="og:locale" content="nl_NL">
+<meta property="og:site_name" content="Moet ik betalen?">
+<meta property="og:title" content="Moet ik betalen? Parkeren met een gehandicaptenparkeerkaart">
+<meta property="og:description" content="Heb je een gehandicaptenparkeerkaart? Zie ter plekke in een paar seconden of je moet betalen, hoe lang je mag staan en wat je achter de voorruit legt.">
+<meta property="og:url" content="https://momenelkamri.github.io/moet-ik-betalen/">
+<meta property="og:image" content="https://momenelkamri.github.io/moet-ik-betalen/beeld/delen.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Moet ik betalen? Parkeerhulp voor mensen met een gehandicaptenparkeerkaart.">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800&display=swap">
+<link rel="icon" href="beeld/icoon.svg" type="image/svg+xml">
+<link rel="icon" href="beeld/icoon-48.png" sizes="48x48" type="image/png">
+<link rel="apple-touch-icon" href="beeld/icoon-180.png">
+<link rel="preload" href="lettertype/overpass.woff2" as="font" type="font/woff2" crossorigin>
 <style>
+@font-face{font-family:Overpass;font-weight:100 900;font-display:swap;src:url(lettertype/overpass.woff2) format("woff2")}
 :root{color-scheme:light dark;--bg:light-dark(#fff,#0c1420);--ink:light-dark(#111820,#f3f6fa);--soft:light-dark(#e9f0fa,#1a2738);--line:light-dark(#5a6b80,#8fa3bb);--blue:#0b4ea2;--link:light-dark(#0b4ea2,#9cc7ff);--sun:#ffd21f}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
@@ -30,6 +46,7 @@ button,.photo{font:600 1.125rem/1.25 Overpass,Arial,sans-serif;min-height:56px;p
 #head{font-size:min(clamp(2rem,9vw,3.25rem),100cqi/(var(--n,1)*.66));font-weight:800;line-height:1.05;margin:0}#why{margin-top:14px}
 #answer ul{margin:18px auto;padding-left:1.3em}#answer li{margin-bottom:6px}
 #say{display:block;background:var(--sun);color:#111;border-color:var(--sun);width:100%;text-align:center}
+#fout{display:block;width:100%;margin-top:12px;text-align:center}#meld{margin-top:14px}#meld a{color:inherit;font-weight:600;display:inline-block;padding:10px 0;overflow-wrap:anywhere}
 .opts{display:grid;gap:10px}
 .opts button span{display:block;font-weight:400;font-size:1rem}
 [aria-pressed=true]{background:var(--blue);color:#fff;border-color:var(--blue)}
@@ -53,7 +70,9 @@ small{font-size:1rem}
 <form id="zoek" role="search" hidden><label for="q">Typ een stad, dorp of gemeente</label><input id="q" type="search" autocomplete="off" autocapitalize="words" spellcheck="false" enterkeyhint="search"><p id="qmsg" role="status"></p><div class="opts" id="qres"></div></form></section>
 <section id="answer"><div aria-live="polite" aria-atomic="true"><p id="place"></p><div class="sign"><div><p id="head">Even laden…</p></div>
 <svg viewBox="0 0 120 150" aria-hidden="true"><rect x="2" y="2" width="116" height="146" rx="10" fill="#fff"/><rect x="7" y="7" width="106" height="136" rx="7" fill="#0b4ea2"/><path d="M45 70V18h18a16 16 0 0 1 0 32H45" fill="none" stroke="#fff" stroke-width="11"/><g fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"><path d="M56 93v20h19l9 18 7-3M56 100h16"/><path d="M48 105a16 16 0 1 0 23 20"/></g><circle cx="56" cy="83" r="5.5" fill="#fff"/></svg></div>
-<p id="why"></p><ul id="todo"></ul><p id="oud" hidden></p></div><button id="say">Lees voor</button><p id="msg" role="status"></p></section>
+<p id="why"></p><ul id="todo"></ul><p id="oud" hidden></p></div><button id="say">Lees voor</button><p id="msg" role="status"></p>
+<button id="fout" aria-expanded="false" aria-controls="meld" hidden>Klopt dit niet?</button>
+<div id="meld" hidden><p>Stuur ons een e-mail. In de mail staat al welke gemeente en welk antwoord je zag. Je ziet de mail eerst zelf en kunt alles aanpassen.</p><p><a id="mail">Open mijn e-mail</a></p><p id="adres"></p></div></section>
 <section><h2>Weet je niet welk bord het is?</h2>
 <div class="opts"><label class="photo">Maak een foto van het bord<input type="file" id="file" accept="image/*" capture="environment"></label>
 <label class="photo">Kies een foto uit je galerij<input type="file" id="galerij" accept="image/*"></label></div>
@@ -65,7 +84,7 @@ small{font-size:1rem}
 <p><b>Staat er dat gehandicapten gratis mogen parkeren?</b></p>
 <div class="row" id="free"><button data-f="ja">Ja</button><button data-f="nee">Nee</button><button data-f="?">Weet ik niet</button></div></section>
 </main>
-<footer><p><b>Dit is een prototype.</b> <span id="known"></span> De app leest je foto op je eigen apparaat. Ook je locatie wordt alleen op je eigen apparaat gebruikt. Je foto en je locatie worden nergens naartoe gestuurd. De app kan zich vergissen, dus kijk altijd zelf naar het bord.</p>
+<footer><p><b>Goed om te weten.</b> <span id="known"></span> De app leest je foto op je eigen apparaat. Ook je locatie wordt alleen op je eigen apparaat gebruikt. Je foto en je locatie worden nergens naartoe gestuurd. De app kan zich vergissen, dus kijk altijd zelf naar het bord.</p>
 <p id="srch"><b>Hier komen de regels vandaan:</b></p><ul id="sources" aria-labelledby="srch"></ul>
 <p>Het bord en de regels van de gemeente gaan altijd voor.<span id="tel"></span></p>
 <p>Gemeentegrenzen: CBS en Kadaster, via PDOK (<a href="https://creativecommons.org/licenses/by/4.0/deed.nl">CC BY 4.0</a>).</p></footer>
@@ -81,6 +100,9 @@ const ONBEKEND={kop:'Dat weten we nog niet',uitleg:'Deze regel hebben we voor {g
 // Geen regel, maar wat er op het bord staat. Alleen nadat iemand "Ja, klopt" zegt.
 const BORD={kop:'Volgens het bord gratis',uitleg:'Op het bord staat dat gehandicapten hier gratis mogen parkeren. Dit hebben we voor {gemeente} niet apart gecontroleerd.',doen:['Kijk of er ook een maximale tijd of andere tijden op het bord staan.','Leg je kaart goed zichtbaar achter de voorruit.','Twijfel je? Bel de gemeente.']};
 // Is een bron langer dan een half jaar niet gecontroleerd, dan zegt het antwoord dat erbij.
+const GEMEENTEN=342; // alle gemeenten in kaart/grenzen.json, de test controleert dit
+// Hier komen meldingen van "Klopt dit niet?" binnen. Iedereen kan dit adres zien. Zonder adres is de knop er niet.
+const MELDADRES='';
 const OUD_NA=183*24*60*60*1000;
 const datum=d=>new Date(d+'T12:00').toLocaleDateString('nl-NL',{day:'numeric',month:'long',year:'numeric'});
 const oud=ids=>{const d=(ids||[]).map(i=>B[i]?.gecontroleerd).filter(Boolean).sort()[0];
@@ -110,7 +132,7 @@ async function kies(code,plaats=''){
   const erbij=[plek&&'Hoort bij de gemeente '+G.naam+'.',code&&!index[code]&&'Je ziet alleen landelijke regels.'].filter(Boolean).join(' ');
   $('place').replaceChildren(...code?[p,erbij]:[]);
   $('tel').textContent=!code?'':' Twijfel je? Bel de gemeente '+G.naam+(G.telefoon?': '+G.telefoon:'')+'.';
-  $('known').textContent='We kennen nu de regels van '+Object.values(index).length+' gemeenten. Voor andere gemeenten zie je alleen landelijke regels.';
+  $('known').textContent='We kennen nu de eigen regels van '+Object.values(index).length+' van de '+GEMEENTEN+' gemeenten. Voor de andere gemeenten zie je alleen landelijke regels.';
   $('sources').replaceChildren(...Object.values({...gem.bronnen,...land.bronnen}).map(b=>{
    const li=document.createElement('li'),a=document.createElement('a');a.href=b.url;a.textContent=b.titel;
    li.append(a,', gecontroleerd op '+datum(b.gecontroleerd));return li}));
@@ -195,6 +217,11 @@ async function read(galerij){const me=++turn;guess=max=null;$('ok').hidden=true;
 $('ok').onclick=e=>{const b=e.target.closest('button');if(!b)return;$('ok').hidden=true;
  if(b.dataset.k==='nee'){tell('Kies hieronder zelf wat je ziet.');$('pick').scrollIntoView();return}
  stop();s.o=guess==='free'?'paid':guess;s.f=guess==='free'?'ja':null;s.max=max;draw();go()};
+$('fout').hidden=!MELDADRES;$('adres').textContent='Opent er niets? Mail dan zelf naar '+MELDADRES+'.';
+$('fout').onclick=()=>{const aan=$('meld').hidden;$('meld').hidden=!aan;$('fout').setAttribute('aria-expanded',aan)};
+// De mail wordt pas gemaakt bij het tikken, zodat altijd het antwoord erin staat dat nu in beeld is.
+$('mail').href='mailto:'+MELDADRES;$('mail').onclick=()=>{const c=cur(),o=O.find(x=>x[0]===s.o),bord={ja:'ja',nee:'nee','?':'weet ik niet'}[s.f];
+ $('mail').href='mailto:'+MELDADRES+'?subject='+encodeURIComponent('Klopt dit niet?'+(G.naam?' '+G.naam:''))+'&body='+encodeURIComponent(['Wat klopt er niet?','','','Dit zag ik in de app:',G.naam&&'Plaats: '+waar(),o&&'Gekozen: '+o[1],bord&&'Gratis volgens het bord: '+bord,'Antwoord: '+c.kop,'Uitleg: '+c.uitleg].filter(x=>x||x==='').join('\r\n'))};
 $('say').onclick=()=>{const no=()=>{$('say').textContent='Lees voor';$('msg').textContent='Voorlezen lukt niet op dit apparaat.'};
  try{if(speechSynthesis.speaking)return stop();const c=cur(),u=new SpeechSynthesisUtterance([$('place').innerText.replace(/\n/g,'. ').replace(/\.$/,''),c.kop,c.uitleg,...c.doen,c.oud].filter(Boolean).map(x=>x.replace(/[.]$/,'')).join('. ').replace(/€ (\d+),(\d\d)/g,'$1 euro $2').replace(/€ (\d+)/g,'$1 euro'));
  u.lang='nl-NL';u.rate=.95;const v=speechSynthesis.getVoices().find(v=>/^nl/i.test(v.lang));if(v)u.voice=v;

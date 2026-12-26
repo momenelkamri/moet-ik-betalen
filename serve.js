@@ -3,7 +3,7 @@
 const http = require('http'), fs = require('fs'), path = require('path');
 const TYPES = {
   '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.json': 'application/json; charset=utf-8', '.txt': 'text/plain; charset=utf-8',
-  '.webp': 'image/webp', '.jpg': 'image/jpeg', '.gz': 'application/octet-stream',
+  '.webp': 'image/webp', '.png': 'image/png', '.svg': 'image/svg+xml', '.woff2': 'font/woff2', '.jpg': 'image/jpeg', '.gz': 'application/octet-stream',
 };
 http.createServer((req, res) => {
   let url;
