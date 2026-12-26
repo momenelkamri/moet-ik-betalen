@@ -18,6 +18,8 @@ Open daarna http://localhost:4173.
 
 De app leest je foto op je eigen apparaat en stuurt de foto nergens naartoe. Ook je locatie wordt alleen op je apparaat gebruikt: de gemeentegrenzen zitten in de app. De app onthoudt alleen welke plaats of gemeente je als laatste koos of zag. Ook het lettertype zit in de app.
 
+De app telt bezoeken en fouten met [GoatCounter](https://www.goatcounter.com), zonder cookies. Er gaan alleen vaste woorden mee, zoals `fout-foto-lezen`, en nooit een plaats, locatie of foto. Staat in de browser "Global Privacy Control" aan, dan telt de app niet.
+
 ## Mappen
 
 | Map of bestand | Inhoud |

@@ -5,7 +5,7 @@ Toegankelijke parkeerhulp voor houders van een gehandicaptenparkeerkaart (GPK) i
 ## Vaste regels
 
 - **Kosten:** maximaal € 50 per jaar in totaal. Geen betaalde AI of betaalde dienst toevoegen zonder akkoord van de eigenaar.
-- **Privacy:** foto's blijven op het apparaat. Geen tracking, geen accounts.
+- **Privacy:** foto's blijven op het apparaat. Geen tracking van personen, geen cookies, geen accounts. Alleen anoniem tellen met GoatCounter (akkoord van de eigenaar, 26 december 2026): bezoeken en vaste foutnamen via `tel()`. Stuur nooit een plaats, gemeente, locatie, keuze of foto mee.
 - **Regels hebben een bron:** elke parkeerregel krijgt een officiële bron (gemeente, Rijksoverheid, wet) en een controledatum. Verzin nooit een regel. Is iets onzeker, laat de app dat dan zeggen.
 - **Liever "weet ik niet" dan fout:** na een foto vraagt de app altijd "Klopt dat?" voordat het antwoord komt.
 - **Taal:** korte, eenvoudige Nederlandse zinnen.
@@ -46,4 +46,5 @@ Elke regel is `[bord, variant, goed, uitkomst]`. Bekende missers zijn kleine of 
    Arnhem, Groningen en Zwolle: hun websites blokkeren automatisch lezen, dus zelf nalezen. Amstelveen stapt over op een digitale kaart: ingangsdatum nog uitzoeken.
 4. Installeerbaar maken (PWA) en offline laten werken.
 5. `MELDADRES` in `docs/index.html` invullen. Tot dan is de knop "Klopt dit niet?" er niet.
+   `TELCODE` is de code van het GoatCounter-account. Zonder code telt de app niets.
 6. Krijgt de site een eigen domein? Pas dan de `og:`-adressen in `docs/index.html` aan.
