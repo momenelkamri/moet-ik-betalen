@@ -62,9 +62,12 @@ window.SignReader=(()=>{
 
  // Zoekt een blauw bord met een witte P. Twee tekens naast elkaar onder de P (hand met pas, hand met munt) = betaald. Een rolstoel = gehandicaptenplek.
  // Eerst fel blauw. Lukt dat niet, dan ook valer blauw, door licht op het bord. Daarna ook donker blauw: in de avond is het bord veel donkerder dan de lucht of een lamp.
+ // Niets gevonden? Dan nog eens op een grotere foto: het bord kan klein in beeld staan.
  function panel(src){
-  const c=canvas(src,480),w=c.width,h=c.height,d=c.getContext('2d').getImageData(0,0,w,h).data;let found=null;
-  for(const dark of[.35,.18])for(const pale of[.7,.62,.55]){const z=plain(d,w,h,pale,dark);if(z==='paid'||z==='gpk')return z;found||=z}
+  let found=null,last=0;
+  for(const max of[480,960]){const c=canvas(src,max),w=c.width,h=c.height;if(w===last)break;last=w;const d=c.getContext('2d').getImageData(0,0,w,h).data;
+   for(const dark of[.35,.18])for(const pale of[.7,.62,.55]){const z=plain(d,w,h,pale,dark);if(z==='paid'||z==='gpk')return z;found||=z}
+   if(found)break}
   return found}
  function plain(d,w,h,pale,dark){
   const m=new Uint8Array(w*h);let top=0;for(let i=0;i<m.length;i++)top=Math.max(top,d[i*4+2]);
