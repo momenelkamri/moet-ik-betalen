@@ -3,3 +3,5 @@ docs/lib/** -text
 *.gz binary
 *.jpg binary
 *.webp binary
+*.png binary
+*.woff2 binary

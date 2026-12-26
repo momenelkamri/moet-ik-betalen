@@ -24,6 +24,7 @@ Richt je op WCAG 2.2 AA. Knoppen minstens 44 px hoog, alles werkt met toetsenbor
 - `docs/kaart/`: gemeentegrenzen en plaatsnamen. Niet met de hand aanpassen, maar elk jaar opnieuw maken met `node hulp/maak-kaart.mjs <jaar>`.
 - `docs/index.html`: scherm en keuzes (`O`).
 - `docs/reader.js`: `shape` (rond bord), `panel` (blauw P-bord, met rolstoel of handjes), `words` (tekst lezen), `meaning` (tekst naar regel).
+- `docs/beeld/`: icoon en voorbeeld bij delen. Niet met de hand aanpassen, maar maken met `node hulp/maak-beeld.cjs` (heeft Playwright nodig).
 - `docs/lib/`: Tesseract.js 7.0.0. Niet met de hand aanpassen.
 
 ## Testen
@@ -44,4 +45,5 @@ Elke regel is `[bord, variant, goed, uitkomst]`. Bekende missers zijn kleine of 
 3. Meer gemeenten toevoegen in `docs/regels/`. Let op: op lokaleregelgeving.overheid.nl altijd kijken welke versie nu geldt.
    Arnhem, Groningen en Zwolle: hun websites blokkeren automatisch lezen, dus zelf nalezen. Amstelveen stapt over op een digitale kaart: ingangsdatum nog uitzoeken.
 4. Installeerbaar maken (PWA) en offline laten werken.
-5. Lettertype zelf meeleveren in plaats van via Google Fonts.
+5. `MELDADRES` in `docs/index.html` invullen. Tot dan is de knop "Klopt dit niet?" er niet.
+6. Krijgt de site een eigen domein? Pas dan de `og:`-adressen in `docs/index.html` aan.

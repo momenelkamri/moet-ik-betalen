@@ -2,7 +2,7 @@
 
 Een toegankelijke parkeerhulp voor mensen met een gehandicaptenparkeerkaart. Je tikt aan wat je op straat ziet, of maakt een foto van het bord. Je kunt ook een foto uit je galerij kiezen. Daarna zie je in grote letters of je moet betalen, hoe lang je mag staan en wat je achter de voorruit legt.
 
-**Dit is een prototype.** Het kent de regels van de gemeenten in `docs/regels/`. Voor andere gemeenten toont het alleen landelijke regels. Het kan zich vergissen. Het bord en de regels van de gemeente gaan altijd voor.
+De app kent de eigen regels van de gemeenten in `docs/regels/`. Voor andere gemeenten toont de app alleen landelijke regels. De app kan zich vergissen. Het bord en de regels van de gemeente gaan altijd voor.
 
 ## Bekijken op je computer
 
@@ -16,7 +16,7 @@ Open daarna http://localhost:4173.
 
 ## Privacy
 
-De app leest je foto op je eigen apparaat en stuurt de foto nergens naartoe. Ook je locatie wordt alleen op je apparaat gebruikt: de gemeentegrenzen zitten in de app. De app onthoudt alleen welke plaats of gemeente je als laatste koos of zag. Het lettertype wordt wel geladen bij Google Fonts.
+De app leest je foto op je eigen apparaat en stuurt de foto nergens naartoe. Ook je locatie wordt alleen op je apparaat gebruikt: de gemeentegrenzen zitten in de app. De app onthoudt alleen welke plaats of gemeente je als laatste koos of zag. Ook het lettertype zit in de app.
 
 ## Mappen
 
@@ -29,6 +29,8 @@ De app leest je foto op je eigen apparaat en stuurt de foto nergens naartoe. Ook
 | `docs/kaart/` | Gemeentegrenzen en plaatsnamen |
 | `hulp/` | Script dat `docs/kaart/` maakt |
 | `docs/reader.js` | Herkent borden aan vorm en tekst |
+| `docs/lettertype/` | Lettertype Overpass |
+| `docs/beeld/` | Icoon en voorbeeld bij delen. Maken met `node hulp/maak-beeld.cjs` |
 | `docs/lib/` | Software van anderen voor het lezen van tekst |
 | `test/` | Controle van de regels en proef met nagemaakte borden |
 
@@ -36,4 +38,5 @@ De app leest je foto op je eigen apparaat en stuurt de foto nergens naartoe. Ook
 
 - Gemeentegrenzen: CBS en Kadaster, via [PDOK](https://www.pdok.nl), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.nl), vereenvoudigd en afgerond. Plaatsnamen: Kadaster (BAG), via PDOK.
 - [Tesseract.js](https://github.com/naptha/tesseract.js) 7.0.0 en tesseract.js-core 7.0.0, Apache 2.0. Zie `docs/lib/LICENSE-tesseract.txt`.
+- Lettertype [Overpass](https://github.com/RedHatOfficial/Overpass), SIL Open Font License 1.1, uit `@fontsource-variable/overpass` 6.0.0. Zie `docs/lettertype/LICENSE-overpass.txt`.
 - `@tesseract.js-data/nld` 1.0.0, Nederlandse taaldata, MIT volgens het pakket.
