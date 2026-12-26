@@ -23,7 +23,7 @@ Richt je op WCAG 2.2 AA. Knoppen minstens 44 px hoog, alles werkt met toetsenbor
 - `docs/plaats.js`: zoekt de gemeente bij een locatie of naam, helemaal op het apparaat. Locatie nooit versturen of bewaren.
 - `docs/kaart/`: gemeentegrenzen en plaatsnamen. Niet met de hand aanpassen, maar elk jaar opnieuw maken met `node hulp/maak-kaart.mjs <jaar>`.
 - `docs/index.html`: scherm en keuzes (`O`).
-- `docs/reader.js`: `shape` (rond bord), `panel` (blauw P-bord), `words` (tekst lezen), `meaning` (tekst naar regel).
+- `docs/reader.js`: `shape` (rond bord), `panel` (blauw P-bord, met rolstoel of handjes), `words` (tekst lezen), `meaning` (tekst naar regel).
 - `docs/lib/`: Tesseract.js 7.0.0. Niet met de hand aanpassen.
 
 ## Testen
