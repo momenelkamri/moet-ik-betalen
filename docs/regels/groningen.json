@@ -1,0 +1,51 @@
+{
+  "code": "GM0014",
+  "naam": "Groningen",
+  "telefoon": "14 050",
+  "bronnen": {
+    "verordening": {
+      "titel": "Verordening parkeerbelastingen Groningen 2027, artikel 9a",
+      "url": "https://lokaleregelgeving.overheid.nl/CVDR769944",
+      "gecontroleerd": "2026-12-26"
+    }
+  },
+  "regels": {
+    "start": {
+      "kop": "De eerste 3 uur niet",
+      "uitleg": "Met je kaart en je parkeerschijf parkeer je in Groningen maximaal 3 uur gratis op een betaalde plek. Tik hieronder aan wat je ziet.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "Leg ook je parkeerschijf neer, met je aankomsttijd."
+      ],
+      "bronnen": [
+        "verordening"
+      ]
+    },
+    "gpk": {
+      "kop": "De eerste 3 uur niet",
+      "uitleg": "Moet je hier normaal betalen? Dan is het met je kaart en je parkeerschijf maximaal 3 uur gratis.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "Leg ook je parkeerschijf neer, met je aankomsttijd.",
+        "Staat er een kenteken onder het bord? Dan is de plek van iemand anders.",
+        "Is er een slagboom, of sta je in een garage? Kijk dan bij de ingang of je moet betalen."
+      ],
+      "bronnen": [
+        "verordening"
+      ]
+    },
+    "paid": {
+      "kop": "De eerste 3 uur niet",
+      "uitleg": "Met je kaart en je parkeerschijf parkeer je hier maximaal 3 uur gratis.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "Leg ook je parkeerschijf neer, met je aankomsttijd.",
+        "Blijf je langer dan 3 uur? Dan moet je betalen.",
+        "Is er een slagboom, of sta je in een garage? Kijk dan bij de ingang of je moet betalen."
+      ],
+      "bronnen": [
+        "verordening"
+      ]
+    }
+  }
+}

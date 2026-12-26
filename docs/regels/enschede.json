@@ -1,0 +1,56 @@
+{
+  "code": "GM0153",
+  "naam": "Enschede",
+  "telefoon": "14 053",
+  "bronnen": {
+    "verordening": {
+      "titel": "Verordening parkeerbelastingen Enschede 2027, artikel 4 en 5",
+      "url": "https://lokaleregelgeving.overheid.nl/CVDR771295",
+      "gecontroleerd": "2026-12-26"
+    },
+    "kaart": {
+      "titel": "Gemeente Enschede: gehandicaptenparkeerkaart",
+      "url": "https://www.enschede.nl/gehandicaptenparkeerkaart",
+      "gecontroleerd": "2026-12-26"
+    }
+  },
+  "regels": {
+    "start": {
+      "kop": "Nee, niet op straat",
+      "uitleg": "Met je kaart parkeer je in Enschede gratis op straat. In een garage of op een parkeerterrein betaal je wel. Tik hieronder aan wat je ziet.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit."
+      ],
+      "bronnen": [
+        "verordening",
+        "kaart"
+      ]
+    },
+    "gpk": {
+      "kop": "Nee, niet op straat",
+      "uitleg": "Op een algemene gehandicaptenplek op straat parkeer je gratis.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "Staat er een maximale tijd op het bord? Leg dan ook je parkeerschijf neer.",
+        "Staat er een kenteken onder het bord? Dan is de plek van iemand anders.",
+        "In een parkeergarage of op een parkeerterrein betaal je gewoon."
+      ],
+      "bronnen": [
+        "verordening",
+        "kaart"
+      ]
+    },
+    "paid": {
+      "kop": "Nee, niet op straat",
+      "uitleg": "Met je kaart parkeer je gratis op een betaalde plek op straat.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "In een parkeergarage of op een parkeerterrein betaal je gewoon."
+      ],
+      "bronnen": [
+        "verordening",
+        "kaart"
+      ]
+    }
+  }
+}

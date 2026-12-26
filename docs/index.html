@@ -128,11 +128,15 @@ const get=async n=>{const r=await fetch('regels/'+n+'.json');if(!r.ok)throw Erro
 const KEUZE_GELDIG=10*60*1000;
 for(const i of['opts','free','ok'])$(i).addEventListener('click',()=>{s.t=Date.now()});
 // Toont de regels van een gemeente (code zoals GM0363), met de gekozen plaats erbij. Of zonder code alleen de landelijke regels.
+// Een gemeente met "vanaf" in index.json telt pas mee vanaf die dag. Tot dan zie je de landelijke regels.
+const vandaag=()=>{const d=new Date();return [d.getFullYear(),d.getMonth()+1,d.getDate()].map(n=>String(n).padStart(2,'0')).join('-')};
+const geldig=lijst=>Object.fromEntries(Object.entries(lijst).filter(([,x])=>!x.vanaf||x.vanaf<=vandaag()).map(([c,x])=>[c,x.bestand||x]));
 async function kies(code,plaats=''){
  const mijn=++keuze;stop();if(!(Date.now()-s.t<KEUZE_GELDIG))s.o=s.f=null;
  try{
-  const [land,index,naam]=await Promise.all([get('landelijk'),get('index'),code&&Plaats.naamVan(code)]);
+  const [land,lijst,naam]=await Promise.all([get('landelijk'),get('index'),code&&Plaats.naamVan(code)]);
   if(code&&!naam)code=null;
+  const index=geldig(lijst),later=lijst[code]?.vanaf;
   const gem=index[code]?await get(index[code]):{naam:naam||'',bronnen:{},regels:{}};
   if(mijn!==keuze)return;
   G=gem;B={...land.bronnen,...gem.bronnen};R={...land.regels,...gem.regels};if(!code)R.start=WAAR.start;
@@ -140,7 +144,7 @@ async function kies(code,plaats=''){
   plek=code&&plaats&&plaats!==G.naam?plaats:'';
   s.g=code||null;try{for(const [k,v] of [['gemeente',code],['plaats',plek]])v?localStorage[k]=v:localStorage.removeItem(k)}catch{}
   const p=document.createElement('b');past(p,plek||(G.naam&&'Gemeente '+G.naam));
-  const erbij=[plek&&'Hoort bij de gemeente '+G.naam+'.',code&&!index[code]&&'Je ziet alleen landelijke regels.'].filter(Boolean).join(' ');
+  const erbij=[plek&&'Hoort bij de gemeente '+G.naam+'.',code&&!index[code]&&'Je ziet alleen landelijke regels.'+(later?' De regels van deze gemeente staan hier vanaf '+datum(later)+'.':'')].filter(Boolean).join(' ');
   $('place').replaceChildren(...code?[p,erbij]:[]);
   $('tel').textContent=!code?'':' Twijfel je? Bel de gemeente '+G.naam+(G.telefoon?': '+G.telefoon:'')+'.';
   $('known').textContent='We kennen nu de eigen regels van '+Object.values(index).length+' van de '+GEMEENTEN+' gemeenten. Voor de andere gemeenten zie je alleen landelijke regels.';

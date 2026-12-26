@@ -1,0 +1,75 @@
+{
+  "code": "GM0307",
+  "naam": "Amersfoort",
+  "telefoon": "14 033",
+  "bronnen": {
+    "verordening": {
+      "titel": "Verordening parkeerbelastingen Amersfoort 2027, artikel 11",
+      "url": "https://lokaleregelgeving.overheid.nl/CVDR774507",
+      "gecontroleerd": "2026-12-26"
+    },
+    "aanwijzing": {
+      "titel": "Aanwijzingsbesluit betaald- en vergunningparkeren Amersfoort 2027, artikel 5",
+      "url": "https://lokaleregelgeving.overheid.nl/CVDR763791",
+      "gecontroleerd": "2026-12-26"
+    },
+    "website": {
+      "titel": "Gemeente Amersfoort: digitale gehandicaptenparkeerkaart",
+      "url": "https://www.amersfoort.nl/digitale-gehandicaptenparkeerkaart",
+      "gecontroleerd": "2026-12-26"
+    }
+  },
+  "regels": {
+    "start": {
+      "kop": "Dat hangt af van je plek",
+      "uitleg": "Op een gehandicaptenplek op straat is je kaart genoeg. Op een gewone betaalde plek sta je alleen gratis als je bent aangemeld in de app ParkerenPlus. Tik hieronder aan wat je ziet.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit."
+      ],
+      "bronnen": [
+        "verordening",
+        "website"
+      ]
+    },
+    "gpk": {
+      "kop": "Nee, niet op straat",
+      "uitleg": "Op een algemene gehandicaptenplek op straat is je kaart genoeg. Aanmelden is niet nodig.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "Staat er een maximale tijd op het bord? Leg dan ook je parkeerschijf neer.",
+        "Staat er een kenteken onder het bord? Dan is de plek van iemand anders.",
+        "In een parkeergarage betaal je gewoon."
+      ],
+      "bronnen": [
+        "verordening",
+        "website"
+      ]
+    },
+    "paid": {
+      "kop": "Alleen gratis met de app",
+      "uitleg": "Je papieren kaart is hier niet genoeg. Je staat alleen gratis als je bent aangemeld in de app ParkerenPlus.",
+      "doen": [
+        "Meld je aan in ParkerenPlus. Dat doe je met DigiD.",
+        "Heb je een passagierskaart? Start dan elke keer een parkeeractie in de app.",
+        "Lukt aanmelden niet? Betaal dan gewoon.",
+        "In een parkeergarage betaal je altijd."
+      ],
+      "bronnen": [
+        "verordening",
+        "aanwijzing",
+        "website"
+      ]
+    },
+    "permit": {
+      "kop": "Alleen met de app",
+      "uitleg": "Met alleen je kaart mag je hier niet staan. Ben je aangemeld in de app ParkerenPlus, dan mag het wel.",
+      "doen": [
+        "Meld je aan in ParkerenPlus. Dat doe je met DigiD.",
+        "Lukt dat niet? Zoek een andere plek."
+      ],
+      "bronnen": [
+        "website"
+      ]
+    }
+  }
+}

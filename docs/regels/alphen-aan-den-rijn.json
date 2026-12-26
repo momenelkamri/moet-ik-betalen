@@ -1,0 +1,65 @@
+{
+  "code": "GM0484",
+  "naam": "Alphen aan den Rijn",
+  "telefoon": "14 0172",
+  "bronnen": {
+    "verordening": {
+      "titel": "Verordening parkeerbelastingen Alphen aan den Rijn 2027, artikel 9",
+      "url": "https://lokaleregelgeving.overheid.nl/CVDR773001",
+      "gecontroleerd": "2026-12-26"
+    },
+    "kaart": {
+      "titel": "Gemeente Alphen aan den Rijn: gehandicaptenparkeerkaart",
+      "url": "https://www.alphenaandenrijn.nl/Zorg_en_ondersteuning/Hulp_bij_vervoer/Gehandicaptenparkeerkaart",
+      "gecontroleerd": "2026-12-26"
+    },
+    "app": {
+      "titel": "ParkerenPlus: veelgestelde vragen",
+      "url": "https://parkerenplus.nl/veelgestelde-vragen/",
+      "gecontroleerd": "2026-12-26"
+    }
+  },
+  "regels": {
+    "start": {
+      "kop": "Dat hangt af van je plek",
+      "uitleg": "Op een gehandicaptenplek op straat betaal je niet. Op een gewone betaalde plek is het alleen gratis als je je kenteken eerst aanmeldt. Tik hieronder aan wat je ziet.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit."
+      ],
+      "bronnen": [
+        "verordening",
+        "kaart"
+      ]
+    },
+    "gpk": {
+      "kop": "Nee, niet op straat",
+      "uitleg": "Op een algemene gehandicaptenplek op straat parkeer je in Alphen aan den Rijn gratis.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "Staat er een maximale tijd op het bord? Leg dan ook je parkeerschijf neer.",
+        "Staat er een kenteken onder het bord? Dan is de plek van iemand anders.",
+        "Is er een slagboom? Dan betaal je het gewone tarief."
+      ],
+      "bronnen": [
+        "verordening",
+        "kaart"
+      ]
+    },
+    "paid": {
+      "kop": "Gratis, na aanmelden",
+      "uitleg": "Meld je kenteken aan met de app ParkerenPlus. Dan parkeer je gratis. Alleen je kaart neerleggen is niet genoeg.",
+      "doen": [
+        "Meld je kenteken aan zodra je parkeert.",
+        "Geen app? Bel het loket van ParkerenPlus. Het nummer staat op hun website.",
+        "Niet aangemeld? Dan moet je betalen.",
+        "Is er een slagboom? Dan betaal je het gewone tarief.",
+        "Sta je op een gehandicaptenplek? Kies die dan hieronder."
+      ],
+      "bronnen": [
+        "verordening",
+        "kaart",
+        "app"
+      ]
+    }
+  }
+}

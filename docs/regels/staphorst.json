@@ -1,0 +1,55 @@
+{
+  "code": "GM0180",
+  "naam": "Staphorst",
+  "telefoon": "0522 46 74 00",
+  "bronnen": {
+    "nota": {
+      "titel": "Gemeente Staphorst: Nota lokale heffingen 2021, paragraaf 5.6",
+      "url": "https://lokaleregelgeving.overheid.nl/CVDR701060",
+      "gecontroleerd": "2026-12-26"
+    },
+    "parkeren": {
+      "titel": "Gemeente Staphorst: parkeren in de blauwe zone",
+      "url": "https://www.staphorst.nl/parkeren-in-de-blauwe-zone",
+      "gecontroleerd": "2026-12-26"
+    }
+  },
+  "regels": {
+    "start": {
+      "kop": "Nee, parkeren is gratis",
+      "uitleg": "In Staphorst is er geen betaald parkeren op straat. Er kunnen wel blauwe zones zijn. Tik hieronder aan wat je ziet.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit."
+      ],
+      "bronnen": [
+        "nota",
+        "parkeren"
+      ]
+    },
+    "gpk": {
+      "kop": "Nee, gratis",
+      "uitleg": "In Staphorst is er geen betaald parkeren op straat.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "Staat er een maximale tijd op het bord? Leg dan ook je parkeerschijf neer.",
+        "Staat er een kenteken onder het bord? Dan is de plek van iemand anders."
+      ],
+      "bronnen": [
+        "nota",
+        "parkeren"
+      ]
+    },
+    "paid": {
+      "kop": "Kijk goed op de automaat",
+      "uitleg": "De gemeente Staphorst heeft geen betaald parkeren op straat. Staat er toch een automaat? Dan is het terrein waarschijnlijk van iemand anders.",
+      "doen": [
+        "Lees op de automaat of het bord wat je moet doen.",
+        "Leg je kaart goed zichtbaar achter de voorruit."
+      ],
+      "bronnen": [
+        "nota",
+        "parkeren"
+      ]
+    }
+  }
+}

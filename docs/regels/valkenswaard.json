@@ -1,0 +1,68 @@
+{
+  "code": "GM0858",
+  "naam": "Valkenswaard",
+  "telefoon": "040 208 34 44",
+  "bronnen": {
+    "verordening": {
+      "titel": "Gemeente Valkenswaard: verordening parkeerbelastingen 2027",
+      "url": "https://lokaleregelgeving.overheid.nl/CVDR772510",
+      "gecontroleerd": "2026-12-26"
+    },
+    "kaart": {
+      "titel": "Gemeente Valkenswaard: gehandicaptenparkeerkaart",
+      "url": "https://www.valkenswaard.nl/gehandicaptenparkeerkaart",
+      "gecontroleerd": "2026-12-26"
+    }
+  },
+  "regels": {
+    "start": {
+      "kop": "Nee, niet op straat",
+      "uitleg": "Met je kaart parkeer je in Valkenswaard gratis op straat. Tik hieronder aan wat je ziet.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "In een garage of achter een slagboom kan dit anders zijn. Kijk daar bij de ingang."
+      ],
+      "bronnen": [
+        "verordening",
+        "kaart"
+      ]
+    },
+    "gpk": {
+      "kop": "Nee, niet op straat",
+      "uitleg": "Op een algemene gehandicaptenplek op straat parkeer je in Valkenswaard gratis.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "Staat er een maximale tijd op het bord? Leg dan ook je parkeerschijf neer.",
+        "Staat er een kenteken onder het bord? Dan is de plek van iemand anders.",
+        "In een garage of achter een slagboom kan dit anders zijn. Kijk daar bij de ingang."
+      ],
+      "bronnen": [
+        "verordening",
+        "kaart"
+      ]
+    },
+    "paid": {
+      "kop": "Nee, gratis met je kaart",
+      "uitleg": "In Valkenswaard hoef je op een betaalde plek op straat niet te betalen als je kaart zichtbaar in de auto ligt.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "In een garage of achter een slagboom kan dit anders zijn. Kijk daar bij de ingang."
+      ],
+      "bronnen": [
+        "verordening",
+        "kaart"
+      ]
+    },
+    "permit": {
+      "kop": "Hier niet parkeren",
+      "uitleg": "In Valkenswaard mag je met je kaart niet op plekken voor vergunninghouders staan.",
+      "doen": [
+        "Zoek een andere plek.",
+        "Op een betaalde plek in dit gebied mag je wel gratis staan."
+      ],
+      "bronnen": [
+        "kaart"
+      ]
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "code": "GM0402",
+  "naam": "Hilversum",
+  "telefoon": "14 035",
+  "bronnen": {
+    "verordening": {
+      "titel": "Verordening parkeerbelastingen Hilversum 2027, artikel 3",
+      "url": "https://lokaleregelgeving.overheid.nl/CVDR771808",
+      "gecontroleerd": "2026-12-26"
+    },
+    "digitaal": {
+      "titel": "Gemeente Hilversum: invoering digitale gehandicaptenparkeerkaart",
+      "url": "https://hilversum.nl/parkeren/invoering-digitale-gehandicaptenparkeerkaart-gpk",
+      "gecontroleerd": "2026-12-26"
+    }
+  },
+  "regels": {
+    "start": {
+      "kop": "Dat hangt af van je plek",
+      "uitleg": "Op een gehandicaptenplek is je kaart genoeg. Op een betaalde plek is het gratis als je je kenteken aanmeldt. Tik hieronder aan wat je ziet.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit."
+      ],
+      "bronnen": [
+        "verordening",
+        "digitaal"
+      ]
+    },
+    "gpk": {
+      "kop": "Nee, niet op straat",
+      "uitleg": "Op een algemene gehandicaptenplek op straat is je papieren kaart genoeg.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "Staat er een maximale tijd op het bord? Leg dan ook je parkeerschijf neer.",
+        "Staat er een kenteken onder het bord? Dan is de plek van iemand anders.",
+        "In een parkeergarage betaal je gewoon."
+      ],
+      "bronnen": [
+        "verordening",
+        "digitaal"
+      ]
+    },
+    "paid": {
+      "kop": "Gratis, maar eerst aanmelden",
+      "uitleg": "Alleen je papieren kaart is hier niet genoeg. Meld je kenteken aan in de app ParkerenPlus. Dan sta je gratis, zo lang je wilt.",
+      "doen": [
+        "Meld je kenteken aan in ParkerenPlus als je aankomt.",
+        "Gebruik je die app niet? Betaal dan het gewone tarief.",
+        "In een parkeergarage betaal je gewoon."
+      ],
+      "bronnen": [
+        "verordening",
+        "digitaal"
+      ]
+    }
+  }
+}

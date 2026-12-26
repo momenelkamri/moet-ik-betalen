@@ -1,0 +1,57 @@
+{
+  "code": "GM1991",
+  "naam": "Maashorst",
+  "telefoon": "0413 28 19 11",
+  "bronnen": {
+    "verordening": {
+      "titel": "Gemeente Maashorst: verordening parkeerbelastingen 2027",
+      "url": "https://lokaleregelgeving.overheid.nl/CVDR772716",
+      "gecontroleerd": "2026-12-26"
+    },
+    "betaald": {
+      "titel": "Gemeente Maashorst: betaald parkeren",
+      "url": "https://www.gemeentemaashorst.nl/inwoners/parkeren-en-vervoer/betaald-parkeren/",
+      "gecontroleerd": "2026-12-26"
+    }
+  },
+  "regels": {
+    "start": {
+      "kop": "Nee, niet op straat",
+      "uitleg": "Met je kaart parkeer je in Maashorst gratis op straat. Tik hieronder aan wat je ziet.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "In parkeergarage Promenade in Uden betaal je gewoon."
+      ],
+      "bronnen": [
+        "verordening",
+        "betaald"
+      ]
+    },
+    "gpk": {
+      "kop": "Nee, niet op straat",
+      "uitleg": "Op een algemene gehandicaptenplek op straat parkeer je in Maashorst gratis.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "Staat er een maximale tijd op het bord? Leg dan ook je parkeerschijf neer.",
+        "Staat er een kenteken onder het bord? Dan is de plek van iemand anders.",
+        "In parkeergarage Promenade in Uden betaal je gewoon."
+      ],
+      "bronnen": [
+        "verordening",
+        "betaald"
+      ]
+    },
+    "paid": {
+      "kop": "Nee, gratis met je kaart",
+      "uitleg": "In Maashorst hoef je op een betaalde plek op straat niet te betalen als je kaart zichtbaar in de auto ligt.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "In parkeergarage Promenade in Uden betaal je gewoon."
+      ],
+      "bronnen": [
+        "verordening",
+        "betaald"
+      ]
+    }
+  }
+}

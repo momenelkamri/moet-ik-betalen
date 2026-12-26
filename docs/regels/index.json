@@ -15,5 +15,171 @@
   "GM0150": "deventer",
   "GM0983": "venlo",
   "GM0917": "heerlen",
-  "GM0394": "haarlemmermeer"
+  "GM0394": "haarlemmermeer",
+  "GM0202": {
+    "bestand": "arnhem",
+    "vanaf": "2027-01-01"
+  },
+  "GM0216": {
+    "bestand": "culemborg",
+    "vanaf": "2027-01-01"
+  },
+  "GM0221": {
+    "bestand": "doesburg",
+    "vanaf": "2027-01-01"
+  },
+  "GM0222": "doetinchem",
+  "GM0228": {
+    "bestand": "ede",
+    "vanaf": "2027-01-01"
+  },
+  "GM0262": "lochem",
+  "GM0267": {
+    "bestand": "nijkerk",
+    "vanaf": "2027-01-01"
+  },
+  "GM0281": {
+    "bestand": "tiel",
+    "vanaf": "2027-01-01"
+  },
+  "GM1960": {
+    "bestand": "west-betuwe",
+    "vanaf": "2027-01-01"
+  },
+  "GM0297": "zaltbommel",
+  "GM0299": {
+    "bestand": "zevenaar",
+    "vanaf": "2027-01-01"
+  },
+  "GM0014": {
+    "bestand": "groningen",
+    "vanaf": "2027-01-01"
+  },
+  "GM0072": {
+    "bestand": "harlingen",
+    "vanaf": "2027-01-01"
+  },
+  "GM0074": "heerenveen",
+  "GM1970": {
+    "bestand": "noardeast-fryslan",
+    "vanaf": "2027-01-01"
+  },
+  "GM0090": {
+    "bestand": "smallingerland",
+    "vanaf": "2027-01-01"
+  },
+  "GM1949": {
+    "bestand": "waadhoeke",
+    "vanaf": "2027-01-01"
+  },
+  "GM0119": "meppel",
+  "GM0794": "helmond",
+  "GM1674": {
+    "bestand": "roosendaal",
+    "vanaf": "2027-01-01"
+  },
+  "GM1991": "maashorst",
+  "GM0858": "valkenswaard",
+  "GM0861": {
+    "bestand": "veldhoven",
+    "vanaf": "2027-01-01"
+  },
+  "GM0777": "etten-leur",
+  "GM0373": {
+    "bestand": "bergen-nh",
+    "vanaf": "2027-01-01"
+  },
+  "GM0375": "beverwijk",
+  "GM0377": "bloemendaal",
+  "GM1942": "gooise-meren",
+  "GM0397": "heemstede",
+  "GM0402": "hilversum",
+  "GM0437": {
+    "bestand": "ouder-amstel",
+    "vanaf": "2027-01-01"
+  },
+  "GM0448": {
+    "bestand": "texel",
+    "vanaf": "2027-01-01"
+  },
+  "GM0453": {
+    "bestand": "velsen",
+    "vanaf": "2027-01-01"
+  },
+  "GM0171": "noordoostpolder",
+  "GM0141": {
+    "bestand": "almelo",
+    "vanaf": "2027-01-01"
+  },
+  "GM0153": "enschede",
+  "GM0160": "hardenberg",
+  "GM0166": "kampen",
+  "GM0173": {
+    "bestand": "oldenzaal",
+    "vanaf": "2027-01-01"
+  },
+  "GM0180": "staphorst",
+  "GM0193": {
+    "bestand": "zwolle",
+    "vanaf": "2027-01-01"
+  },
+  "GM0307": "amersfoort",
+  "GM0353": "ijsselstein",
+  "GM0340": "rhenen",
+  "GM0736": {
+    "bestand": "de-ronde-venen",
+    "vanaf": "2027-01-01"
+  },
+  "GM1904": {
+    "bestand": "stichtse-vecht",
+    "vanaf": "2027-01-01"
+  },
+  "GM0345": "veenendaal",
+  "GM0632": {
+    "bestand": "woerden",
+    "vanaf": "2027-01-01"
+  },
+  "GM0355": "zeist",
+  "GM0677": {
+    "bestand": "hulst",
+    "vanaf": "2027-01-01"
+  },
+  "GM1695": "noord-beveland",
+  "GM0717": {
+    "bestand": "veere",
+    "vanaf": "2027-01-01"
+  },
+  "GM0718": "vlissingen",
+  "GM0928": {
+    "bestand": "kerkrade",
+    "vanaf": "2027-01-01"
+  },
+  "GM0957": "roermond",
+  "GM1883": {
+    "bestand": "sittard-geleen",
+    "vanaf": "2027-01-01"
+  },
+  "GM0994": {
+    "bestand": "valkenburg-aan-de-geul",
+    "vanaf": "2027-01-01"
+  },
+  "GM0484": "alphen-aan-den-rijn",
+  "GM1901": {
+    "bestand": "bodegraven-reeuwijk",
+    "vanaf": "2027-01-01"
+  },
+  "GM0513": "gouda",
+  "GM1930": "nissewaard",
+  "GM0597": "ridderkerk",
+  "GM0603": "rijswijk",
+  "GM1525": {
+    "bestand": "teylingen",
+    "vanaf": "2027-01-01"
+  },
+  "GM0622": "vlaardingen",
+  "GM1992": {
+    "bestand": "voorne-aan-zee",
+    "vanaf": "2027-01-01"
+  },
+  "GM0637": "zoetermeer"
 }

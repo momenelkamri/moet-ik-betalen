@@ -1,0 +1,50 @@
+{
+  "code": "GM0281",
+  "naam": "Tiel",
+  "telefoon": "0344 637 111",
+  "bronnen": {
+    "verordening": {
+      "titel": "Verordening parkeerbelastingen Tiel 2027, artikel 7",
+      "url": "https://lokaleregelgeving.overheid.nl/CVDR775505",
+      "gecontroleerd": "2026-12-26"
+    }
+  },
+  "regels": {
+    "start": {
+      "kop": "Nee, meestal niet",
+      "uitleg": "Met je kaart parkeer je in Tiel gratis op betaalde plekken op straat. Tik hieronder aan wat je ziet.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit."
+      ],
+      "bronnen": [
+        "verordening"
+      ]
+    },
+    "gpk": {
+      "kop": "Nee, niet op straat",
+      "uitleg": "Met je kaart parkeer je in Tiel gratis op straat, ook waar anderen betalen.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "Staat er een maximale tijd op het bord? Leg dan ook je parkeerschijf neer.",
+        "Staat er een kenteken onder het bord? Dan is de plek van iemand anders.",
+        "Registreert een camera je kenteken bij de ingang van een terrein of garage? Dan betaal je wel.",
+        "Is er een slagboom? Kijk dan bij de ingang of je moet betalen."
+      ],
+      "bronnen": [
+        "verordening"
+      ]
+    },
+    "paid": {
+      "kop": "Nee, niet op straat",
+      "uitleg": "Met je kaart parkeer je gratis op betaalde plekken op straat.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "Registreert een camera je kenteken bij de ingang van een terrein of garage? Dan betaal je wel.",
+        "Is er een slagboom? Kijk dan bij de ingang of je moet betalen."
+      ],
+      "bronnen": [
+        "verordening"
+      ]
+    }
+  }
+}

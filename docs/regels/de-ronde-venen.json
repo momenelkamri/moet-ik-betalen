@@ -1,0 +1,54 @@
+{
+  "code": "GM0736",
+  "naam": "De Ronde Venen",
+  "telefoon": "0297 29 16 16",
+  "bronnen": {
+    "verordening": {
+      "titel": "Verordening parkeerbelastingen De Ronde Venen 2027, artikel 4",
+      "url": "https://lokaleregelgeving.overheid.nl/CVDR773776",
+      "gecontroleerd": "2026-12-26"
+    },
+    "vragen": {
+      "titel": "Gemeente De Ronde Venen: veelgestelde vragen over parkeren",
+      "url": "https://www.derondevenen.nl/Wonen_en_leven/Parkeren_verkeer_en_vervoer/Veelgestelde_vragen_over_parkeren_verkeer_en_vervoer",
+      "gecontroleerd": "2026-12-26"
+    }
+  },
+  "regels": {
+    "start": {
+      "kop": "Meestal niet",
+      "uitleg": "Je betaalt alleen op parkeerterrein Achterbos in Vinkeveen. Daar betaal je ook met je kaart. Tik hieronder aan wat je ziet.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit."
+      ],
+      "bronnen": [
+        "verordening"
+      ]
+    },
+    "gpk": {
+      "kop": "Nee, behalve op Achterbos",
+      "uitleg": "Alleen op parkeerterrein Achterbos in Vinkeveen moet je betalen. De regels maken daar geen uitzondering voor je kaart.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "Staat er een maximale tijd op het bord? Leg dan ook je parkeerschijf neer.",
+        "Staat er een kenteken onder het bord? Dan is de plek van iemand anders."
+      ],
+      "bronnen": [
+        "verordening",
+        "vragen"
+      ]
+    },
+    "paid": {
+      "kop": "Ja, betalen",
+      "uitleg": "Op parkeerterrein Achterbos in Vinkeveen betaal je, ook met je kaart. Dat geldt het hele jaar.",
+      "doen": [
+        "Betaal bij de automaat.",
+        "Van maart tot november kost het € 4 per uur, en nooit meer dan € 12,50 per dag.",
+        "Van november tot maart kost het € 3 per uur, en nooit meer dan € 7,50 per dag."
+      ],
+      "bronnen": [
+        "verordening"
+      ]
+    }
+  }
+}

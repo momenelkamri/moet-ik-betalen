@@ -12,6 +12,11 @@
       "titel": "Gemeente Breda: gehandicaptenparkeerkaart",
       "url": "https://www.breda.nl/gehandicaptenparkeerkaart",
       "gecontroleerd": "2026-12-26"
+    },
+    "verordening": {
+      "titel": "Verordening parkeerbelastingen Breda 2027",
+      "url": "https://lokaleregelgeving.overheid.nl/CVDR774918",
+      "gecontroleerd": "2026-12-26"
     }
   },
   "regels": {
@@ -36,7 +41,8 @@
       ],
       "bronnen": [
         "kaart",
-        "bezoek"
+        "bezoek",
+        "verordening"
       ]
     },
     "paid": {
@@ -47,7 +53,8 @@
         "Betaal bij de automaat of met een parkeerapp."
       ],
       "bronnen": [
-        "bezoek"
+        "bezoek",
+        "verordening"
       ]
     }
   }

@@ -1,0 +1,48 @@
+{
+  "code": "GM0994",
+  "naam": "Valkenburg aan de Geul",
+  "telefoon": "14 043",
+  "bronnen": {
+    "verordening": {
+      "titel": "Parkeerbelastingverordening Valkenburg aan de Geul 2027, artikel 5",
+      "url": "https://lokaleregelgeving.overheid.nl/CVDR769595",
+      "gecontroleerd": "2026-12-26"
+    }
+  },
+  "regels": {
+    "start": {
+      "kop": "Nee, niet op straat",
+      "uitleg": "Met je kaart parkeer je in Valkenburg aan de Geul gratis op straat. Tik hieronder aan wat je ziet.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit."
+      ],
+      "bronnen": [
+        "verordening"
+      ]
+    },
+    "gpk": {
+      "kop": "Nee, niet op straat",
+      "uitleg": "Met je kaart parkeer je in Valkenburg aan de Geul gratis op straat.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "Staat er een maximale tijd op het bord? Leg dan ook je parkeerschijf neer.",
+        "Staat er een kenteken onder het bord? Dan is de plek van iemand anders.",
+        "Achter een slagboom betaal je gewoon."
+      ],
+      "bronnen": [
+        "verordening"
+      ]
+    },
+    "paid": {
+      "kop": "Nee, niet op straat",
+      "uitleg": "Met je kaart parkeer je gratis op een betaalde plek op straat.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "Achter een slagboom betaal je gewoon."
+      ],
+      "bronnen": [
+        "verordening"
+      ]
+    }
+  }
+}

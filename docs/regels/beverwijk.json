@@ -1,0 +1,54 @@
+{
+  "code": "GM0375",
+  "naam": "Beverwijk",
+  "telefoon": "0251 256 256",
+  "bronnen": {
+    "verordening": {
+      "titel": "Verordening parkeerbelastingen Beverwijk 2027, artikel 8",
+      "url": "https://lokaleregelgeving.overheid.nl/CVDR770684",
+      "gecontroleerd": "2026-12-26"
+    },
+    "kaart": {
+      "titel": "Gemeente Beverwijk: parkeren voor gehandicapten",
+      "url": "https://www.beverwijk.nl/parkeren-voor-gehandicapten",
+      "gecontroleerd": "2026-12-26"
+    }
+  },
+  "regels": {
+    "start": {
+      "kop": "Nee, gratis met je kaart",
+      "uitleg": "Met je kaart betaal je in Beverwijk niet waar betaald parkeren geldt. Tik hieronder aan wat je ziet.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit."
+      ],
+      "bronnen": [
+        "verordening",
+        "kaart"
+      ]
+    },
+    "gpk": {
+      "kop": "Nee, gratis met je kaart",
+      "uitleg": "Met je kaart betaal je hier niet.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "Staat er een maximale tijd op het bord? Leg dan ook je parkeerschijf neer.",
+        "Staat er een kenteken onder het bord? Dan is de plek van iemand anders."
+      ],
+      "bronnen": [
+        "verordening",
+        "kaart"
+      ]
+    },
+    "paid": {
+      "kop": "Nee, gratis met je kaart",
+      "uitleg": "Met je kaart betaal je niet op een betaalde plek.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit."
+      ],
+      "bronnen": [
+        "verordening",
+        "kaart"
+      ]
+    }
+  }
+}

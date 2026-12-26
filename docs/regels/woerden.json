@@ -1,0 +1,64 @@
+{
+  "code": "GM0632",
+  "naam": "Woerden",
+  "telefoon": "14 0348",
+  "bronnen": {
+    "verordening": {
+      "titel": "Verordening parkeerbelastingen Woerden 2027, artikel 9",
+      "url": "https://lokaleregelgeving.overheid.nl/CVDR772824",
+      "gecontroleerd": "2026-12-26"
+    },
+    "website": {
+      "titel": "Gemeente Woerden: gehandicaptenparkeerkaart",
+      "url": "https://www.woerden.nl/Verkeer/Parkeren/Gehandicaptenparkeerkaart",
+      "gecontroleerd": "2026-12-26"
+    },
+    "parkeerservice": {
+      "titel": "ParkeerService Woerden: gehandicaptenparkeerkaart",
+      "url": "https://woerden.parkeerservice.nl/straatparkeren/gehandicaptenparkeerkaart/",
+      "gecontroleerd": "2026-12-26"
+    }
+  },
+  "regels": {
+    "start": {
+      "kop": "Dat hangt af van je plek",
+      "uitleg": "Op een gehandicaptenplek op straat sta je met je kaart gratis. Op een gewone betaalde plek betaal je. Tik hieronder aan wat je ziet.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "Leg ook je parkeerschijf neer."
+      ],
+      "bronnen": [
+        "verordening",
+        "website"
+      ]
+    },
+    "gpk": {
+      "kop": "Nee, niet op straat",
+      "uitleg": "Op een algemene gehandicaptenplek op straat sta je met je kaart gratis. In het centrum mag je maximaal 4 uur blijven.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "Leg ook je parkeerschijf neer, met je aankomsttijd.",
+        "Staat er een kenteken onder het bord? Dan is de plek van iemand anders.",
+        "In een parkeergarage betaal je gewoon, ook op een gehandicaptenplek."
+      ],
+      "bronnen": [
+        "verordening",
+        "website",
+        "parkeerservice"
+      ]
+    },
+    "paid": {
+      "kop": "Ja, betalen",
+      "uitleg": "Je papieren kaart is op een gewone betaalde plek niet genoeg.",
+      "doen": [
+        "Sta je op een gehandicaptenplek? Kies die dan hieronder.",
+        "Heb je een digitale kaart? Alleen als je parkeeractie is gestart, hoef je niet te betalen.",
+        "In een parkeergarage betaal je gewoon."
+      ],
+      "bronnen": [
+        "verordening",
+        "website"
+      ]
+    }
+  }
+}

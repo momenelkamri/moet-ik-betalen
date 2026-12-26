@@ -1,0 +1,50 @@
+{
+  "code": "GM0221",
+  "naam": "Doesburg",
+  "telefoon": "0313 481 313",
+  "bronnen": {
+    "verordening": {
+      "titel": "Verordening parkeerbelastingen Doesburg 2027, artikel 4",
+      "url": "https://lokaleregelgeving.overheid.nl/CVDR775445",
+      "gecontroleerd": "2026-12-26"
+    }
+  },
+  "regels": {
+    "start": {
+      "kop": "Dat hangt van de plek af",
+      "uitleg": "Op een gehandicaptenplek sta je de eerste 3 uur gratis. Op een gewone betaalde plek betaal je. Tik hieronder aan wat je ziet.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "Leg ook je parkeerschijf neer, met je aankomsttijd."
+      ],
+      "bronnen": [
+        "verordening"
+      ]
+    },
+    "gpk": {
+      "kop": "Eerste 3 uur gratis",
+      "uitleg": "Moet je in deze straat betalen? Op een gehandicaptenplek zijn de eerste 3 uur gratis.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "Leg ook je parkeerschijf neer, met je aankomsttijd.",
+        "Blijf je langer dan 3 uur? Betaal dan voor de extra tijd.",
+        "Staat er een kenteken onder het bord? Dan is de plek van iemand anders."
+      ],
+      "bronnen": [
+        "verordening"
+      ]
+    },
+    "paid": {
+      "kop": "Ja, hier betaal je",
+      "uitleg": "Op een gewone betaalde plek betaal je in Doesburg ook met je kaart.",
+      "doen": [
+        "Betaal bij de automaat of met een parkeerapp.",
+        "Is er een gehandicaptenplek dichtbij? Daar zijn de eerste 3 uur gratis.",
+        "Leg je kaart goed zichtbaar achter de voorruit."
+      ],
+      "bronnen": [
+        "verordening"
+      ]
+    }
+  }
+}

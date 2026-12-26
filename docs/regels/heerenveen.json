@@ -1,0 +1,56 @@
+{
+  "code": "GM0074",
+  "naam": "Heerenveen",
+  "telefoon": "14 0513",
+  "bronnen": {
+    "verordening": {
+      "titel": "Verordening parkeerbelasting Heerenveen 2027, artikel 4",
+      "url": "https://lokaleregelgeving.overheid.nl/CVDR773108",
+      "gecontroleerd": "2026-12-26"
+    },
+    "kaart": {
+      "titel": "Gemeente Heerenveen: gehandicaptenparkeerkaart",
+      "url": "https://www.heerenveen.nl/zorg-en-uitkeringen/gehandicaptenparkeerkaart/",
+      "gecontroleerd": "2026-12-26"
+    }
+  },
+  "regels": {
+    "start": {
+      "kop": "Nee, niet op straat",
+      "uitleg": "Met je kaart parkeer je in Heerenveen gratis op straat. In de garage Geerts Willigenplein betaal je wel. Tik hieronder aan wat je ziet.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit."
+      ],
+      "bronnen": [
+        "verordening",
+        "kaart"
+      ]
+    },
+    "gpk": {
+      "kop": "Nee, niet op straat",
+      "uitleg": "Met je kaart parkeer je in Heerenveen gratis op straat.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "Staat er een maximale tijd op het bord? Leg dan ook je parkeerschijf neer.",
+        "Staat er een kenteken onder het bord? Dan is de plek van iemand anders.",
+        "In de garage Geerts Willigenplein betaal je gewoon. Kijk bij een andere garage bij de ingang."
+      ],
+      "bronnen": [
+        "verordening",
+        "kaart"
+      ]
+    },
+    "paid": {
+      "kop": "Nee, niet op straat",
+      "uitleg": "Met je kaart parkeer je gratis op een betaalde plek op straat.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "In de garage Geerts Willigenplein betaal je gewoon. Kijk bij een andere garage bij de ingang."
+      ],
+      "bronnen": [
+        "verordening",
+        "kaart"
+      ]
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "code": "GM0794",
+  "naam": "Helmond",
+  "telefoon": "14 0492",
+  "bronnen": {
+    "verordening": {
+      "titel": "Gemeente Helmond: verordening parkeerbelastingen 2027",
+      "url": "https://lokaleregelgeving.overheid.nl/CVDR770765",
+      "gecontroleerd": "2026-12-26"
+    },
+    "kaart": {
+      "titel": "Gemeente Helmond: gehandicaptenparkeerkaart",
+      "url": "https://www.helmond.nl/1/producten/gehandicaptenparkeerkaart-aanvragen",
+      "gecontroleerd": "2026-12-26"
+    }
+  },
+  "regels": {
+    "start": {
+      "kop": "Ja, ook met je kaart",
+      "uitleg": "In Helmond betaal je ook met je kaart. Op een gehandicaptenplek mag je dubbel zo lang staan voor hetzelfde geld. Tik hieronder aan wat je ziet.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit."
+      ],
+      "bronnen": [
+        "verordening",
+        "kaart"
+      ]
+    },
+    "gpk": {
+      "kop": "Ja, maar je mag dubbel zo lang staan",
+      "uitleg": "Is dit een betaalde plek? Dan betaal je het gewone uurtarief en mag je met je kaart dubbel zo lang staan.",
+      "doen": [
+        "Kijk op het bord en bij de automaat of je hier moet betalen.",
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "Staat er een maximale tijd op het bord? Leg dan ook je parkeerschijf neer.",
+        "Staat er een kenteken onder het bord? Dan is de plek van iemand anders.",
+        "In een gemeentelijke parkeergarage in het centrum geldt dit niet. Daar betaal je gewoon."
+      ],
+      "bronnen": [
+        "verordening",
+        "kaart"
+      ]
+    },
+    "paid": {
+      "kop": "Ja, betalen",
+      "uitleg": "Op een gewone betaalde plek betaal je het volle tarief, ook met je kaart.",
+      "doen": [
+        "Sta je op een gehandicaptenplek? Kies die dan hieronder.",
+        "Betaal bij de automaat of met een parkeerapp."
+      ],
+      "bronnen": [
+        "kaart"
+      ]
+    }
+  }
+}

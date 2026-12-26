@@ -1,0 +1,68 @@
+{
+  "code": "GM0622",
+  "naam": "Vlaardingen",
+  "telefoon": "010 248 4000",
+  "bronnen": {
+    "verordening": {
+      "titel": "Verordening parkeerbelastingen Vlaardingen 2027-1, tarieventabel onderdeel 1.4",
+      "url": "https://lokaleregelgeving.overheid.nl/CVDR769833",
+      "gecontroleerd": "2026-12-26"
+    },
+    "besluit": {
+      "titel": "Aanwijzingsbesluit betaald parkeren Vlaardingen 2024-1, artikel 3",
+      "url": "https://lokaleregelgeving.overheid.nl/CVDR716572",
+      "gecontroleerd": "2026-12-26"
+    },
+    "kaart": {
+      "titel": "Gemeente Vlaardingen: gehandicaptenparkeerkaart",
+      "url": "https://www.vlaardingen.nl/Onderwerpen/Verkeer_en_parkeren/Parkeren_voor_gehandicapten/Gehandicaptenparkeerkaart",
+      "gecontroleerd": "2026-12-26"
+    }
+  },
+  "regels": {
+    "start": {
+      "kop": "Eerste 3 uur gratis",
+      "uitleg": "Waar je op straat moet betalen, parkeer je met je kaart de eerste 3 uur gratis. Daarna betaal je. Tik hieronder aan wat je ziet.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "Leg ook je parkeerschijf neer, met je aankomsttijd."
+      ],
+      "bronnen": [
+        "verordening",
+        "besluit",
+        "kaart"
+      ]
+    },
+    "gpk": {
+      "kop": "Eerste 3 uur gratis",
+      "uitleg": "Moet je in deze straat betalen? Dan geldt dat ook op een gehandicaptenplek. Met je kaart zijn de eerste 3 uur gratis.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "Leg ook je parkeerschijf neer, met je aankomsttijd.",
+        "Blijf je langer dan 3 uur? Betaal dan voor de extra tijd.",
+        "Staat er een kenteken onder het bord? Dan is de plek van iemand anders.",
+        "In een parkeergarage betaal je gewoon."
+      ],
+      "bronnen": [
+        "verordening",
+        "besluit",
+        "kaart"
+      ]
+    },
+    "paid": {
+      "kop": "Eerste 3 uur gratis",
+      "uitleg": "Met je kaart parkeer je op straat de eerste 3 uur gratis.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "Leg ook je parkeerschijf neer, met je aankomsttijd.",
+        "Blijf je langer dan 3 uur? Betaal dan voor de extra tijd.",
+        "In een parkeergarage betaal je gewoon."
+      ],
+      "bronnen": [
+        "verordening",
+        "besluit",
+        "kaart"
+      ]
+    }
+  }
+}

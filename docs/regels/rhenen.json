@@ -1,0 +1,77 @@
+{
+  "code": "GM0340",
+  "naam": "Rhenen",
+  "telefoon": "0317 681 681",
+  "bronnen": {
+    "verordening": {
+      "titel": "Verordening parkeerbelastingen Rhenen 2027, artikel 4 en tarieventabel",
+      "url": "https://lokaleregelgeving.overheid.nl/CVDR774572",
+      "gecontroleerd": "2026-12-26"
+    },
+    "website": {
+      "titel": "Gemeente Rhenen: parkeren",
+      "url": "https://www.rhenen.nl/belasting-en-vergunningen/parkeren",
+      "gecontroleerd": "2026-12-26"
+    },
+    "benedenstad": {
+      "titel": "Gemeente Rhenen: vergunningparkeren benedenstad",
+      "url": "https://www.rhenen.nl/belasting-en-vergunningen/vergunningparkeren-benedenstad",
+      "gecontroleerd": "2026-12-26"
+    },
+    "besluit": {
+      "titel": "Uitvoeringsbesluit parkeren benedenstad Rhenen 2022, artikel 10",
+      "url": "https://lokaleregelgeving.overheid.nl/CVDR680633",
+      "gecontroleerd": "2026-12-26"
+    }
+  },
+  "regels": {
+    "start": {
+      "kop": "Nee, parkeren is gratis",
+      "uitleg": "In Rhenen is parkeren op straat gratis. Er kunnen wel blauwe zones zijn. Tik hieronder aan wat je ziet.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit."
+      ],
+      "bronnen": [
+        "website",
+        "verordening"
+      ]
+    },
+    "gpk": {
+      "kop": "Nee, gratis",
+      "uitleg": "In Rhenen is parkeren op straat gratis.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "Staat er een maximale tijd op het bord? Leg dan ook je parkeerschijf neer.",
+        "Staat er een kenteken onder het bord? Dan is de plek van iemand anders."
+      ],
+      "bronnen": [
+        "website",
+        "verordening"
+      ]
+    },
+    "paid": {
+      "kop": "Kijk goed op de automaat",
+      "uitleg": "In Rhenen is parkeren op straat gratis. Staat er toch een automaat? Dan is het terrein waarschijnlijk van iemand anders.",
+      "doen": [
+        "Lees op de automaat of het bord wat je moet doen.",
+        "Leg je kaart goed zichtbaar achter de voorruit."
+      ],
+      "bronnen": [
+        "website",
+        "verordening"
+      ]
+    },
+    "permit": {
+      "kop": "Ja, in de benedenstad",
+      "uitleg": "In de benedenstad van Rhenen telt je kaart als vergunning. Je mag daar op een vergunningplek staan.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "Ben je niet in de benedenstad? Zoek dan een andere plek."
+      ],
+      "bronnen": [
+        "besluit",
+        "benedenstad"
+      ]
+    }
+  }
+}

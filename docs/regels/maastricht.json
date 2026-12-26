@@ -7,6 +7,11 @@
       "titel": "Gemeente Maastricht: parkeren voor gehandicapten",
       "url": "https://www.gemeentemaastricht.nl/parkeren-en-verkeer/parkeren-voor-gehandicapten",
       "gecontroleerd": "2026-12-26"
+    },
+    "verordening": {
+      "titel": "Parkeerverordening Maastricht 2022, versie vanaf 1 januari 2027, artikel 28",
+      "url": "https://lokaleregelgeving.overheid.nl/CVDR670922/18",
+      "gecontroleerd": "2026-12-26"
     }
   },
   "regels": {
@@ -17,7 +22,8 @@
         "Leg je kaart goed zichtbaar achter de voorruit."
       ],
       "bronnen": [
-        "gehandicapten"
+        "gehandicapten",
+        "verordening"
       ]
     },
     "gpk": {
@@ -30,7 +36,8 @@
         "In een parkeergarage geldt je kaart niet."
       ],
       "bronnen": [
-        "gehandicapten"
+        "gehandicapten",
+        "verordening"
       ]
     },
     "paid": {
@@ -43,7 +50,8 @@
         "In een parkeergarage geldt je kaart niet."
       ],
       "bronnen": [
-        "gehandicapten"
+        "gehandicapten",
+        "verordening"
       ]
     },
     "permit": {

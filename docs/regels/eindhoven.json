@@ -7,6 +7,11 @@
       "titel": "Gemeente Eindhoven: gehandicaptenparkeerkaart",
       "url": "https://www.eindhoven.nl/stad-en-wonen/stad/parkeren/gehandicaptenparkeren/gehandicaptenparkeerkaart",
       "gecontroleerd": "2026-12-26"
+    },
+    "verordening": {
+      "titel": "Verordening parkeerbelastingen Eindhoven 2027",
+      "url": "https://lokaleregelgeving.overheid.nl/CVDR769133",
+      "gecontroleerd": "2026-12-26"
     }
   },
   "regels": {
@@ -30,7 +35,8 @@
         "In een parkeergarage of achter een slagboom betaal je gewoon."
       ],
       "bronnen": [
-        "kaart"
+        "kaart",
+        "verordening"
       ]
     },
     "paid": {
@@ -43,7 +49,8 @@
         "In een parkeergarage of achter een slagboom betaal je gewoon."
       ],
       "bronnen": [
-        "kaart"
+        "kaart",
+        "verordening"
       ]
     },
     "permit": {

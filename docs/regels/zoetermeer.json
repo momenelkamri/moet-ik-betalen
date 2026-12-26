@@ -1,0 +1,56 @@
+{
+  "code": "GM0637",
+  "naam": "Zoetermeer",
+  "telefoon": "14 079",
+  "bronnen": {
+    "verordening": {
+      "titel": "Verordening parkeerbelastingen Zoetermeer 2027, artikel 4",
+      "url": "https://lokaleregelgeving.overheid.nl/CVDR774789",
+      "gecontroleerd": "2026-12-26"
+    },
+    "website": {
+      "titel": "Gemeente Zoetermeer: parkeren voor gehandicapten",
+      "url": "https://www.zoetermeer.nl/parkeren-voor-gehandicapten",
+      "gecontroleerd": "2026-12-26"
+    }
+  },
+  "regels": {
+    "start": {
+      "kop": "Nee, niet op straat",
+      "uitleg": "Met je kaart parkeer je in Zoetermeer gratis op straat, ook op een gewone betaalde plek. Tik hieronder aan wat je ziet.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit."
+      ],
+      "bronnen": [
+        "verordening",
+        "website"
+      ]
+    },
+    "gpk": {
+      "kop": "Nee, niet op straat",
+      "uitleg": "Op een algemene gehandicaptenplek op straat parkeer je in Zoetermeer gratis.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "Staat er een maximale tijd op het bord? Leg dan ook je parkeerschijf neer.",
+        "Staat er een kenteken onder het bord? Dan is de plek van iemand anders.",
+        "In een parkeergarage betaal je gewoon."
+      ],
+      "bronnen": [
+        "verordening",
+        "website"
+      ]
+    },
+    "paid": {
+      "kop": "Nee, gratis",
+      "uitleg": "Met je kaart hoef je bij een automaat op straat niet te betalen.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "In een parkeergarage betaal je gewoon."
+      ],
+      "bronnen": [
+        "verordening",
+        "website"
+      ]
+    }
+  }
+}

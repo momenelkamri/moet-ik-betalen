@@ -1,0 +1,56 @@
+{
+  "code": "GM0297",
+  "naam": "Zaltbommel",
+  "telefoon": "14 0418",
+  "bronnen": {
+    "verordening": {
+      "titel": "Verordening parkeerbelastingen Zaltbommel 2027, artikel 10 en 11",
+      "url": "https://lokaleregelgeving.overheid.nl/CVDR774409",
+      "gecontroleerd": "2026-12-26"
+    },
+    "kaart": {
+      "titel": "Gemeente Zaltbommel: gehandicaptenparkeerkaart",
+      "url": "https://www.zaltbommel.nl/inwoner-en-ondernemer/openbare-ruimte-en-verkeer/parkeren/gehandicaptenparkeerkaart",
+      "gecontroleerd": "2026-12-26"
+    }
+  },
+  "regels": {
+    "start": {
+      "kop": "Nee, meestal niet",
+      "uitleg": "Met je kaart parkeer je in Zaltbommel gratis op betaalde plekken op straat. Tik hieronder aan wat je ziet.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit."
+      ],
+      "bronnen": [
+        "verordening",
+        "kaart"
+      ]
+    },
+    "gpk": {
+      "kop": "Nee, niet op straat",
+      "uitleg": "Met je kaart parkeer je in Zaltbommel gratis op straat, ook waar anderen betalen.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "Staat er een maximale tijd op het bord? Leg dan ook je parkeerschijf neer.",
+        "Staat er een kenteken onder het bord? Dan is de plek van iemand anders.",
+        "Is er een slagboom, of sta je in een garage? Kijk dan bij de ingang of je moet betalen."
+      ],
+      "bronnen": [
+        "verordening",
+        "kaart"
+      ]
+    },
+    "paid": {
+      "kop": "Nee, niet op straat",
+      "uitleg": "Met je kaart parkeer je gratis op betaalde plekken op straat.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "Is er een slagboom, of sta je in een garage? Kijk dan bij de ingang of je moet betalen."
+      ],
+      "bronnen": [
+        "verordening",
+        "kaart"
+      ]
+    }
+  }
+}

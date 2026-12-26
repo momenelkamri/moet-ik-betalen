@@ -1,0 +1,50 @@
+{
+  "code": "GM1883",
+  "naam": "Sittard-Geleen",
+  "telefoon": "14 046",
+  "bronnen": {
+    "verordening": {
+      "titel": "Verordening parkeerbelastingen Sittard-Geleen 2027, artikel 11",
+      "url": "https://lokaleregelgeving.overheid.nl/CVDR772960",
+      "gecontroleerd": "2026-12-26"
+    }
+  },
+  "regels": {
+    "start": {
+      "kop": "Dat hangt af van je plek",
+      "uitleg": "Op een gehandicaptenplek op straat parkeer je in Sittard-Geleen maximaal 3 uur gratis. Op een gewone betaalde plek moet je betalen. Tik hieronder aan wat je ziet.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "Leg ook je parkeerschijf neer, met je aankomsttijd."
+      ],
+      "bronnen": [
+        "verordening"
+      ]
+    },
+    "gpk": {
+      "kop": "De eerste 3 uur niet",
+      "uitleg": "Op een algemene gehandicaptenplek op straat parkeer je in Sittard-Geleen maximaal 3 uur gratis.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "Leg ook je parkeerschijf neer, met je aankomsttijd.",
+        "Staat er een kenteken onder het bord? Dan is de plek van iemand anders.",
+        "In een garage of achter een slagboom kan dit anders zijn. Kijk daar bij de ingang."
+      ],
+      "bronnen": [
+        "verordening"
+      ]
+    },
+    "paid": {
+      "kop": "Ja, hier moet je betalen",
+      "uitleg": "In Sittard-Geleen is je kaart niet genoeg op een gewone betaalde plek.",
+      "doen": [
+        "Sta je op een gehandicaptenplek? Kies die dan hieronder.",
+        "Betaal bij de automaat of met een parkeerapp.",
+        "Leg je kaart goed zichtbaar achter de voorruit."
+      ],
+      "bronnen": [
+        "verordening"
+      ]
+    }
+  }
+}

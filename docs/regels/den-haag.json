@@ -12,6 +12,11 @@
       "titel": "Gemeente Den Haag: parkeervergunning voor gehandicapten",
       "url": "https://www.denhaag.nl/nl/parkeren/parkeervergunning-voor-gehandicapten-aanvragen/",
       "gecontroleerd": "2026-12-26"
+    },
+    "verordening": {
+      "titel": "Verordening parkeerregulering en parkeerbelasting Den Haag 2027, artikel 5:3",
+      "url": "https://lokaleregelgeving.overheid.nl/CVDR770135",
+      "gecontroleerd": "2026-12-26"
     }
   },
   "regels": {
@@ -35,7 +40,8 @@
         "In een parkeergarage betaal je gewoon."
       ],
       "bronnen": [
-        "kaart"
+        "kaart",
+        "verordening"
       ]
     },
     "paid": {

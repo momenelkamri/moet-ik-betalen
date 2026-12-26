@@ -1,0 +1,47 @@
+{
+  "code": "GM0171",
+  "naam": "Noordoostpolder",
+  "telefoon": "0527 63 39 11",
+  "bronnen": {
+    "beleid": {
+      "titel": "Parkeerbeleid Noordoostpolder 2025",
+      "url": "https://lokaleregelgeving.overheid.nl/CVDR741698",
+      "gecontroleerd": "2026-12-26"
+    }
+  },
+  "regels": {
+    "start": {
+      "kop": "Nee, parkeren is gratis",
+      "uitleg": "In Noordoostpolder is er geen betaald parkeren op straat. Er kunnen wel blauwe zones zijn. Tik hieronder aan wat je ziet.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit."
+      ],
+      "bronnen": [
+        "beleid"
+      ]
+    },
+    "gpk": {
+      "kop": "Nee, gratis",
+      "uitleg": "In Noordoostpolder is er geen betaald parkeren op straat.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "Staat er een maximale tijd op het bord? Leg dan ook je parkeerschijf neer.",
+        "Staat er een kenteken onder het bord? Dan is de plek van iemand anders."
+      ],
+      "bronnen": [
+        "beleid"
+      ]
+    },
+    "paid": {
+      "kop": "Kijk goed op de automaat",
+      "uitleg": "De gemeente Noordoostpolder heeft geen betaald parkeren op straat. Staat er toch een automaat? Dan is het terrein waarschijnlijk van iemand anders.",
+      "doen": [
+        "Lees op de automaat of het bord wat je moet doen.",
+        "Leg je kaart goed zichtbaar achter de voorruit."
+      ],
+      "bronnen": [
+        "beleid"
+      ]
+    }
+  }
+}

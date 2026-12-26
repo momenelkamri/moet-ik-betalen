@@ -7,6 +7,11 @@
       "titel": "Gemeente Haarlem: parkeerkaart gehandicapten",
       "url": "https://haarlem.nl/parkeerkaart-gehandicapten",
       "gecontroleerd": "2026-12-26"
+    },
+    "verordening": {
+      "titel": "Verordening parkeerbelastingen Haarlem 2027, artikel 3",
+      "url": "https://lokaleregelgeving.overheid.nl/CVDR775111",
+      "gecontroleerd": "2026-12-26"
     }
   },
   "regels": {
@@ -17,7 +22,8 @@
         "Leg je kaart goed zichtbaar achter de voorruit."
       ],
       "bronnen": [
-        "kaart"
+        "kaart",
+        "verordening"
       ]
     },
     "gpk": {
@@ -30,7 +36,8 @@
         "In een parkeergarage betaal je gewoon."
       ],
       "bronnen": [
-        "kaart"
+        "kaart",
+        "verordening"
       ]
     },
     "paid": {
@@ -41,7 +48,8 @@
         "In een parkeergarage betaal je gewoon."
       ],
       "bronnen": [
-        "kaart"
+        "kaart",
+        "verordening"
       ]
     }
   }

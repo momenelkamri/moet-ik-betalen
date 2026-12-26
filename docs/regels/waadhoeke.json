@@ -1,0 +1,48 @@
+{
+  "code": "GM1949",
+  "naam": "Waadhoeke",
+  "telefoon": "0517 380 380",
+  "bronnen": {
+    "verordening": {
+      "titel": "Verordening parkeerbelastingen Waadhoeke 2027, artikel 4",
+      "url": "https://lokaleregelgeving.overheid.nl/CVDR774639",
+      "gecontroleerd": "2026-12-26"
+    }
+  },
+  "regels": {
+    "start": {
+      "kop": "Dat hangt af van de plek",
+      "uitleg": "In Waadhoeke is een algemene gehandicaptenplek gratis met je kaart. Op een gewone betaalde plek geldt dat niet. Tik hieronder aan wat je ziet.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit."
+      ],
+      "bronnen": [
+        "verordening"
+      ]
+    },
+    "gpk": {
+      "kop": "Nee, hier niet",
+      "uitleg": "Een algemene gehandicaptenplek is in Waadhoeke gratis met je kaart.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "Staat er een maximale tijd op het bord? Leg dan ook je parkeerschijf neer.",
+        "Staat er een kenteken onder het bord? Dan is de plek van iemand anders."
+      ],
+      "bronnen": [
+        "verordening"
+      ]
+    },
+    "paid": {
+      "kop": "Betaal voor de zekerheid",
+      "uitleg": "De vrijstelling in Waadhoeke geldt alleen op een algemene gehandicaptenplek, niet op een gewone betaalde plek.",
+      "doen": [
+        "Betaal bij de automaat of met een parkeerapp.",
+        "Of zoek een gehandicaptenplek. Daar is het gratis.",
+        "Leg je kaart goed zichtbaar achter de voorruit."
+      ],
+      "bronnen": [
+        "verordening"
+      ]
+    }
+  }
+}
