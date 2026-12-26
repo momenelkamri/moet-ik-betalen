@@ -1,0 +1,64 @@
+{
+  "code": "GM0160",
+  "naam": "Hardenberg",
+  "telefoon": "14 0523",
+  "bronnen": {
+    "verordening": {
+      "titel": "Verordening parkeerbelastingen Hardenberg 2027, artikel 8",
+      "url": "https://lokaleregelgeving.overheid.nl/CVDR771321",
+      "gecontroleerd": "2026-12-26"
+    },
+    "kaart": {
+      "titel": "Gemeente Hardenberg: parkeerkaart voor gehandicapten",
+      "url": "https://www.hardenberg.nl/parkeren/vergunningen-of-abonnementen/parkeerkaart-gehandicapten",
+      "gecontroleerd": "2026-12-26"
+    },
+    "betaald": {
+      "titel": "Gemeente Hardenberg: betaald parkeren",
+      "url": "https://www.hardenberg.nl/parkeren/hardenberg/betaald",
+      "gecontroleerd": "2026-12-26"
+    }
+  },
+  "regels": {
+    "start": {
+      "kop": "Ja, in het centrum",
+      "uitleg": "In en rond het centrum van Hardenberg betaal je ook met je kaart. Dat geldt ook op een gehandicaptenplek. Tik hieronder aan wat je ziet.",
+      "doen": [
+        "Kijk op het bord of de automaat wanneer je moet betalen.",
+        "Leg je kaart goed zichtbaar achter de voorruit."
+      ],
+      "bronnen": [
+        "verordening",
+        "kaart",
+        "betaald"
+      ]
+    },
+    "gpk": {
+      "kop": "Ja, bij betaald parkeren",
+      "uitleg": "Geldt hier betaald parkeren? Dan betaal je ook op een gehandicaptenplek.",
+      "doen": [
+        "Kijk op het bord of de automaat wanneer je moet betalen.",
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "Staat er een kenteken onder het bord? Dan is de plek van iemand anders."
+      ],
+      "bronnen": [
+        "verordening",
+        "kaart",
+        "betaald"
+      ]
+    },
+    "paid": {
+      "kop": "Ja, betalen",
+      "uitleg": "Met je kaart betaal je hier gewoon.",
+      "doen": [
+        "Kijk op de automaat wanneer je moet betalen.",
+        "Leg je kaart goed zichtbaar achter de voorruit."
+      ],
+      "bronnen": [
+        "verordening",
+        "kaart",
+        "betaald"
+      ]
+    }
+  }
+}

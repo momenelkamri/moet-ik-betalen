@@ -1,0 +1,55 @@
+{
+  "code": "GM0355",
+  "naam": "Zeist",
+  "telefoon": "14 030",
+  "bronnen": {
+    "verordening": {
+      "titel": "Verordening parkeerbelastingen Zeist 2027, artikel 5",
+      "url": "https://lokaleregelgeving.overheid.nl/CVDR775287",
+      "gecontroleerd": "2026-12-26"
+    },
+    "website": {
+      "titel": "Gemeente Zeist: parkeervergunning voor gehandicapten",
+      "url": "https://www.zeist.nl/parkeren-verkeer-en-vervoer/parkeren/parkeervergunning-voor-gehandicapten",
+      "gecontroleerd": "2026-12-26"
+    }
+  },
+  "regels": {
+    "start": {
+      "kop": "Nee, gratis met je kaart",
+      "uitleg": "Met je kaart hoef je op straat niet te betalen. Tik hieronder aan wat je ziet.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit."
+      ],
+      "bronnen": [
+        "verordening",
+        "website"
+      ]
+    },
+    "gpk": {
+      "kop": "Nee, gratis",
+      "uitleg": "Met je kaart sta je op straat gratis.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "Staat er een maximale tijd op het bord? Leg dan ook je parkeerschijf neer.",
+        "Staat er een kenteken onder het bord? Dan is de plek van iemand anders."
+      ],
+      "bronnen": [
+        "verordening",
+        "website"
+      ]
+    },
+    "paid": {
+      "kop": "Nee, gratis met je kaart",
+      "uitleg": "Op een betaalde plek op straat hoef je met je kaart niet te betalen.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "Sta je in een parkeergarage? Kijk dan bij de ingang wat daar geldt."
+      ],
+      "bronnen": [
+        "verordening",
+        "website"
+      ]
+    }
+  }
+}

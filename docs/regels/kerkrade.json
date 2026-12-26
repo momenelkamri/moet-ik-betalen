@@ -1,0 +1,51 @@
+{
+  "code": "GM0928",
+  "naam": "Kerkrade",
+  "telefoon": "14 045",
+  "bronnen": {
+    "verordening": {
+      "titel": "Verordening parkeerbelastingen Kerkrade 2027, tarieventabel",
+      "url": "https://lokaleregelgeving.overheid.nl/CVDR774356",
+      "gecontroleerd": "2026-12-26"
+    }
+  },
+  "regels": {
+    "start": {
+      "kop": "De eerste 3 uur niet",
+      "uitleg": "Met je kaart en je parkeerschijf parkeer je in Kerkrade maximaal 3 uur gratis op straat. Betaal je pas bij vertrek? Dan is het niet gratis. Tik hieronder aan wat je ziet.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "Leg ook je parkeerschijf neer, met je aankomsttijd."
+      ],
+      "bronnen": [
+        "verordening"
+      ]
+    },
+    "gpk": {
+      "kop": "De eerste 3 uur niet",
+      "uitleg": "Met je kaart en je parkeerschijf parkeer je hier maximaal 3 uur gratis.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "Leg ook je parkeerschijf neer, met je aankomsttijd.",
+        "Staat er een kenteken onder het bord? Dan is de plek van iemand anders.",
+        "Betaal je hier pas bij vertrek? Dan betaal je ook met je kaart."
+      ],
+      "bronnen": [
+        "verordening"
+      ]
+    },
+    "paid": {
+      "kop": "De eerste 3 uur niet",
+      "uitleg": "Met je kaart en je parkeerschijf parkeer je hier maximaal 3 uur gratis.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "Leg ook je parkeerschijf neer, met je aankomsttijd.",
+        "Blijf je langer dan 3 uur? Dan moet je betalen.",
+        "Betaal je hier pas bij vertrek? Dan betaal je ook met je kaart."
+      ],
+      "bronnen": [
+        "verordening"
+      ]
+    }
+  }
+}

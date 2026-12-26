@@ -1,0 +1,55 @@
+{
+  "code": "GM0597",
+  "naam": "Ridderkerk",
+  "telefoon": "0180 451 234",
+  "bronnen": {
+    "verordening": {
+      "titel": "Verordening parkeerbelasting Ridderkerk 2027",
+      "url": "https://lokaleregelgeving.overheid.nl/CVDR773820",
+      "gecontroleerd": "2026-12-26"
+    },
+    "kaart": {
+      "titel": "Gemeente Ridderkerk: gehandicaptenparkeerkaart",
+      "url": "https://www.ridderkerk.nl/direct-regelen/ondersteuning-werk-en-inkomen/hulp-bewegen-vervoer/gehandicaptenparkeerkaart/",
+      "gecontroleerd": "2026-12-26"
+    }
+  },
+  "regels": {
+    "start": {
+      "kop": "Ja, waar een automaat staat",
+      "uitleg": "Waar betaald parkeren geldt, betaal je in Ridderkerk ook met je kaart. Tik hieronder aan wat je ziet.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit."
+      ],
+      "bronnen": [
+        "verordening",
+        "kaart"
+      ]
+    },
+    "gpk": {
+      "kop": "Ja, als je hier moet betalen",
+      "uitleg": "Geldt in deze straat betaald parkeren? Dan moet je ook met je kaart betalen. We vonden geen uitzondering voor een gehandicaptenplek.",
+      "doen": [
+        "Kijk op het bord en bij de automaat.",
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "Staat er een kenteken onder het bord? Dan is de plek van iemand anders."
+      ],
+      "bronnen": [
+        "verordening",
+        "kaart"
+      ]
+    },
+    "paid": {
+      "kop": "Ja, betalen",
+      "uitleg": "Waar betaald parkeren geldt, betaal je ook met je kaart.",
+      "doen": [
+        "Houd je aan de maximale tijd die op de automaat staat.",
+        "Leg je kaart goed zichtbaar achter de voorruit."
+      ],
+      "bronnen": [
+        "verordening",
+        "kaart"
+      ]
+    }
+  }
+}

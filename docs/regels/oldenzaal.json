@@ -1,0 +1,64 @@
+{
+  "code": "GM0173",
+  "naam": "Oldenzaal",
+  "telefoon": "0541 58 81 11",
+  "bronnen": {
+    "verordening": {
+      "titel": "Verordening parkeerbelastingen Oldenzaal 2027",
+      "url": "https://lokaleregelgeving.overheid.nl/CVDR773230",
+      "gecontroleerd": "2026-12-26"
+    },
+    "parkeerverordening": {
+      "titel": "Parkeerverordening Oldenzaal 2025, artikel 3.6",
+      "url": "https://lokaleregelgeving.overheid.nl/CVDR740097",
+      "gecontroleerd": "2026-12-26"
+    }
+  },
+  "regels": {
+    "start": {
+      "kop": "Nee, gratis",
+      "uitleg": "Met je kaart parkeer je in Oldenzaal gratis op betaalde plekken. Tik hieronder aan wat je ziet.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit."
+      ],
+      "bronnen": [
+        "verordening",
+        "parkeerverordening"
+      ]
+    },
+    "gpk": {
+      "kop": "Nee, gratis",
+      "uitleg": "Met je kaart parkeer je in Oldenzaal gratis.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "Staat er een maximale tijd op het bord? Leg dan ook je parkeerschijf neer.",
+        "Staat er een kenteken onder het bord? Dan is de plek van iemand anders."
+      ],
+      "bronnen": [
+        "verordening"
+      ]
+    },
+    "paid": {
+      "kop": "Nee, gratis",
+      "uitleg": "Met je kaart parkeer je gratis op een betaalde plek.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "Is de plek alleen voor vergunninghouders? Dan mag je er niet staan."
+      ],
+      "bronnen": [
+        "verordening",
+        "parkeerverordening"
+      ]
+    },
+    "permit": {
+      "kop": "Hier niet parkeren",
+      "uitleg": "Deze plek is voor vergunninghouders. In Oldenzaal is je kaart daar niet genoeg.",
+      "doen": [
+        "Zoek een andere plek. Op een betaalde plek sta je gratis."
+      ],
+      "bronnen": [
+        "parkeerverordening"
+      ]
+    }
+  }
+}

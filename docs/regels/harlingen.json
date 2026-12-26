@@ -1,0 +1,75 @@
+{
+  "code": "GM0072",
+  "naam": "Harlingen",
+  "telefoon": "0517 492 222",
+  "bronnen": {
+    "verordening": {
+      "titel": "Verordening Parkeerbelastingen Harlingen 2027, artikel 4",
+      "url": "https://lokaleregelgeving.overheid.nl/CVDR771743",
+      "gecontroleerd": "2026-12-26"
+    },
+    "kaart": {
+      "titel": "Gemeente Harlingen: gehandicaptenparkeerkaart",
+      "url": "https://www.harlingen.nl/gehandicaptenparkeerkaart",
+      "gecontroleerd": "2026-12-26"
+    },
+    "rvv": {
+      "titel": "Verkeersregels (RVV 1990), artikel 25 en 85",
+      "url": "https://wetten.overheid.nl/BWBR0004825/",
+      "gecontroleerd": "2026-12-25"
+    }
+  },
+  "regels": {
+    "start": {
+      "kop": "Ja, ook met je kaart",
+      "uitleg": "Sinds 1 januari 2027 betaal je in Harlingen in het gebied met betaald parkeren, ook met je kaart. Daarbuiten is parkeren gratis. Tik hieronder aan wat je ziet.",
+      "doen": [
+        "Kijk op het bord of bij de automaat of je moet betalen.",
+        "Leg je kaart goed zichtbaar achter de voorruit."
+      ],
+      "bronnen": [
+        "verordening",
+        "kaart"
+      ]
+    },
+    "gpk": {
+      "kop": "Ja, in het betaalde gebied",
+      "uitleg": "Staat deze plek in het gebied met betaald parkeren? Dan betaal je, ook met je kaart. Daarbuiten is de plek gratis.",
+      "doen": [
+        "Kijk op het bord en bij de automaat of je moet betalen.",
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "Staat er een maximale tijd op het bord? Leg dan ook je parkeerschijf neer.",
+        "Staat er een kenteken onder het bord? Dan is de plek van iemand anders."
+      ],
+      "bronnen": [
+        "verordening",
+        "kaart"
+      ]
+    },
+    "paid": {
+      "kop": "Ja, je moet betalen",
+      "uitleg": "In Harlingen betaal je ook met je kaart.",
+      "doen": [
+        "Betaal bij de automaat of met een parkeerapp.",
+        "Leg je kaart goed zichtbaar achter de voorruit."
+      ],
+      "bronnen": [
+        "verordening",
+        "kaart"
+      ]
+    },
+    "blue": {
+      "kop": "Zo lang je wilt",
+      "uitleg": "In een blauwe zone geldt voor jou geen tijdslimiet. De gemeente Harlingen vraagt wel om een parkeerschijf.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "Leg ook je parkeerschijf neer, met je aankomsttijd.",
+        "Staat er ook een betaalautomaat? Kies dan \"Gewone betaalde plek\"."
+      ],
+      "bronnen": [
+        "rvv",
+        "kaart"
+      ]
+    }
+  }
+}

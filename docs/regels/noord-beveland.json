@@ -1,0 +1,56 @@
+{
+  "code": "GM1695",
+  "naam": "Noord-Beveland",
+  "telefoon": "0113 239 100",
+  "bronnen": {
+    "verordening": {
+      "titel": "Verordening parkeerbelastingen Veerse Meergebied II 2027, artikel 3",
+      "url": "https://lokaleregelgeving.overheid.nl/CVDR774885",
+      "gecontroleerd": "2026-12-26"
+    },
+    "bevelanden": {
+      "titel": "GR de Bevelanden: vragen over de gehandicaptenparkeerkaart",
+      "url": "https://www.grdebevelanden.nl/veel-gestelde-vragen-gehandicaptenparkeerkaart",
+      "gecontroleerd": "2026-12-26"
+    }
+  },
+  "regels": {
+    "start": {
+      "kop": "Nee, niet op straat",
+      "uitleg": "Met je kaart parkeer je in Noord-Beveland gratis op straat. Tik hieronder aan wat je ziet.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit."
+      ],
+      "bronnen": [
+        "verordening",
+        "bevelanden"
+      ]
+    },
+    "gpk": {
+      "kop": "Nee, niet op straat",
+      "uitleg": "Met je kaart parkeer je in Noord-Beveland gratis op straat.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "Staat er een maximale tijd op het bord? Leg dan ook je parkeerschijf neer.",
+        "Staat er een kenteken onder het bord? Dan is de plek van iemand anders.",
+        "In een garage of achter een slagboom kan dit anders zijn. Kijk daar bij de ingang."
+      ],
+      "bronnen": [
+        "verordening",
+        "bevelanden"
+      ]
+    },
+    "paid": {
+      "kop": "Nee, niet op straat",
+      "uitleg": "Met je kaart parkeer je gratis op een betaalde plek op straat.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "In een garage of achter een slagboom kan dit anders zijn. Kijk daar bij de ingang."
+      ],
+      "bronnen": [
+        "verordening",
+        "bevelanden"
+      ]
+    }
+  }
+}

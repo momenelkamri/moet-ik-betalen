@@ -1,0 +1,70 @@
+{
+  "code": "GM0345",
+  "naam": "Veenendaal",
+  "telefoon": "0318 538 538",
+  "bronnen": {
+    "verordening": {
+      "titel": "Verordening parkeerbelastingen Veenendaal (versie 2027), artikel 4",
+      "url": "https://lokaleregelgeving.overheid.nl/CVDR604947",
+      "gecontroleerd": "2026-12-26"
+    },
+    "website": {
+      "titel": "Gemeente Veenendaal: regels voor parkeren met een gehandicaptenparkeerkaart",
+      "url": "https://www.veenendaal.nl/parkeren-en-vervoer/parkeren-voor-gehandicapten/gehandicapten-parkeerapp",
+      "gecontroleerd": "2026-12-26"
+    },
+    "parkeren": {
+      "titel": "Parkeerverordening Veenendaal, artikel 9",
+      "url": "https://lokaleregelgeving.overheid.nl/CVDR604945",
+      "gecontroleerd": "2026-12-26"
+    }
+  },
+  "regels": {
+    "start": {
+      "kop": "Nee, gratis met je kaart",
+      "uitleg": "Met je kaart hoef je op straat niet te betalen. Tik hieronder aan wat je ziet.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit."
+      ],
+      "bronnen": [
+        "verordening",
+        "website"
+      ]
+    },
+    "gpk": {
+      "kop": "Nee, gratis",
+      "uitleg": "Met je kaart sta je hier gratis.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "Staat er een maximale tijd op het bord? Leg dan ook je parkeerschijf neer.",
+        "Staat er een kenteken onder het bord? Dan is de plek van iemand anders."
+      ],
+      "bronnen": [
+        "verordening",
+        "website"
+      ]
+    },
+    "paid": {
+      "kop": "Nee, gratis met je kaart",
+      "uitleg": "Op een betaalde plek op straat hoef je met je kaart niet te betalen.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "Ook gratis met je kaart: de parkeergarages Arie van Hensbergen, Tricotage en Gemeentehuis."
+      ],
+      "bronnen": [
+        "verordening",
+        "website"
+      ]
+    },
+    "permit": {
+      "kop": "Ja, met je kaart",
+      "uitleg": "In Veenendaal mag je met je kaart ook op plekken voor vergunninghouders staan.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit."
+      ],
+      "bronnen": [
+        "parkeren"
+      ]
+    }
+  }
+}

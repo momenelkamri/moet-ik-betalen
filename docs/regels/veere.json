@@ -1,0 +1,64 @@
+{
+  "code": "GM0717",
+  "naam": "Veere",
+  "telefoon": "0118 555 444",
+  "bronnen": {
+    "verordening": {
+      "titel": "Parkeerbelastingen gemeente Veere 2027, artikel 13",
+      "url": "https://lokaleregelgeving.overheid.nl/CVDR769755",
+      "gecontroleerd": "2026-12-26"
+    },
+    "vragen": {
+      "titel": "Gemeente Veere: vragen over parkeren",
+      "url": "https://www.veere.nl/veel-gestelde-vragen-en-antwoorden-parkeerbeleidsplan",
+      "gecontroleerd": "2026-12-26"
+    }
+  },
+  "regels": {
+    "start": {
+      "kop": "Nee, niet op straat",
+      "uitleg": "Met je kaart parkeer je in Veere gratis op straat. Tik hieronder aan wat je ziet.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit."
+      ],
+      "bronnen": [
+        "verordening"
+      ]
+    },
+    "gpk": {
+      "kop": "Nee, niet op straat",
+      "uitleg": "Met je kaart parkeer je in Veere gratis op straat.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "Staat er een maximale tijd op het bord? Leg dan ook je parkeerschijf neer.",
+        "Staat er een kenteken onder het bord? Dan is de plek van iemand anders.",
+        "In een garage of achter een slagboom kan dit anders zijn. Kijk daar bij de ingang."
+      ],
+      "bronnen": [
+        "verordening"
+      ]
+    },
+    "paid": {
+      "kop": "Nee, niet op straat",
+      "uitleg": "Met je kaart parkeer je gratis op een betaalde plek op straat.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "In een garage of achter een slagboom kan dit anders zijn. Kijk daar bij de ingang."
+      ],
+      "bronnen": [
+        "verordening"
+      ]
+    },
+    "permit": {
+      "kop": "Ja, met je kaart",
+      "uitleg": "In Veere mag je met je kaart parkeren in een zone voor vergunninghouders.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "Staat er een kenteken onder het bord? Dan is de plek van iemand anders."
+      ],
+      "bronnen": [
+        "vragen"
+      ]
+    }
+  }
+}

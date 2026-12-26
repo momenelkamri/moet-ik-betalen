@@ -1,0 +1,63 @@
+{
+  "code": "GM0202",
+  "naam": "Arnhem",
+  "telefoon": "0800 1809",
+  "bronnen": {
+    "verordening": {
+      "titel": "Parkeerverordening Arnhem 2027, artikel 8",
+      "url": "https://lokaleregelgeving.overheid.nl/CVDR770221",
+      "gecontroleerd": "2026-12-26"
+    },
+    "uitwerking": {
+      "titel": "Uitwerkingsbesluit Parkeren Arnhem 2027, artikel 17",
+      "url": "https://lokaleregelgeving.overheid.nl/CVDR776120",
+      "gecontroleerd": "2026-12-26"
+    }
+  },
+  "regels": {
+    "start": {
+      "kop": "Alleen gratis met vergunning",
+      "uitleg": "In Arnhem is je kaart niet genoeg om gratis te parkeren. Je hebt ook een gratis vergunning van de gemeente nodig. Tik hieronder aan wat je ziet.",
+      "doen": [
+        "Vraag de gratis parkeervergunning voor kaarthouders aan bij de gemeente. Dat kan ook voor één dag.",
+        "Zorg dat het kenteken is aangemeld voordat je parkeert.",
+        "Heb je deze vergunning niet? Dan moet je betalen.",
+        "Leg je kaart goed zichtbaar achter de voorruit."
+      ],
+      "bronnen": [
+        "verordening",
+        "uitwerking"
+      ]
+    },
+    "gpk": {
+      "kop": "Alleen gratis met vergunning",
+      "uitleg": "Moet je in deze straat betalen? Dan is je kaart niet genoeg. Je hebt ook een gratis vergunning van de gemeente nodig.",
+      "doen": [
+        "Vraag de gratis parkeervergunning voor kaarthouders aan bij de gemeente. Dat kan ook voor één dag.",
+        "Zorg dat het kenteken is aangemeld voordat je parkeert.",
+        "Heb je deze vergunning niet? Dan moet je betalen.",
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "Staat er een kenteken onder het bord? Dan is de plek van iemand anders."
+      ],
+      "bronnen": [
+        "verordening",
+        "uitwerking"
+      ]
+    },
+    "paid": {
+      "kop": "Alleen gratis met vergunning",
+      "uitleg": "Met je kaart en een gratis vergunning van de gemeente betaal je hier niet. Met alleen je kaart wel.",
+      "doen": [
+        "Vraag de gratis parkeervergunning voor kaarthouders aan bij de gemeente. Dat kan ook voor één dag.",
+        "Zorg dat het kenteken is aangemeld voordat je parkeert.",
+        "Heb je deze vergunning niet? Dan moet je betalen.",
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "Is er een slagboom, of sta je in een garage? Kijk dan bij de ingang of je moet betalen."
+      ],
+      "bronnen": [
+        "verordening",
+        "uitwerking"
+      ]
+    }
+  }
+}

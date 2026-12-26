@@ -1,0 +1,55 @@
+{
+  "code": "GM0141",
+  "naam": "Almelo",
+  "telefoon": "0546 54 11 11",
+  "bronnen": {
+    "verordening": {
+      "titel": "Verordening parkeerbelastingen Almelo 2027, artikel 4",
+      "url": "https://lokaleregelgeving.overheid.nl/CVDR770699",
+      "gecontroleerd": "2026-12-26"
+    },
+    "kaart": {
+      "titel": "Gemeente Almelo: gehandicaptenparkeerkaart",
+      "url": "https://www.almelo.nl/parkeren-en-verkeer/parkeren-voor-bewoners-en-hun-bezoek/gehandicaptenparkeerkaart",
+      "gecontroleerd": "2026-12-26"
+    }
+  },
+  "regels": {
+    "start": {
+      "kop": "Nee, niet op straat",
+      "uitleg": "Met je kaart parkeer je in Almelo gratis. Op een betaalde plek geldt wel een maximale tijd. Tik hieronder aan wat je ziet.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit."
+      ],
+      "bronnen": [
+        "verordening",
+        "kaart"
+      ]
+    },
+    "gpk": {
+      "kop": "Nee, gratis",
+      "uitleg": "Met je kaart parkeer je in Almelo gratis op een gehandicaptenplek.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "Staat er een maximale tijd op het bord? Leg dan ook je parkeerschijf neer.",
+        "Staat er een kenteken onder het bord? Dan is de plek van iemand anders."
+      ],
+      "bronnen": [
+        "verordening"
+      ]
+    },
+    "paid": {
+      "kop": "Nee, maar let op de tijd",
+      "uitleg": "Met je kaart parkeer je hier gratis. De maximale tijd van de plek geldt ook voor jou: 1, 2 of 4 uur.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "Leg ook je parkeerschijf neer, met je aankomsttijd.",
+        "Kijk op het bord of de automaat hoe lang je mag staan."
+      ],
+      "bronnen": [
+        "verordening",
+        "kaart"
+      ]
+    }
+  }
+}

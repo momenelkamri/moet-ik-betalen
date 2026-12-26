@@ -1,0 +1,54 @@
+{
+  "code": "GM0166",
+  "naam": "Kampen",
+  "telefoon": "14 038",
+  "bronnen": {
+    "verordening": {
+      "titel": "Verordening parkeerbelastingen Kampen 2027, artikel 7",
+      "url": "https://lokaleregelgeving.overheid.nl/CVDR772074",
+      "gecontroleerd": "2026-12-26"
+    },
+    "parkeren": {
+      "titel": "Gemeente Kampen: parkeren in Kampen",
+      "url": "https://www.kampen.nl/parkeren-in-kampen",
+      "gecontroleerd": "2026-12-26"
+    }
+  },
+  "regels": {
+    "start": {
+      "kop": "Nee, gratis",
+      "uitleg": "Met je kaart parkeer je in Kampen gratis op betaalde plekken. Tik hieronder aan wat je ziet.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit."
+      ],
+      "bronnen": [
+        "verordening",
+        "parkeren"
+      ]
+    },
+    "gpk": {
+      "kop": "Nee, gratis",
+      "uitleg": "Met je kaart parkeer je in Kampen gratis.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "Staat er een maximale tijd op het bord? Leg dan ook je parkeerschijf neer.",
+        "Staat er een kenteken onder het bord? Dan is de plek van iemand anders."
+      ],
+      "bronnen": [
+        "verordening",
+        "parkeren"
+      ]
+    },
+    "paid": {
+      "kop": "Nee, gratis",
+      "uitleg": "Met je kaart parkeer je hier gratis. Er geldt voor jou geen maximale tijd.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit."
+      ],
+      "bronnen": [
+        "verordening",
+        "parkeren"
+      ]
+    }
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "code": "GM0222",
+  "naam": "Doetinchem",
+  "telefoon": "0314 377 377",
+  "bronnen": {
+    "verordening": {
+      "titel": "Verordening parkeerbelastingen Doetinchem 2027, artikel 3",
+      "url": "https://lokaleregelgeving.overheid.nl/CVDR774707",
+      "gecontroleerd": "2026-12-26"
+    },
+    "parkeren": {
+      "titel": "Gemeente Doetinchem: parkeren",
+      "url": "https://www.doetinchem.nl/parkeren",
+      "gecontroleerd": "2026-12-26"
+    }
+  },
+  "regels": {
+    "start": {
+      "kop": "Eerste 3 uur gratis",
+      "uitleg": "Waar je op straat moet betalen, parkeer je met je kaart 3 uur gratis. Tik hieronder aan wat je ziet.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "Leg ook je parkeerschijf neer, met je aankomsttijd."
+      ],
+      "bronnen": [
+        "verordening",
+        "parkeren"
+      ]
+    },
+    "gpk": {
+      "kop": "Eerste 3 uur gratis",
+      "uitleg": "Moet je in deze straat betalen? Met je kaart en parkeerschijf zijn de eerste 3 uur gratis.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "Leg ook je parkeerschijf neer, met je aankomsttijd.",
+        "Blijf je langer dan 3 uur? Betaal dan voor de extra tijd.",
+        "Staat er een kenteken onder het bord? Dan is de plek van iemand anders.",
+        "Is er een slagboom, of sta je in een garage? Kijk dan bij de ingang of je moet betalen."
+      ],
+      "bronnen": [
+        "verordening",
+        "parkeren"
+      ]
+    },
+    "paid": {
+      "kop": "Eerste 3 uur gratis",
+      "uitleg": "Met je kaart en parkeerschijf parkeer je hier de eerste 3 uur gratis.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "Leg ook je parkeerschijf neer, met je aankomsttijd.",
+        "Blijf je langer dan 3 uur? Betaal dan voor de extra tijd.",
+        "Is er een slagboom, of sta je in een garage? Kijk dan bij de ingang of je moet betalen."
+      ],
+      "bronnen": [
+        "verordening",
+        "parkeren"
+      ]
+    }
+  }
+}

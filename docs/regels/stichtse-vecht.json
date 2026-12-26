@@ -1,0 +1,47 @@
+{
+  "code": "GM1904",
+  "naam": "Stichtse Vecht",
+  "telefoon": "14 0346",
+  "bronnen": {
+    "verordening": {
+      "titel": "Verordening parkeerbelastingen Stichtse Vecht 2027, artikel 9 en tarieventabel",
+      "url": "https://lokaleregelgeving.overheid.nl/CVDR774364",
+      "gecontroleerd": "2026-12-26"
+    }
+  },
+  "regels": {
+    "start": {
+      "kop": "Nee, gratis met je kaart",
+      "uitleg": "Alleen op parkeerterrein Scheendijk-Noord in Breukelen is betaald parkeren. Met je kaart hoef je daar niet te betalen. Tik hieronder aan wat je ziet.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit."
+      ],
+      "bronnen": [
+        "verordening"
+      ]
+    },
+    "gpk": {
+      "kop": "Nee, gratis",
+      "uitleg": "Met je kaart hoef je niet te betalen.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "Staat er een maximale tijd op het bord? Leg dan ook je parkeerschijf neer.",
+        "Staat er een kenteken onder het bord? Dan is de plek van iemand anders."
+      ],
+      "bronnen": [
+        "verordening"
+      ]
+    },
+    "paid": {
+      "kop": "Nee, gratis met je kaart",
+      "uitleg": "Op parkeerterrein Scheendijk-Noord hoef je met je kaart niet te betalen. Je kaart moet wel goed te zien zijn.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "Sta je ergens anders bij een automaat? Dan is het terrein waarschijnlijk van iemand anders. Lees dan het bord."
+      ],
+      "bronnen": [
+        "verordening"
+      ]
+    }
+  }
+}

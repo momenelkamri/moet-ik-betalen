@@ -1,0 +1,60 @@
+{
+  "code": "GM1930",
+  "naam": "Nissewaard",
+  "telefoon": "14 0181",
+  "bronnen": {
+    "verordening": {
+      "titel": "Parkeer- en parkeerbelastingverordening Nissewaard, versie 1 januari 2027, artikel 5.11",
+      "url": "https://lokaleregelgeving.overheid.nl/CVDR431849/17",
+      "gecontroleerd": "2026-12-26"
+    },
+    "kaart": {
+      "titel": "Gemeente Nissewaard: parkeerkaart voor mensen met een handicap",
+      "url": "https://www.nissewaard.nl/parkeren-en-vervoer/parkeren/parkeerkaart-voor-mensen-met-een-handicap",
+      "gecontroleerd": "2026-12-26"
+    }
+  },
+  "regels": {
+    "start": {
+      "kop": "Nee, niet op straat",
+      "uitleg": "Met je kaart parkeer je in Nissewaard gratis op straat, ook op een gewone betaalde plek. Tik hieronder aan wat je ziet.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "Zorg dat de kant met de einddatum van buiten te lezen is.",
+        "In een garage, bij het ziekenhuis en achter een slagboom betaal je wel."
+      ],
+      "bronnen": [
+        "verordening",
+        "kaart"
+      ]
+    },
+    "gpk": {
+      "kop": "Nee, niet op straat",
+      "uitleg": "Op een algemene gehandicaptenplek op straat parkeer je in Nissewaard gratis.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "Staat er een maximale tijd op het bord? Leg dan ook je parkeerschijf neer.",
+        "Staat er een kenteken onder het bord? Dan is de plek van iemand anders.",
+        "Zorg dat de kant met de einddatum van buiten te lezen is.",
+        "In een garage, bij het ziekenhuis en achter een slagboom betaal je wel."
+      ],
+      "bronnen": [
+        "verordening",
+        "kaart"
+      ]
+    },
+    "paid": {
+      "kop": "Nee, gratis",
+      "uitleg": "Met je kaart parkeer je gratis in een parkeervak op straat.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "Zorg dat de kant met de einddatum van buiten te lezen is.",
+        "In een garage, bij het ziekenhuis en achter een slagboom betaal je wel."
+      ],
+      "bronnen": [
+        "verordening",
+        "kaart"
+      ]
+    }
+  }
+}

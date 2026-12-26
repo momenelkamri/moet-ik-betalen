@@ -1,0 +1,46 @@
+{
+  "code": "GM0437",
+  "naam": "Ouder-Amstel",
+  "telefoon": "020 496 21 21",
+  "bronnen": {
+    "verordening": {
+      "titel": "Verordening parkeerbelastingen Ouder-Amstel 2027, artikel 11",
+      "url": "https://lokaleregelgeving.overheid.nl/CVDR776273",
+      "gecontroleerd": "2026-12-26"
+    }
+  },
+  "regels": {
+    "start": {
+      "kop": "Nee, gratis met je kaart",
+      "uitleg": "Waar je op straat moet betalen, is het met je kaart gratis. Tik hieronder aan wat je ziet.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit."
+      ],
+      "bronnen": [
+        "verordening"
+      ]
+    },
+    "gpk": {
+      "kop": "Nee, gratis met je kaart",
+      "uitleg": "Met je kaart betaal je hier niet.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "Staat er een maximale tijd op het bord? Leg dan ook je parkeerschijf neer.",
+        "Staat er een kenteken onder het bord? Dan is de plek van iemand anders."
+      ],
+      "bronnen": [
+        "verordening"
+      ]
+    },
+    "paid": {
+      "kop": "Nee, gratis met je kaart",
+      "uitleg": "Met je kaart parkeer je gratis op een betaalde plek op straat.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit."
+      ],
+      "bronnen": [
+        "verordening"
+      ]
+    }
+  }
+}

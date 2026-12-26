@@ -1,0 +1,55 @@
+{
+  "code": "GM0262",
+  "naam": "Lochem",
+  "telefoon": "0573 289 222",
+  "bronnen": {
+    "verordening": {
+      "titel": "Verordening parkeerbelastingen Lochem 2026, versie vanaf 1 januari 2027, artikel 2",
+      "url": "https://lokaleregelgeving.overheid.nl/CVDR749692",
+      "gecontroleerd": "2026-12-26"
+    },
+    "parkeren": {
+      "titel": "Gemeente Lochem: parkeren",
+      "url": "https://www.lochem.nl/in-en-over-lochem/in-lochem/verkeer-en-bereikbaarheid/parkeren",
+      "gecontroleerd": "2026-12-26"
+    }
+  },
+  "regels": {
+    "start": {
+      "kop": "Nee, parkeren is gratis",
+      "uitleg": "In Lochem hoef je op straat niet te betalen. Tik hieronder aan wat je ziet.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit."
+      ],
+      "bronnen": [
+        "verordening",
+        "parkeren"
+      ]
+    },
+    "gpk": {
+      "kop": "Nee, parkeren is gratis",
+      "uitleg": "In Lochem hoef je op straat niet te betalen.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "Staat er een maximale tijd op het bord? Leg dan ook je parkeerschijf neer.",
+        "Staat er een kenteken onder het bord? Dan is de plek van iemand anders."
+      ],
+      "bronnen": [
+        "verordening",
+        "parkeren"
+      ]
+    },
+    "paid": {
+      "kop": "Nee, parkeren is gratis",
+      "uitleg": "In Lochem hoef je op straat niet te betalen. Zie je toch een betaalautomaat? Dan kan het een privéterrein zijn.",
+      "doen": [
+        "Kijk op het bord en bij de automaat of je moet betalen.",
+        "Leg je kaart goed zichtbaar achter de voorruit."
+      ],
+      "bronnen": [
+        "verordening",
+        "parkeren"
+      ]
+    }
+  }
+}

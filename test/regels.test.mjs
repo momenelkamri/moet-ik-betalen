@@ -35,7 +35,8 @@ for (const bestand of gemeenten) test(bestand, () => {
   assert.ok(data.naam && data.telefoon, `${bestand}: naam of telefoon ontbreekt`);
   const alle = { ...landelijk.regels, ...data.regels };
   for (const id of NODIG) assert.ok(alle[id], `${bestand}: regel ${id} ontbreekt`);
-  assert.equal(index[data.code], bestand.replace('.json', ''), `${bestand} staat niet goed in index.json`);
+  const plek = index[data.code];
+  assert.equal(plek?.bestand || plek, bestand.replace('.json', ''), `${bestand} staat niet goed in index.json`);
   const nummers = JSON.stringify(data.regels).match(/\b0\d{2,3} \d{3} \d{3,4}\b/g) || [];
   for (const n of nummers) assert.equal(n, data.telefoon, `${bestand}: ander telefoonnummer in een regel`);
 });
@@ -46,4 +47,11 @@ test('aantal gemeenten in de voettekst', () => {
   assert.equal(+html.match(/const GEMEENTEN=(\d+)/)[1], alle.length);
 });
 
-test('index.json', () => assert.equal(Object.keys(index).length, gemeenten.length));
+test('index.json', () => {
+  assert.equal(Object.keys(index).length, gemeenten.length);
+  const { gemeenten: alle } = JSON.parse(readFileSync(new URL('../kaart/grenzen.json', map), 'utf8'));
+  for (const [code, x] of Object.entries(index)) {
+    assert.ok(alle.some(g => g.code === code), `${code} bestaat niet`);
+    if (typeof x !== 'string') assert.match(x.vanaf, /^\d{4}-\d{2}-\d{2}$/, `${code}: "vanaf" is geen datum`);
+  }
+});

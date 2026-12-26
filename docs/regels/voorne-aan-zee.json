@@ -1,0 +1,47 @@
+{
+  "code": "GM1992",
+  "naam": "Voorne aan Zee",
+  "telefoon": "14 0181",
+  "bronnen": {
+    "verordening": {
+      "titel": "Verordening parkeerbelasting Voorne aan Zee 2027, artikel 4",
+      "url": "https://lokaleregelgeving.overheid.nl/CVDR769436",
+      "gecontroleerd": "2026-12-26"
+    }
+  },
+  "regels": {
+    "start": {
+      "kop": "Nee, niet op straat",
+      "uitleg": "Met je kaart betaal je in Voorne aan Zee geen parkeerbelasting, ook niet op een gewone betaalde plek. Tik hieronder aan wat je ziet.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit."
+      ],
+      "bronnen": [
+        "verordening"
+      ]
+    },
+    "gpk": {
+      "kop": "Nee, niet op straat",
+      "uitleg": "Op een algemene gehandicaptenplek op straat parkeer je in Voorne aan Zee gratis.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "Staat er een maximale tijd op het bord? Leg dan ook je parkeerschijf neer.",
+        "Staat er een kenteken onder het bord? Dan is de plek van iemand anders."
+      ],
+      "bronnen": [
+        "verordening"
+      ]
+    },
+    "paid": {
+      "kop": "Nee, gratis",
+      "uitleg": "Met je kaart betaal je geen parkeerbelasting. Leg hem wel duidelijk zichtbaar neer.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "Is het terrein van een bedrijf? Lees dan het bord. Daar kunnen andere regels gelden."
+      ],
+      "bronnen": [
+        "verordening"
+      ]
+    }
+  }
+}

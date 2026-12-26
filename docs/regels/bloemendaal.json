@@ -1,0 +1,56 @@
+{
+  "code": "GM0377",
+  "naam": "Bloemendaal",
+  "telefoon": "14 023",
+  "bronnen": {
+    "kaart": {
+      "titel": "Gemeente Bloemendaal: gehandicaptenparkeerkaart en parkeerkosten",
+      "url": "https://www.bloemendaal.nl/parkeren-en-verkeer/gehandicaptenparkeerkaart-gpk",
+      "gecontroleerd": "2026-12-26"
+    },
+    "verordening": {
+      "titel": "Verordening parkeerbelastingen Bloemendaal 2027",
+      "url": "https://lokaleregelgeving.overheid.nl/CVDR772788",
+      "gecontroleerd": "2026-12-26"
+    }
+  },
+  "regels": {
+    "start": {
+      "kop": "Ja, op betaalde plekken",
+      "uitleg": "In Bloemendaal betaal je ook met je kaart. Bijvoorbeeld bij het strand en in de winkelstraat. Tik hieronder aan wat je ziet.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit."
+      ],
+      "bronnen": [
+        "kaart",
+        "verordening"
+      ]
+    },
+    "gpk": {
+      "kop": "Ja, in betaald gebied",
+      "uitleg": "Moet je in deze straat of op dit terrein betalen? Dan betaal je ook met je kaart.",
+      "doen": [
+        "Betaal bij de automaat of met een parkeerapp.",
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "Staat er een maximale tijd op het bord? Leg dan ook je parkeerschijf neer.",
+        "Staat er een kenteken onder het bord? Dan is de plek van iemand anders."
+      ],
+      "bronnen": [
+        "kaart",
+        "verordening"
+      ]
+    },
+    "paid": {
+      "kop": "Ja, betalen",
+      "uitleg": "In Bloemendaal betaal je ook met je kaart het gewone tarief.",
+      "doen": [
+        "Betaal bij de automaat of met een parkeerapp.",
+        "Leg je kaart goed zichtbaar achter de voorruit."
+      ],
+      "bronnen": [
+        "kaart",
+        "verordening"
+      ]
+    }
+  }
+}

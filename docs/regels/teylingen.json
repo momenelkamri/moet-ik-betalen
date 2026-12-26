@@ -1,0 +1,47 @@
+{
+  "code": "GM1525",
+  "naam": "Teylingen",
+  "telefoon": "14 0252",
+  "bronnen": {
+    "verordening": {
+      "titel": "Verordening parkeerbelastingen Teylingen 2027, artikel 2",
+      "url": "https://lokaleregelgeving.overheid.nl/CVDR773326",
+      "gecontroleerd": "2026-12-26"
+    }
+  },
+  "regels": {
+    "start": {
+      "kop": "Nee, parkeren is gratis",
+      "uitleg": "In Teylingen is er geen betaald parkeren op straat. Er kunnen wel blauwe zones zijn. Tik hieronder aan wat je ziet.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit."
+      ],
+      "bronnen": [
+        "verordening"
+      ]
+    },
+    "gpk": {
+      "kop": "Nee, gratis",
+      "uitleg": "In Teylingen is er geen betaald parkeren op straat.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "Staat er een maximale tijd op het bord? Leg dan ook je parkeerschijf neer.",
+        "Staat er een kenteken onder het bord? Dan is de plek van iemand anders."
+      ],
+      "bronnen": [
+        "verordening"
+      ]
+    },
+    "paid": {
+      "kop": "Kijk goed op de automaat",
+      "uitleg": "De gemeente Teylingen heeft geen betaald parkeren op straat. Staat er toch een automaat? Dan is het terrein of de garage waarschijnlijk van iemand anders.",
+      "doen": [
+        "Lees op de automaat of het bord wat je moet doen.",
+        "Leg je kaart goed zichtbaar achter de voorruit."
+      ],
+      "bronnen": [
+        "verordening"
+      ]
+    }
+  }
+}
