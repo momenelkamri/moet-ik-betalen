@@ -50,6 +50,16 @@ button,.photo{font:600 1.125rem/1.25 Overpass,Arial,sans-serif;min-height:56px;p
 .opts{display:grid;gap:10px}
 .opts button span{display:block;font-weight:400;font-size:1rem}
 [aria-pressed=true]{background:var(--blue);color:#fff;border-color:var(--blue)}
+/* Een gekozen knop is niet alleen blauw: er staat ook een vinkje bij. */
+.opts [aria-pressed=true]:not(:focus-visible){outline:3px solid var(--sun);outline-offset:-7px}
+.opts [aria-pressed=true]>div::before{content:"✓ Jouw keuze";display:block;font-size:1rem;color:var(--sun)}
+#free [aria-pressed=true]::before{content:"✓ "}
+/* Bovenaan het antwoord: wat heb je gekozen? Nog niets is een stippellijn, een keuze een wit kaartje. */
+#gekozen{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;margin-bottom:18px;padding:12px 14px;border:2px dashed #fff;border-radius:12px}
+#pick{scroll-margin-top:16px}
+#gekozen p{margin:0;flex:1 1 11.5rem}#gekozen b{display:block;font-size:1.25rem;line-height:1.2}#gekozen small{display:block}
+#gekozen button{flex:1 0 auto;max-width:100%;min-height:48px;text-align:center;background:var(--sun);color:#111;border-color:var(--sun)}
+#gekozen.ja{border-style:solid;background:#fff;color:#111820}#gekozen.ja button{flex-grow:0;background:#fff;color:#0b4ea2;border-color:#0b4ea2}
 .photo{display:block;position:relative;text-align:center;background:var(--soft);border-style:dashed}
 .photo input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer}
 #pic{display:block;width:100%;max-height:340px;object-fit:contain;margin-top:14px;border-radius:12px;background:var(--soft)}
@@ -57,7 +67,7 @@ button,.photo{font:600 1.125rem/1.25 Overpass,Arial,sans-serif;min-height:56px;p
 #waar{padding-block:16px}#waar p{margin:12px auto 0}#waar p:empty{display:none}#near,#qres{margin-top:12px}#zoek label{display:block;font-weight:600;margin:14px 0 6px}
 #q{width:100%;min-height:56px;padding:12px 16px;font:1.125rem/1.25 Overpass,Arial,sans-serif;border:2px solid var(--line);border-radius:12px;background:var(--bg);color:var(--ink)}
 #found p{margin:14px auto}
-.opts button:has(svg){display:grid;grid-template-columns:56px minmax(0,1fr);gap:14px;align-items:center}.opts svg{width:56px;height:56px}
+.opts button:has(svg){display:grid;grid-template-columns:56px minmax(0,1fr);gap:14px;align-items:center}.opts svg{width:56px;height:64px}
 [hidden]{display:none!important}
 a{color:var(--link)}
 footer{background:var(--soft)}
@@ -68,8 +78,8 @@ small{font-size:1rem}
 <section id="waar"><div class="row two"><button id="loc">Gebruik mijn locatie</button><button id="other" aria-expanded="false" aria-controls="zoek">Zoek plaats</button></div>
 <p id="locmsg" role="status"></p><div class="opts" id="near"></div>
 <form id="zoek" role="search" hidden><label for="q">Typ een stad, dorp of gemeente</label><input id="q" type="search" autocomplete="off" autocapitalize="words" spellcheck="false" enterkeyhint="search"><p id="qmsg" role="status"></p><div class="opts" id="qres"></div></form></section>
-<section id="answer"><div aria-live="polite" aria-atomic="true"><p id="place"></p><div class="sign"><div><p id="head">Even laden…</p></div>
-<svg viewBox="0 0 120 150" aria-hidden="true"><rect x="2" y="2" width="116" height="146" rx="10" fill="#fff"/><rect x="7" y="7" width="106" height="136" rx="7" fill="#0b4ea2"/><path d="M45 70V18h18a16 16 0 0 1 0 32H45" fill="none" stroke="#fff" stroke-width="11"/><g fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"><path d="M56 93v20h19l9 18 7-3M56 100h16"/><path d="M48 105a16 16 0 1 0 23 20"/></g><circle cx="56" cy="83" r="5.5" fill="#fff"/></svg></div>
+<section id="answer"><div id="gekozen" hidden><p id="keus" role="status"></p><button id="wijzig"></button></div>
+<div aria-live="polite" aria-atomic="true"><p id="place"></p><div class="sign"><div><p id="head">Even laden…</p></div><div id="beeld"></div></div>
 <p id="why"></p><ul id="todo"></ul><p id="oud" hidden></p></div><button id="say">Lees voor</button><p id="msg" role="status"></p>
 <button id="fout" aria-expanded="false" aria-controls="meld" hidden>Klopt dit niet?</button>
 <div id="meld" hidden><p>Stuur ons een e-mail. In de mail staat al welke gemeente en welk antwoord je zag. Je ziet de mail eerst zelf en kunt alles aanpassen.</p><p><a id="mail">Open mijn e-mail</a></p><p id="adres"></p></div></section>
@@ -79,7 +89,7 @@ small{font-size:1rem}
 <img id="pic" alt="Jouw foto van het bord" hidden>
 <div id="found" role="status"></div>
 <div class="row two" id="ok" hidden><button data-k="ja">Ja, klopt</button><button data-k="nee">Nee</button></div></section>
-<section><h2 id="pick">Wat zie je waar je staat?</h2><div class="opts" id="opts"></div></section>
+<section><h2 id="pick" tabindex="-1">Wat zie je waar je staat?</h2><div class="opts" id="opts"></div></section>
 <section id="sign"><h2>Wat staat er op het bord?</h2>
 <p><b>Staat er dat gehandicapten gratis mogen parkeren?</b></p>
 <div class="row" id="free"><button data-f="ja">Ja</button><button data-f="nee">Nee</button><button data-f="?">Weet ik niet</button></div></section>
@@ -189,7 +199,18 @@ $('q').oninput=async()=>{const mijn=++typ,q=$('q').value.trim();
 $('zoek').onsubmit=e=>{e.preventDefault();$('qres').querySelector('button')?.focus()};
 const O=[['gpk','Gehandicaptenplek','Blauw bord met een P en een rolstoel'],['paid','Gewone betaalde plek','Automaat, slagboom, bord met "betaald parkeren" of handjes met een pas en een munt'],['blue','Blauwe zone','Blauwe streep of bord met parkeerschijf'],['permit','Vergunninghouders','Bord met "vergunninghouders"'],['e1','Parkeerverbod','Rond bord met één rode streep'],['e2','Verboden stil te staan','Rond bord met een rood kruis'],['yellow','Onderbroken gele streep','Streepjes langs de stoeprand'],['solid','Doorgetrokken gele streep','Een lange streep zonder onderbreking'],['none','Ik zie niets of weet het niet','']];
 let s={o:null,f:null,g:null,big:false};
-const icon=k=>k==='e1'||k==='e2'?`<svg viewBox="0 0 60 60" aria-hidden="true"><circle cx="30" cy="30" r="30" fill="#fff"/><circle cx="30" cy="30" r="24" fill="#1f64ad" stroke="#cc2229" stroke-width="9"/><path d="M14 14 46 46${k==='e2'?'M46 14 14 46':''}" stroke="#cc2229" stroke-width="6"/></svg>`:'';
+// Tekeningen van wat je ziet. Dezelfde tekening staat op de knop en groot naast het antwoord, zodat je je keuze herkent.
+const bord=x=>'<rect x="2" y="2" width="116" height="146" rx="10" fill="#fff"/><rect x="7" y="7" width="106" height="136" rx="7" fill="#0b4ea2"/><path d="M45 70V18h18a16 16 0 0 1 0 32H45" fill="none" stroke="#fff" stroke-width="11"/>'+x;
+const rond=x=>'<circle cx="60" cy="75" r="58" fill="#fff"/><circle cx="60" cy="75" r="47" fill="#1f64ad" stroke="#cc2229" stroke-width="16"/><path d="M28 43 92 107'+x+'" stroke="#cc2229" stroke-width="12"/>';
+const streep=x=>'<rect x="2" y="2" width="116" height="146" rx="10" fill="#fff"/><path d="M7 7h40v136H7z" fill="#c3cad3"/><path d="M47 7h12v136H47z" fill="#8a94a1"/><path d="M59 7h54v136H59z" fill="#39424e"/><path d="M53 7v136" stroke="#ffd21f" stroke-width="12"'+x+'/>';
+const TEKENING={
+ gpk:bord('<g fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"><path d="M56 93v20h19l9 18 7-3M56 100h16"/><path d="M48 105a16 16 0 1 0 23 20"/></g><circle cx="56" cy="83" r="5.5" fill="#fff"/>'),
+ paid:bord('<circle cx="60" cy="107" r="27" fill="#ffd21f" stroke="#fff" stroke-width="4"/><path d="M71 95a15 15 0 1 0 0 24M42 103h22M42 111h20" fill="none" stroke="#111" stroke-width="5"/>'),
+ blue:bord('<rect x="32" y="79" width="56" height="56" rx="4" fill="#fff"/><circle cx="60" cy="107" r="21" fill="none" stroke="#0b4ea2" stroke-width="5"/><path d="M60 94v13l9 6" fill="none" stroke="#0b4ea2" stroke-width="5" stroke-linecap="round"/>'),
+ permit:bord('<rect x="24" y="84" width="72" height="46" rx="5" fill="#fff"/><circle cx="41" cy="101" r="7" fill="#0b4ea2"/><path d="M30 121a11 11 0 0 1 22 0zM60 99h27M60 110h27M60 121h16" fill="#0b4ea2" stroke="#0b4ea2" stroke-width="4"/>'),
+ e1:rond(''),e2:rond('M92 43 28 107'),yellow:streep(' stroke-dasharray="26 16"'),solid:streep(''),
+ none:'<rect x="4" y="4" width="112" height="142" rx="10" fill="#0b4ea2" stroke="#fff" stroke-width="4" stroke-dasharray="11 8"/><path d="M39 55a21 21 0 1 1 32 18c-8 5-11 9-11 19" fill="none" stroke="#fff" stroke-width="11"/><circle cx="60" cy="110" r="7.5" fill="#fff"/>'};
+const icon=k=>`<svg viewBox="0 0 120 150" aria-hidden="true">${TEKENING[k]}</svg>`;
 $('opts').innerHTML=O.map(([k,a,b])=>`<button data-o="${k}">${icon(k)}<div>${a}${b?`<span>${b}</span>`:''}</div></button>`).join('');
 const stop=()=>{try{speechSynthesis.cancel()}catch{} $('say').textContent='Lees voor'};
 const betaald=()=>s.o==='paid'||s.o==='gpk';
@@ -202,11 +223,24 @@ function cur(){const k=betaald()&&s.f==='ja'?'free':betaald()&&s.f==='?'?'unsure
 // Verandert alleen wat nieuw is. Anders leest een schermlezer het hele antwoord opnieuw voor, bijvoorbeeld na "Grotere tekst".
 let getoond='';
 function draw(){const c=cur(),nu=JSON.stringify(c);if(nu!==getoond){getoond=nu;past($('head'),c.kop);$('why').textContent=c.uitleg;$('todo').replaceChildren(...c.doen.map(x=>{const li=document.createElement('li');li.textContent=x;return li}));$('oud').textContent=c.oud;$('oud').hidden=!c.oud}
+ toonKeuze();
  document.querySelectorAll('[data-o]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.o===s.o));
  document.querySelectorAll('[data-f]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.f===s.f));
  $('sign').hidden=!(betaald()&&R.free);$('msg').textContent='';
  document.documentElement.classList.toggle('big',s.big);$('size').setAttribute('aria-pressed',s.big)}
-const go=()=>$('answer').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});
+// Laat boven het antwoord zien wat je hebt gekozen. Zonder plaats en zonder keuze is de eerste vraag nog waar je bent.
+const BIJ={ja:'Op het bord staat: gratis voor gehandicapten',nee:'Op het bord staat niet dat het gratis is','?':'Je weet niet of er "gratis" op het bord staat'};
+const bij=()=>betaald()&&BIJ[s.f]||'';
+let gekozen;
+function toonKeuze(){const o=O.find(x=>x[0]===s.o),leeg=!o&&!G.naam,nu=[s.o,bij(),leeg].join();
+ if(nu===gekozen)return;gekozen=nu;
+ $('gekozen').hidden=leeg;$('gekozen').classList.toggle('ja',!!o);$('wijzig').textContent=o?'Wijzig':'Kies wat je ziet';
+ const b=document.createElement('b'),x=document.createElement('small');b.textContent=o?o[1]:'Je hebt nog niets gekozen';x.textContent=bij();
+ $('keus').replaceChildren(...leeg?[]:o?['✓ Jouw keuze:',b,...bij()?[x]:[]]:[b]);
+ $('beeld').innerHTML=icon(o?s.o:leeg?'gpk':'none')}
+const rustig=()=>matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth';
+$('wijzig').onclick=()=>{$('pick').focus({preventScroll:true});$('pick').scrollIntoView({behavior:rustig()})};
+const go=()=>$('answer').scrollIntoView({behavior:rustig()});
 $('opts').onclick=e=>{const b=e.target.closest('button');if(!b)return;stop();s.o=b.dataset.o;s.f=s.max=null;draw();go()};
 $('free').onclick=e=>{const b=e.target.closest('button');if(!b)return;stop();s.f=b.dataset.f;draw();go()};
 $('size').onclick=()=>{s.big=!s.big;draw();try{localStorage.big=s.big?1:''}catch{}};
@@ -239,7 +273,7 @@ $('fout').onclick=()=>{const aan=$('meld').hidden;$('meld').hidden=!aan;$('fout'
 $('mail').href='mailto:'+MELDADRES;$('mail').onclick=()=>{const c=cur(),o=O.find(x=>x[0]===s.o),bord={ja:'ja',nee:'nee','?':'weet ik niet'}[s.f];
  $('mail').href='mailto:'+MELDADRES+'?subject='+encodeURIComponent('Klopt dit niet?'+(G.naam?' '+G.naam:''))+'&body='+encodeURIComponent(['Wat klopt er niet?','','','Dit zag ik in de app:',G.naam&&'Plaats: '+waar(),o&&'Gekozen: '+o[1],bord&&'Gratis volgens het bord: '+bord,'Antwoord: '+c.kop,'Uitleg: '+c.uitleg].filter(x=>x||x==='').join('\r\n'))};
 $('say').onclick=()=>{const no=()=>{$('say').textContent='Lees voor';$('msg').textContent='Voorlezen lukt niet op dit apparaat.'};
- try{if(speechSynthesis.speaking)return stop();const c=cur(),u=new SpeechSynthesisUtterance([$('place').innerText.replace(/\n/g,'. ').replace(/\.$/,''),c.kop,c.uitleg,...c.doen,c.oud].filter(Boolean).map(x=>x.replace(/[.]$/,'')).join('. ').replace(/€ (\d+),(\d\d)/g,'$1 euro $2').replace(/€ (\d+)/g,'$1 euro'));
+ try{if(speechSynthesis.speaking)return stop();const c=cur(),o=O.find(x=>x[0]===s.o),u=new SpeechSynthesisUtterance([o&&'Jouw keuze: '+o[1],bij(),$('place').innerText.replace(/\n/g,'. ').replace(/\.$/,''),c.kop,c.uitleg,...c.doen,c.oud].filter(Boolean).map(x=>x.replace(/[.]$/,'')).join('. ').replace(/€ (\d+),(\d\d)/g,'$1 euro $2').replace(/€ (\d+)/g,'$1 euro'));
  u.lang='nl-NL';u.rate=.95;const v=speechSynthesis.getVoices().find(v=>/^nl/i.test(v.lang));if(v)u.voice=v;
  u.onend=()=>$('say').textContent='Lees voor';u.onerror=e=>{if(!/cancel|interrupt/.test(e.error))no()};
  $('msg').textContent='';$('say').textContent='Stop met voorlezen';speechSynthesis.speak(u)}catch{no()}};
