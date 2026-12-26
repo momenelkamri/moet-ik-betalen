@@ -2,7 +2,7 @@
 
 Een toegankelijke parkeerhulp voor mensen met een gehandicaptenparkeerkaart. Je tikt aan wat je op straat ziet, of maakt een foto van het bord. Daarna zie je in grote letters of je moet betalen, hoe lang je mag staan en wat je achter de voorruit legt.
 
-**Dit is een prototype.** Het kent de regels van Amsterdam, Harderwijk, Rotterdam en Utrecht. Voor andere gemeenten toont het alleen landelijke regels. Het kan zich vergissen. Het bord en de regels van de gemeente gaan altijd voor.
+**Dit is een prototype.** Het kent de regels van de gemeenten in `docs/regels/`. Voor andere gemeenten toont het alleen landelijke regels. Het kan zich vergissen. Het bord en de regels van de gemeente gaan altijd voor.
 
 ## Bekijken op je computer
 

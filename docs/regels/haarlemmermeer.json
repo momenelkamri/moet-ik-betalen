@@ -1,0 +1,85 @@
+{
+  "code": "GM0394",
+  "naam": "Haarlemmermeer",
+  "telefoon": "0900 1852",
+  "bronnen": {
+    "kaart": {
+      "titel": "Gemeente Haarlemmermeer: gehandicaptenparkeerkaart",
+      "url": "https://haarlemmermeergemeente.nl/gehandicaptenparkeerkaart",
+      "gecontroleerd": "2026-12-26"
+    },
+    "vragen": {
+      "titel": "Gemeente Haarlemmermeer: vragen en antwoorden over parkeren in Hoofddorp",
+      "url": "https://haarlemmermeergemeente.nl/stadscentrum-hoofddorp/vragen-en-antwoorden-parkeren",
+      "gecontroleerd": "2026-12-26"
+    },
+    "betaald": {
+      "titel": "Gemeente Haarlemmermeer: betaald parkeren",
+      "url": "https://haarlemmermeergemeente.nl/betaald-parkeren",
+      "gecontroleerd": "2026-12-26"
+    },
+    "verordening": {
+      "titel": "Verordening parkeerbelasting Haarlemmermeer 2026, artikel 7",
+      "url": "https://lokaleregelgeving.overheid.nl/CVDR749053",
+      "gecontroleerd": "2026-12-26"
+    },
+    "verordening2027": {
+      "titel": "Verordening parkeerbelasting Haarlemmermeer 2027, artikel 7 (raadsstuk)",
+      "url": "https://haarlemmermeer.bestuurlijkeinformatie.nl/Document/View/780afc1e-df9f-410b-99ce-4dede88bf61a",
+      "gecontroleerd": "2026-12-26"
+    }
+  },
+  "regels": {
+    "start": {
+      "kop": "Eerste 3 uur gratis",
+      "uitleg": "Waar je op straat moet betalen, parkeer je met je kaart meestal de eerste 3 uur gratis. Daarna betaal je. Tik hieronder aan wat je ziet.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "Leg ook je parkeerschijf neer, met je aankomsttijd."
+      ],
+      "bronnen": [
+        "kaart",
+        "verordening",
+        "verordening2027"
+      ]
+    },
+    "gpk": {
+      "kop": "Eerste 3 uur gratis",
+      "uitleg": "Moet je in deze straat betalen? Dan geldt dat ook op een gehandicaptenplek. Met je kaart zijn de eerste 3 uur gratis. Dit geldt ook op straat op Schiphol.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "Leg ook je parkeerschijf neer, met je aankomsttijd.",
+        "Blijf je langer dan 3 uur? Betaal dan voor de extra tijd.",
+        "Sta je bij station Nieuw-Vennep? Meld je kenteken aan bij de automaat. Dan zijn de eerste 24 uur gratis.",
+        "Staat er een kenteken onder het bord? Dan is de plek van iemand anders.",
+        "In een parkeergarage betaal je gewoon."
+      ],
+      "bronnen": [
+        "kaart",
+        "vragen",
+        "betaald",
+        "verordening",
+        "verordening2027"
+      ]
+    },
+    "paid": {
+      "kop": "Eerste 3 uur gratis",
+      "uitleg": "Met je kaart parkeer je op straat de eerste 3 uur gratis. Op Schiphol geldt dit alleen op een gehandicaptenplek.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "Leg ook je parkeerschijf neer, met je aankomsttijd.",
+        "Blijf je langer dan 3 uur? Betaal dan voor de extra tijd.",
+        "Sta je in Hoofddorp in de zone Hoofdweg westzijde? Dan is het ook na 3 uur gratis.",
+        "Sta je bij station Nieuw-Vennep? Meld je kenteken aan bij de automaat. Dan zijn de eerste 24 uur gratis.",
+        "In een parkeergarage betaal je gewoon."
+      ],
+      "bronnen": [
+        "kaart",
+        "vragen",
+        "betaald",
+        "verordening",
+        "verordening2027"
+      ]
+    }
+  }
+}
