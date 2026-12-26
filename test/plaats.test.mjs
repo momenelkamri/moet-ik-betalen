@@ -33,7 +33,8 @@ test('bij een grens vraagt de app het', async () => {
   assert.ok((await P.bij(y, x, 10)).length > 1);
 });
 for (const [q, naam, gemeente] of [['amsterd', 'Amsterdam', 'Amsterdam'], ['hierden', 'Hierden', 'Harderwijk'], ['den haag', 'Den Haag', 'Den Haag'],
-  ['s-gravenhage', "'s-Gravenhage", 'Den Haag'], ['DEN BOSCH', 'Den Bosch', "'s-Hertogenbosch"], ['sudwest', 'Súdwest-Fryslân', 'Súdwest-Fryslân'], ['weesp', 'Weesp', 'Amsterdam']])
+  ['s-gravenhage', "'s-Gravenhage", 'Den Haag'], ['DEN BOSCH', 'Den Bosch', "'s-Hertogenbosch"], ['sudwest', 'Súdwest-Fryslân', 'Súdwest-Fryslân'], ['weesp', 'Weesp', 'Amsterdam'],
+  ['hoofddorp', 'Hoofddorp', 'Haarlemmermeer']])
   test('zoek ' + q, async () => { const [r] = await P.zoek(q); assert.deepEqual([r?.naam, r?.gemeente], [naam, gemeente]); });
 test('zoek amst toont Amstelveen en Amsterdam', async () => {
   const l = (await P.zoek('amst')).map(x => x.naam);

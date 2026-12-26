@@ -16,7 +16,7 @@ Open daarna http://localhost:4173.
 
 ## Privacy
 
-De app leest je foto op je eigen apparaat en stuurt de foto nergens naartoe. Ook je locatie wordt alleen op je apparaat gebruikt: de gemeentegrenzen zitten in de app. De app onthoudt alleen welke gemeente je als laatste zag. Het lettertype wordt wel geladen bij Google Fonts.
+De app leest je foto op je eigen apparaat en stuurt de foto nergens naartoe. Ook je locatie wordt alleen op je apparaat gebruikt: de gemeentegrenzen zitten in de app. De app onthoudt alleen welke plaats of gemeente je als laatste koos of zag. Het lettertype wordt wel geladen bij Google Fonts.
 
 ## Mappen
 
