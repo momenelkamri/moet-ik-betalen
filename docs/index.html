@@ -75,15 +75,19 @@ const FOUT=plain('Dat weet ik nu niet','De regels konden niet laden. Kijk zelf o
 const ONBEKEND={kop:'Dat weten we nog niet',uitleg:'Deze regel hebben we voor {gemeente} nog niet gecontroleerd.',doen:['Kijk goed op het bord en bij de automaat.','Twijfel je? Bel de gemeente.']};
 let R=plain('Even laden…',''),G={naam:''},keuze=0;
 const get=async n=>{const r=await fetch('regels/'+n+'.json');if(!r.ok)throw Error(n);return r.json()};
+// Een keuze blijft staan als de locatie of gemeente daarna pas komt. Na 10 minuten sta je misschien ergens anders.
+const KEUZE_GELDIG=10*60*1000;
+for(const i of['opts','free','ok'])$(i).addEventListener('click',()=>{s.t=Date.now()});
 // Toont de regels van een gemeente (code zoals GM0363), of zonder code alleen de landelijke regels.
 async function kies(code){
- const mijn=++keuze;stop();s.o=s.f=null;
+ const mijn=++keuze;stop();if(!(Date.now()-s.t<KEUZE_GELDIG))s.o=s.f=null;
  try{
   const [land,index,naam]=await Promise.all([get('landelijk'),get('index'),code&&Plaats.naamVan(code)]);
   if(code&&!naam)code=null;
   const gem=index[code]?await get(index[code]):{naam:naam||'',bronnen:{},regels:{}};
   if(mijn!==keuze)return;
   G=gem;R={...land.regels,...gem.regels};if(!code)R.start=WAAR.start;
+  if(s.f==='?'&&!R.unsure)s.f=null; // die vraag bestaat hier niet
   s.g=code||null;try{code?localStorage.gemeente=code:localStorage.removeItem('gemeente')}catch{}
   $('place').textContent=!code?'':index[code]?G.naam:G.naam+' (alleen landelijke regels)';
   $('tel').textContent=!code?'':' Twijfel je? Bel de gemeente'+(G.telefoon?': '+G.telefoon:'')+'.';
