@@ -47,9 +47,9 @@ small{font-size:1rem}
 <section id="waar"><div class="row two"><button id="loc">Gebruik mijn locatie</button><button id="other" aria-expanded="false" aria-controls="zoek">Zoek gemeente</button></div>
 <p id="locmsg" role="status"></p><div class="opts" id="near"></div>
 <form id="zoek" role="search" hidden><label for="q">Typ een gemeente, stad of dorp</label><input id="q" type="search" autocomplete="off" autocapitalize="words" spellcheck="false" enterkeyhint="search"><p id="qmsg" role="status"></p><div class="opts" id="qres"></div></form></section>
-<section id="answer"><div class="sign"><div aria-live="polite" aria-atomic="true"><p id="place"></p><p id="head">Even laden…</p><p id="why"></p></div>
+<section id="answer"><div aria-live="polite" aria-atomic="true"><div class="sign"><div><p id="place"></p><p id="head">Even laden…</p><p id="why"></p></div>
 <svg viewBox="0 0 120 150" aria-hidden="true"><rect x="2" y="2" width="116" height="146" rx="10" fill="#fff"/><rect x="7" y="7" width="106" height="136" rx="7" fill="#0b4ea2"/><path d="M45 70V18h18a16 16 0 0 1 0 32H45" fill="none" stroke="#fff" stroke-width="11"/><g fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"><path d="M56 93v20h19l9 18 7-3M56 100h16"/><path d="M48 105a16 16 0 1 0 23 20"/></g><circle cx="56" cy="83" r="5.5" fill="#fff"/></svg></div>
-<ul id="todo"></ul><button id="say">Lees voor</button><p id="msg" role="status"></p></section>
+<ul id="todo"></ul></div><button id="say">Lees voor</button><p id="msg" role="status"></p></section>
 <section><h2>Weet je niet welk bord het is?</h2>
 <label class="photo">Maak een foto van het bord<input type="file" id="file" accept="image/*" capture="environment"></label>
 <img id="pic" alt="Jouw foto van het bord" hidden>
@@ -135,7 +135,9 @@ const betaald=()=>s.o==='paid'||s.o==='gpk';
 const invul=x=>x.replaceAll('{gemeente}',G.naam||'deze gemeente');
 function cur(){const k=betaald()&&s.f==='ja'?'free':betaald()&&s.f==='?'?'unsure':s.o||'start',c=R[k]||(R===FOUT?R.start:ONBEKEND);
  return {kop:c.kop,uitleg:invul(c.uitleg),doen:c.doen.map(invul)}}
-function draw(){const c=cur();$('head').textContent=c.kop;$('why').textContent=c.uitleg;$('todo').replaceChildren(...c.doen.map(x=>{const li=document.createElement('li');li.textContent=x;return li}));
+// Verandert alleen wat nieuw is. Anders leest een schermlezer het hele antwoord opnieuw voor, bijvoorbeeld na "Grotere tekst".
+let getoond='';
+function draw(){const c=cur(),nu=JSON.stringify(c);if(nu!==getoond){getoond=nu;$('head').textContent=c.kop;$('why').textContent=c.uitleg;$('todo').replaceChildren(...c.doen.map(x=>{const li=document.createElement('li');li.textContent=x;return li}))}
  document.querySelectorAll('[data-o]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.o===s.o));
  document.querySelectorAll('[data-f]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.f===s.f));
  $('sign').hidden=!(betaald()&&R.free);$('msg').textContent='';
