@@ -61,14 +61,14 @@ window.SignReader=(()=>{
   return best}
 
  // Zoekt een blauw bord met een witte P. Twee tekens naast elkaar onder de P (hand met pas, hand met munt) = betaald. Een rolstoel = gehandicaptenplek.
- // Eerst fel blauw. Lukt dat niet, dan ook valer blauw, door licht op het bord.
+ // Eerst fel blauw. Lukt dat niet, dan ook valer blauw, door licht op het bord. Daarna ook donker blauw: in de avond is het bord veel donkerder dan de lucht of een lamp.
  function panel(src){
   const c=canvas(src,480),w=c.width,h=c.height,d=c.getContext('2d').getImageData(0,0,w,h).data;let found=null;
-  for(const pale of[.7,.62,.55]){const z=plain(d,w,h,pale);if(z==='paid'||z==='gpk')return z;found||=z}
+  for(const dark of[.35,.18])for(const pale of[.7,.62,.55]){const z=plain(d,w,h,pale,dark);if(z==='paid'||z==='gpk')return z;found||=z}
   return found}
- function plain(d,w,h,pale){
+ function plain(d,w,h,pale,dark){
   const m=new Uint8Array(w*h);let top=0;for(let i=0;i<m.length;i++)top=Math.max(top,d[i*4+2]);
-  for(let i=0;i<m.length;i++){const r=d[i*4],g=d[i*4+1],b=d[i*4+2];m[i]=b>top*.35&&(b-r)/b>pale&&b>g*1.25?1:0}
+  for(let i=0;i<m.length;i++){const r=d[i*4],g=d[i*4+1],b=d[i*4+2];m[i]=b>top*dark&&(b-r)/b>pale&&b>g*1.25?1:0}
   // Aaneengesloten vlakken met waarde v binnen een kader
   const parts=(a,W,H,v)=>{const s=new Uint8Array(W*H),out=[];for(let i=0;i<a.length;i++){if(a[i]!==v||s[i])continue;
     const p=[i];s[i]=1;let x0=W,x1=0,y0=H,y1=0;for(let n=0;n<p.length;n++){const j=p[n],x=j%W,y=(j-x)/W;if(x<x0)x0=x;if(x>x1)x1=x;if(y<y0)y0=y;if(y>y1)y1=y;
@@ -79,7 +79,8 @@ window.SignReader=(()=>{
    const W=b.w,H=b.h,a=new Uint8Array(W*H);for(const j of b.p){const x=j%w;a[((j-x)/w-b.y0)*W+x-b.x0]=1}
    // Alleen vlakken die helemaal door blauw omringd zijn
    const inner=parts(a,W,H,0).filter(q=>q.x0>0&&q.y0>0&&q.x1<W-1&&q.y1<H-1&&q.p.length>=6);
-   let tilt;const P=inner.filter(q=>q.h>H*.2&&q.h>q.w*1.05&&q.h<q.w*2.6).sort((a,b)=>b.p.length-a.p.length).find(q=>[0,-6,6,-12,12,-18,18].some(deg=>{
+   // Van dichtbij en van onderen lijkt de letter breder dan hoog
+   let tilt;const P=inner.filter(q=>q.h>H*.2&&q.h>q.w*.7&&q.h<q.w*2.6).sort((a,b)=>b.p.length-a.p.length).find(q=>[0,-6,6,-12,12,-18,18].some(deg=>{
     // Zet de letter recht en kijk of het een P is: steel links, open oog, niets rechtsonder
     const C=Math.cos(deg*Math.PI/180),S=Math.sin(deg*Math.PI/180);let u0=1e9,u1=-1e9,v0=1e9,v1=-1e9;
     for(const j of q.p){const x=j%W,y=(j-x)/W,u=x*C+y*S,v=y*C-x*S;if(u<u0)u0=u;if(u>u1)u1=u;if(v<v0)v0=v;if(v>v1)v1=v}
@@ -94,8 +95,9 @@ window.SignReader=(()=>{
     if(v0>foot)sg.push({u0,u1,v0,v1,n:q.p.length})}
    sg.sort((a,b)=>a.u0-b.u0);const gr=[];for(const q of sg){const g=gr.at(-1);if(g&&q.u0<=g.u1){g.u1=Math.max(g.u1,q.u1);g.v0=Math.min(g.v0,q.v0);g.v1=Math.max(g.v1,q.v1);g.n+=q.n}else gr.push({...q})}
    const all=gr.reduce((n,g)=>n+g.n,0),big=gr.filter(g=>g.n>all*.08);
-   // Handjes zijn breed; cijfers en letters zijn smal en hoog
-   const two=big.length===2&&big.every(g=>g.n>all*.25&&g.u1-g.u0>pw*.35&&g.u1-g.u0>(g.v1-g.v0)*.8);
+   // Handjes zijn breed; cijfers en letters zijn smal en hoog. Is de P platgedrukt, dan zijn de tekens dat ook.
+   const flat=Math.min(1,P.h/P.w/1.5);
+   const two=big.length===2&&big.every(g=>g.n>all*.25&&g.u1-g.u0>pw*.35&&g.u1-g.u0>(g.v1-g.v0)*.8/flat);
    if(two)return'paid';found='p';
    const own=new Set(P.p.map(j=>((j-j%W)/W+b.y0)*w+j%W+b.x0)),q=corners(b.p.map(j=>[j%w,(j-j%w)/w]));
    if(q&&wheelchair(q,(x,y)=>x>=0&&y>=0&&x<w&&y<h&&m[y*w+x]!==1&&!own.has(y*w+x)?1:0)>LIKE)return'gpk'}
