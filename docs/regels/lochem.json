@@ -17,7 +17,7 @@
   "regels": {
     "start": {
       "kop": "Nee, parkeren is gratis",
-      "uitleg": "In Lochem hoef je op straat niet te betalen. Tik hieronder aan wat je ziet.",
+      "uitleg": "In Lochem hoef je op straat niet te betalen. Tik aan wat je ziet.",
       "doen": [
         "Leg je kaart goed zichtbaar achter de voorruit."
       ],

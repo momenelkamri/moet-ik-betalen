@@ -12,7 +12,7 @@
   "regels": {
     "start": {
       "kop": "Nee, gratis met je kaart",
-      "uitleg": "Alleen op parkeerterrein Scheendijk-Noord in Breukelen is betaald parkeren. Met je kaart hoef je daar niet te betalen. Tik hieronder aan wat je ziet.",
+      "uitleg": "Alleen op parkeerterrein Scheendijk-Noord in Breukelen is betaald parkeren. Met je kaart hoef je daar niet te betalen. Tik aan wat je ziet.",
       "doen": [
         "Leg je kaart goed zichtbaar achter de voorruit."
       ],

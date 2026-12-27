@@ -9,6 +9,9 @@ const landelijk = lees('landelijk.json');
 const gemeenten = readdirSync(map).filter(f => f.endsWith('.json') && !['landelijk.json', 'index.json'].includes(f));
 const NODIG = ['start', 'gpk', 'paid', 'blue', 'permit', 'e1', 'e2', 'yellow', 'solid', 'none'];
 const index = lees('index.json');
+// Een kop over betalen begint met "Ja" of "Nee". Alleen als de app het niet weet, mag het een van deze koppen zijn.
+const WEET_NIET = ['Betaal voor de zekerheid', 'Kijk goed op de automaat', 'Je mag hier staan'];
+const HANGT_AF = ['Dat hangt af van je plek', 'Kies wat je ziet'];
 
 function controleer(bestand, data) {
   for (const [id, bron] of Object.entries(data.bronnen)) {
@@ -22,6 +25,10 @@ function controleer(bestand, data) {
     assert.ok(regel.kop && regel.uitleg && regel.doen.length, `${plek} is niet compleet`);
     for (const b of regel.bronnen) assert.ok(data.bronnen[b], `${plek} verwijst naar onbekende bron ${b}`);
     // "advies" is geen regel maar uitleg, zoals "kijk op het bord". Alleen start en none mogen dat zijn.
+    const mag = id === 'start' ? HANGT_AF : ['gpk', 'paid', 'free', 'unsure'].includes(id) && WEET_NIET;
+    if (mag) assert.ok(/^(Ja|Nee)\b/.test(regel.kop) || mag.includes(regel.kop), `${plek}: kop "${regel.kop}" begint niet met Ja of Nee`);
+    // De keuzes staan bij "start" boven dit antwoord en daarna eronder.
+    if (id === 'start') assert.doesNotMatch(regel.uitleg, /hieronder/, `${plek}: schrijf "Tik aan wat je ziet."`);
     if (regel.advies) assert.ok(bestand === 'landelijk.json' && ['start', 'none'].includes(id), `${plek} mag geen advies zijn`);
     else assert.ok(regel.bronnen.length, `${plek} heeft geen bron`);
   }

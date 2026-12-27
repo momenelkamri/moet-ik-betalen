@@ -11,8 +11,8 @@
   },
   "regels": {
     "start": {
-      "kop": "Dat hangt van de plek af",
-      "uitleg": "Op een gehandicaptenplek sta je de eerste 3 uur gratis. Op een gewone betaalde plek betaal je. Tik hieronder aan wat je ziet.",
+      "kop": "Dat hangt af van je plek",
+      "uitleg": "Op een gehandicaptenplek sta je de eerste 3 uur gratis. Op een gewone betaalde plek betaal je. Tik aan wat je ziet.",
       "doen": [
         "Leg je kaart goed zichtbaar achter de voorruit.",
         "Leg ook je parkeerschijf neer, met je aankomsttijd."
@@ -22,7 +22,7 @@
       ]
     },
     "gpk": {
-      "kop": "Eerste 3 uur gratis",
+      "kop": "Nee, eerste 3 uur gratis",
       "uitleg": "Moet je in deze straat betalen? Op een gehandicaptenplek zijn de eerste 3 uur gratis.",
       "doen": [
         "Leg je kaart goed zichtbaar achter de voorruit.",

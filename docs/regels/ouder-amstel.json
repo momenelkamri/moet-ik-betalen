@@ -12,7 +12,7 @@
   "regels": {
     "start": {
       "kop": "Nee, gratis met je kaart",
-      "uitleg": "Waar je op straat moet betalen, is het met je kaart gratis. Tik hieronder aan wat je ziet.",
+      "uitleg": "Waar je op straat moet betalen, is het met je kaart gratis. Tik aan wat je ziet.",
       "doen": [
         "Leg je kaart goed zichtbaar achter de voorruit."
       ],

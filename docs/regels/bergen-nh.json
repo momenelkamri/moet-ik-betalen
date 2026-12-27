@@ -22,7 +22,7 @@
   "regels": {
     "start": {
       "kop": "Dat hangt af van je plek",
-      "uitleg": "Op een gehandicaptenplek is je kaart genoeg. Op een betaalde plek is het gratis als je je kenteken aanmeldt. Tik hieronder aan wat je ziet.",
+      "uitleg": "Op een gehandicaptenplek is je kaart genoeg. Op een betaalde plek is het gratis als je je kenteken aanmeldt. Tik aan wat je ziet.",
       "doen": [
         "Leg je kaart goed zichtbaar achter de voorruit."
       ],
@@ -44,7 +44,7 @@
       ]
     },
     "paid": {
-      "kop": "Gratis, maar eerst aanmelden",
+      "kop": "Nee, maar eerst aanmelden",
       "uitleg": "Alleen je papieren kaart is hier niet genoeg. Meld je kenteken aan in de app ParkerenPlus of gebruik de gratis GPK-vergunning van Bergen.",
       "doen": [
         "Meld je kenteken aan in ParkerenPlus voordat je wegloopt.",

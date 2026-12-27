@@ -21,8 +21,8 @@
   },
   "regels": {
     "start": {
-      "kop": "Eerste 2 uur gratis",
-      "uitleg": "Waar je moet betalen, parkeer je met je kaart en parkeerschijf maximaal 2 uur gratis. Tik hieronder aan wat je ziet.",
+      "kop": "Nee, eerste 2 uur gratis",
+      "uitleg": "Waar je moet betalen, parkeer je met je kaart en parkeerschijf maximaal 2 uur gratis. Tik aan wat je ziet.",
       "doen": [
         "Leg je kaart goed zichtbaar achter de voorruit.",
         "Leg ook je parkeerschijf neer, met je aankomsttijd."
@@ -33,7 +33,7 @@
       ]
     },
     "gpk": {
-      "kop": "Eerste 2 uur gratis",
+      "kop": "Nee, eerste 2 uur gratis",
       "uitleg": "Moet je in deze straat betalen? Dan is het met je kaart en parkeerschijf maximaal 2 uur gratis.",
       "doen": [
         "Leg je kaart goed zichtbaar achter de voorruit.",
@@ -49,7 +49,7 @@
       ]
     },
     "paid": {
-      "kop": "Eerste 2 uur gratis",
+      "kop": "Nee, eerste 2 uur gratis",
       "uitleg": "Met je kaart en parkeerschijf parkeer je hier maximaal 2 uur gratis.",
       "doen": [
         "Leg je kaart goed zichtbaar achter de voorruit.",

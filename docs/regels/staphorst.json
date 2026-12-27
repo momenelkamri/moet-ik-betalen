@@ -17,7 +17,7 @@
   "regels": {
     "start": {
       "kop": "Nee, parkeren is gratis",
-      "uitleg": "In Staphorst is er geen betaald parkeren op straat. Er kunnen wel blauwe zones zijn. Tik hieronder aan wat je ziet.",
+      "uitleg": "In Staphorst is er geen betaald parkeren op straat. Er kunnen wel blauwe zones zijn. Tik aan wat je ziet.",
       "doen": [
         "Leg je kaart goed zichtbaar achter de voorruit."
       ],

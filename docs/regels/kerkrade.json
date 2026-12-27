@@ -11,8 +11,8 @@
   },
   "regels": {
     "start": {
-      "kop": "De eerste 3 uur niet",
-      "uitleg": "Met je kaart en je parkeerschijf parkeer je in Kerkrade maximaal 3 uur gratis op straat. Betaal je pas bij vertrek? Dan is het niet gratis. Tik hieronder aan wat je ziet.",
+      "kop": "Nee, eerste 3 uur gratis",
+      "uitleg": "Met je kaart en je parkeerschijf parkeer je in Kerkrade maximaal 3 uur gratis op straat. Betaal je pas bij vertrek? Dan is het niet gratis. Tik aan wat je ziet.",
       "doen": [
         "Leg je kaart goed zichtbaar achter de voorruit.",
         "Leg ook je parkeerschijf neer, met je aankomsttijd."
@@ -22,7 +22,7 @@
       ]
     },
     "gpk": {
-      "kop": "De eerste 3 uur niet",
+      "kop": "Nee, eerste 3 uur gratis",
       "uitleg": "Met je kaart en je parkeerschijf parkeer je hier maximaal 3 uur gratis.",
       "doen": [
         "Leg je kaart goed zichtbaar achter de voorruit.",
@@ -35,7 +35,7 @@
       ]
     },
     "paid": {
-      "kop": "De eerste 3 uur niet",
+      "kop": "Nee, eerste 3 uur gratis",
       "uitleg": "Met je kaart en je parkeerschijf parkeer je hier maximaal 3 uur gratis.",
       "doen": [
         "Leg je kaart goed zichtbaar achter de voorruit.",
