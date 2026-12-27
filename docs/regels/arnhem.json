@@ -16,8 +16,8 @@
   },
   "regels": {
     "start": {
-      "kop": "Alleen gratis met vergunning",
-      "uitleg": "In Arnhem is je kaart niet genoeg om gratis te parkeren. Je hebt ook een gratis vergunning van de gemeente nodig. Tik hieronder aan wat je ziet.",
+      "kop": "Ja, behalve met vergunning",
+      "uitleg": "In Arnhem is je kaart niet genoeg om gratis te parkeren. Je hebt ook een gratis vergunning van de gemeente nodig. Tik aan wat je ziet.",
       "doen": [
         "Vraag de gratis parkeervergunning voor kaarthouders aan bij de gemeente. Dat kan ook voor één dag.",
         "Zorg dat het kenteken is aangemeld voordat je parkeert.",
@@ -30,7 +30,7 @@
       ]
     },
     "gpk": {
-      "kop": "Alleen gratis met vergunning",
+      "kop": "Ja, behalve met vergunning",
       "uitleg": "Moet je in deze straat betalen? Dan is je kaart niet genoeg. Je hebt ook een gratis vergunning van de gemeente nodig.",
       "doen": [
         "Vraag de gratis parkeervergunning voor kaarthouders aan bij de gemeente. Dat kan ook voor één dag.",
@@ -45,7 +45,7 @@
       ]
     },
     "paid": {
-      "kop": "Alleen gratis met vergunning",
+      "kop": "Ja, behalve met vergunning",
       "uitleg": "Met je kaart en een gratis vergunning van de gemeente betaal je hier niet. Met alleen je kaart wel.",
       "doen": [
         "Vraag de gratis parkeervergunning voor kaarthouders aan bij de gemeente. Dat kan ook voor één dag.",

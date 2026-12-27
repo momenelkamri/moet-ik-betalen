@@ -22,7 +22,7 @@
   "regels": {
     "start": {
       "kop": "Dat hangt af van je plek",
-      "uitleg": "Op een gehandicaptenplek op straat is je kaart genoeg. Op een gewone betaalde plek sta je alleen gratis als je bent aangemeld in de app ParkerenPlus. Tik hieronder aan wat je ziet.",
+      "uitleg": "Op een gehandicaptenplek op straat is je kaart genoeg. Op een gewone betaalde plek sta je alleen gratis als je bent aangemeld in de app ParkerenPlus. Tik aan wat je ziet.",
       "doen": [
         "Leg je kaart goed zichtbaar achter de voorruit."
       ],
@@ -46,7 +46,7 @@
       ]
     },
     "paid": {
-      "kop": "Alleen gratis met de app",
+      "kop": "Ja, behalve met de app",
       "uitleg": "Je papieren kaart is hier niet genoeg. Je staat alleen gratis als je bent aangemeld in de app ParkerenPlus.",
       "doen": [
         "Meld je aan in ParkerenPlus. Dat doe je met DigiD.",

@@ -21,8 +21,8 @@
   },
   "regels": {
     "start": {
-      "kop": "Eerste 3 uur gratis",
-      "uitleg": "Waar je op straat moet betalen, parkeer je met je kaart de eerste 3 uur gratis. Daarna betaal je. Tik hieronder aan wat je ziet.",
+      "kop": "Nee, eerste 3 uur gratis",
+      "uitleg": "Waar je op straat moet betalen, parkeer je met je kaart de eerste 3 uur gratis. Daarna betaal je. Tik aan wat je ziet.",
       "doen": [
         "Leg je kaart goed zichtbaar achter de voorruit.",
         "Leg ook je parkeerschijf neer, met je aankomsttijd."
@@ -34,7 +34,7 @@
       ]
     },
     "gpk": {
-      "kop": "Eerste 3 uur gratis",
+      "kop": "Nee, eerste 3 uur gratis",
       "uitleg": "Moet je in deze straat betalen? Dan geldt dat ook op een gehandicaptenplek. Met je kaart zijn de eerste 3 uur gratis.",
       "doen": [
         "Leg je kaart goed zichtbaar achter de voorruit.",
@@ -50,7 +50,7 @@
       ]
     },
     "paid": {
-      "kop": "Eerste 3 uur gratis",
+      "kop": "Nee, eerste 3 uur gratis",
       "uitleg": "Met je kaart parkeer je op straat de eerste 3 uur gratis.",
       "doen": [
         "Leg je kaart goed zichtbaar achter de voorruit.",

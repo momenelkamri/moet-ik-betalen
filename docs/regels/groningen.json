@@ -11,8 +11,8 @@
   },
   "regels": {
     "start": {
-      "kop": "De eerste 3 uur niet",
-      "uitleg": "Met je kaart en je parkeerschijf parkeer je in Groningen maximaal 3 uur gratis op een betaalde plek. Tik hieronder aan wat je ziet.",
+      "kop": "Nee, eerste 3 uur gratis",
+      "uitleg": "Met je kaart en je parkeerschijf parkeer je in Groningen maximaal 3 uur gratis op een betaalde plek. Tik aan wat je ziet.",
       "doen": [
         "Leg je kaart goed zichtbaar achter de voorruit.",
         "Leg ook je parkeerschijf neer, met je aankomsttijd."
@@ -22,7 +22,7 @@
       ]
     },
     "gpk": {
-      "kop": "De eerste 3 uur niet",
+      "kop": "Nee, eerste 3 uur gratis",
       "uitleg": "Moet je hier normaal betalen? Dan is het met je kaart en je parkeerschijf maximaal 3 uur gratis.",
       "doen": [
         "Leg je kaart goed zichtbaar achter de voorruit.",
@@ -35,7 +35,7 @@
       ]
     },
     "paid": {
-      "kop": "De eerste 3 uur niet",
+      "kop": "Nee, eerste 3 uur gratis",
       "uitleg": "Met je kaart en je parkeerschijf parkeer je hier maximaal 3 uur gratis.",
       "doen": [
         "Leg je kaart goed zichtbaar achter de voorruit.",

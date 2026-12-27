@@ -27,7 +27,7 @@
   "regels": {
     "start": {
       "kop": "Nee, parkeren is gratis",
-      "uitleg": "In Rhenen is parkeren op straat gratis. Er kunnen wel blauwe zones zijn. Tik hieronder aan wat je ziet.",
+      "uitleg": "In Rhenen is parkeren op straat gratis. Er kunnen wel blauwe zones zijn. Tik aan wat je ziet.",
       "doen": [
         "Leg je kaart goed zichtbaar achter de voorruit."
       ],

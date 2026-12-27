@@ -16,8 +16,8 @@
   },
   "regels": {
     "start": {
-      "kop": "Meestal niet",
-      "uitleg": "Je betaalt alleen op parkeerterrein Achterbos in Vinkeveen. Daar betaal je ook met je kaart. Tik hieronder aan wat je ziet.",
+      "kop": "Nee, meestal niet",
+      "uitleg": "Je betaalt alleen op parkeerterrein Achterbos in Vinkeveen. Daar betaal je ook met je kaart. Tik aan wat je ziet.",
       "doen": [
         "Leg je kaart goed zichtbaar achter de voorruit."
       ],

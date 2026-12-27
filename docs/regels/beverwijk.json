@@ -17,7 +17,7 @@
   "regels": {
     "start": {
       "kop": "Nee, gratis met je kaart",
-      "uitleg": "Met je kaart betaal je in Beverwijk niet waar betaald parkeren geldt. Tik hieronder aan wat je ziet.",
+      "uitleg": "Met je kaart betaal je in Beverwijk niet waar betaald parkeren geldt. Tik aan wat je ziet.",
       "doen": [
         "Leg je kaart goed zichtbaar achter de voorruit."
       ],
