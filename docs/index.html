@@ -69,14 +69,26 @@ button,.photo{font:600 1.125rem/1.25 Overpass,Arial,sans-serif;min-height:56px;p
 #q{width:100%;min-height:56px;padding:12px 16px;font:1.125rem/1.25 Overpass,Arial,sans-serif;border:2px solid var(--line);border-radius:12px;background:var(--bg);color:var(--ink)}
 #found p{margin:14px auto}
 .opts button:has(svg){display:grid;grid-template-columns:56px minmax(0,1fr);gap:14px;align-items:center}.opts svg{width:56px;height:64px}
+/* Eerste bezoek (body.nieuw): eerst vertellen waar de app voor is, dan vragen waar je bent. Wie al een plaats heeft, ziet dit niet. */
+#sub{font-weight:600;line-height:1.3;margin-top:2px}
+body:not(.nieuw) :is(#sub,#welkom,#stap,#prive),.nieuw #answer :is(.sign,#why,#todo,#fout){display:none}
+.nieuw :is(#welkom,#waar,#answer){background:var(--blue);color:#fff}
+#welkom{padding-block:24px 4px}#welkom h2{font-size:clamp(1.75rem,8vw,3rem);font-weight:800;line-height:1.08;margin:0}#welkom p{margin-top:14px}
+.nieuw #waar{padding-block:8px 0}.nieuw #waar .row{grid-template-columns:1fr}.nieuw #loc{background:var(--sun);color:#111;border-color:var(--sun)}
+#prive:has(+#locmsg:not(:empty)){display:none}
+.nieuw #answer{padding-block:12px 24px}.nieuw #say{background:transparent;color:#fff;border-color:#fff}
 [hidden]{display:none!important}
 a{color:var(--link)}
 footer{background:var(--soft)}
 small{font-size:1rem}
-</style></head><body>
-<header><div><h1>Moet ik betalen?</h1><button id="size" aria-pressed="false">Grotere tekst</button></div></header>
+</style></head><body class="nieuw">
+<script>try{if(localStorage.gemeente)document.body.className=''}catch{}</script>
+<header><div><h1>Moet ik betalen?</h1><button id="size" aria-pressed="false">Grotere tekst</button></div><p id="sub">Parkeren met een gehandicaptenparkeerkaart</p></header>
 <main>
-<section id="waar"><div class="row two"><button id="loc">Gebruik mijn locatie</button><button id="other" aria-expanded="false" aria-controls="zoek">Zoek plaats</button></div>
+<section id="welkom"><div class="sign"><h2 id="wkop">Zie snel of je moet betalen</h2><div id="wbeeld"></div></div>
+<p id="wuitleg">Je ziet ook hoe lang je mag staan en wat je achter de voorruit legt.</p></section>
+<section id="waar"><h2 id="stap">Waar ben je?</h2><div class="row two"><button id="loc">Gebruik mijn locatie</button><button id="other" aria-expanded="false" aria-controls="zoek">Zoek plaats</button></div>
+<p id="prive">Je locatie blijft op je eigen apparaat.</p>
 <p id="locmsg" role="status"></p><div class="opts" id="near"></div>
 <form id="zoek" role="search" hidden><label for="q">Typ een stad, dorp of gemeente</label><input id="q" type="search" autocomplete="off" autocapitalize="words" spellcheck="false" enterkeyhint="search"><p id="qmsg" role="status"></p><div class="opts" id="qres"></div></form></section>
 <section id="answer"><div id="gekozen" hidden><div id="waarrij"><p id="place" role="status"></p><button id="wijzigplaats"></button></div><div><p id="keus" role="status"></p><button id="wijzig"></button></div></div>
@@ -107,7 +119,8 @@ small{font-size:1rem}
 const $=i=>document.getElementById(i);
 // De regels staan in regels/*.json. Regels van de gemeente gaan voor de landelijke regels.
 const plain=(kop,uitleg,doen=[])=>({start:{kop,uitleg,doen}});
-const WAAR=plain('Waar ben je?','Gebruik je locatie of zoek je plaats. Daarna zie je de regels.');
+// Zelfde tekst als het welkom bovenaan, zodat "Lees voor" zegt wat er staat.
+const WAAR=plain($('sub').textContent+'. '+$('wkop').textContent,$('wuitleg').textContent,['Waar ben je? Gebruik je locatie of zoek je plaats.']);
 const FOUT=plain('Dat weet ik nu niet','De regels konden niet laden. Kijk zelf op het bord, of probeer het later opnieuw.');
 const ONBEKEND={kop:'Dat weten we nog niet',uitleg:'Deze regel hebben we voor {gemeente} nog niet gecontroleerd.',doen:['Kijk goed op het bord en bij de automaat.','Twijfel je? Bel de gemeente.']};
 // Geen regel, maar wat er op het bord staat. Alleen nadat iemand "Ja, klopt" zegt.
@@ -129,7 +142,7 @@ const OUD_NA=183*24*60*60*1000;
 const datum=d=>new Date(d+'T12:00').toLocaleDateString('nl-NL',{day:'numeric',month:'long',year:'numeric'});
 const oud=ids=>{const d=(ids||[]).map(i=>B[i]?.gecontroleerd).filter(Boolean).sort()[0];
  return d&&Date.now()-new Date(d+'T12:00')>OUD_NA?'Let op: deze regel is voor het laatst gecontroleerd op '+datum(d)+'. Kijk extra goed op het bord en bij de automaat.':''};
-let R=plain('Even laden…',''),G={naam:''},B={},keuze=0,plek='';
+let R=WAAR,G={naam:''},B={},keuze=0,plek='';
 // Wie Hoofddorp kiest, moet Hoofddorp terugzien en niet alleen Haarlemmermeer.
 const waar=()=>plek?plek+' (gemeente '+G.naam+')':'de gemeente '+G.naam;
 // Zet tekst neer en onthoudt hoe lang het langste woord is, zodat de CSS het passend kan maken.
@@ -193,7 +206,9 @@ function vind(vanzelf=false){
  },e=>{if(mijn===zoekbeurt)zeg(e.code===1?'Je locatie mag niet worden gebruikt. Zoek je plaats zelf.':'Je locatie is niet gevonden. Zoek je plaats zelf.',true)},
  {enableHighAccuracy:true,timeout:15000,maximumAge:60000})}
 $('loc').onclick=()=>vind();
-$('other').onclick=()=>{const aan=$('zoek').hidden;open(aan);if(aan)$('q').focus()};
+$('other').onclick=()=>{const aan=$('zoek').hidden;open(aan);if(!aan)return;
+ // Bij het eerste bezoek staat het zoekveld laag. Zet het bovenaan, anders vallen de resultaten achter het toetsenbord.
+ const laag=document.body.classList.contains('nieuw');$('q').focus({preventScroll:laag});if(laag)$('zoek').scrollIntoView({behavior:rustig()})};
 let typ=0;
 $('q').oninput=async()=>{const mijn=++typ,q=$('q').value.trim();
  if(q.length<2){$('qmsg').textContent='';$('qres').replaceChildren();return}
@@ -227,7 +242,10 @@ function cur(){const k=betaald()&&s.f==='ja'?'free':betaald()&&s.f==='?'?'unsure
  return {kop:c.kop,uitleg:invul(c.uitleg),doen:c.doen.map(invul),oud:oud(c.bronnen)}}
 // Verandert alleen wat nieuw is. Anders leest een schermlezer het hele antwoord opnieuw voor, bijvoorbeeld na "Grotere tekst".
 let getoond='';
-function draw(){const c=cur(),nu=JSON.stringify(c);if(nu!==getoond){getoond=nu;past($('head'),c.kop);$('why').textContent=c.uitleg;$('todo').replaceChildren(...c.doen.map(x=>{const li=document.createElement('li');li.textContent=x;return li}));$('oud').textContent=c.oud;$('oud').hidden=!c.oud}
+let vorige,plaats;try{vorige=localStorage.gemeente;plaats=localStorage.plaats}catch{}
+if(vorige)R=plain('Even laden…','');
+$('wbeeld').innerHTML=icon('gpk');
+function draw(){document.body.classList.toggle('nieuw',!s.o&&R.start===WAAR.start);const c=cur(),nu=JSON.stringify(c);if(nu!==getoond){getoond=nu;past($('head'),c.kop);$('why').textContent=c.uitleg;$('todo').replaceChildren(...c.doen.map(x=>{const li=document.createElement('li');li.textContent=x;return li}));$('oud').textContent=c.oud;$('oud').hidden=!c.oud}
  toonKeuze();
  document.querySelectorAll('[data-o]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.o===s.o));
  document.querySelectorAll('[data-f]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.f===s.f));
@@ -290,7 +308,6 @@ const h=window.claude?.hot;h?.snapshot?.(()=>s);
 const start=d=>{if(d&&'o'in d)s={...s,...d};draw()};
 draw();h?.ready?h.ready(start):start(h?.data);
 // Eerst de laatst gekozen gemeente. Is locatie al toegestaan, dan daarna meteen waar je nu bent.
-let vorige,plaats;try{vorige=localStorage.gemeente;plaats=localStorage.plaats}catch{}
 kies(vorige,plaats).then(async()=>{if(G.naam)$('locmsg').textContent='Je ziet '+waar()+', je laatste keuze. Ben je ergens anders? Gebruik dan je locatie.';
  try{if((await navigator.permissions.query({name:'geolocation'})).state==='granted')vind(true)}catch{}});
 }</script></body></html>
