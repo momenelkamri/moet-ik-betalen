@@ -25,6 +25,7 @@ Richt je op WCAG 2.2 AA. Knoppen minstens 44 px hoog, alles werkt met toetsenbor
 - `docs/index.html`: scherm en keuzes (`O`). Is de plaats bekend maar nog niets gekozen, dan zet `orden()` de keuzes boven het antwoord. Na elke keuze zet `go()` de focus op het antwoord of de volgende vraag. `MELDADRES` is het e-mailadres achter de knop "Klopt dit niet?" en `TELCODE` de code van het GoatCounter-account. Leeg betekent uit.
 - `docs/privacy.html`: privacyverklaring. Pas die aan als er iets verandert aan wat de app bewaart of verstuurt. Zet er nooit de naam of het adres van de eigenaar in.
 - `docs/reader.js`: `shape` (rond bord), `panel` (blauw P-bord, met rolstoel of handjes), `words` (tekst lezen), `meaning` (tekst naar regel).
+- `docs/manifest.json`: maakt de app installeerbaar. Chrome op Android heeft de naam, `start_url`, `display` en de iconen van 192 en 512 px nodig.
 - `docs/beeld/`: icoon en voorbeeld bij delen. Niet met de hand aanpassen, maar maken met `node hulp/maak-beeld.cjs` (heeft Playwright nodig).
 - `docs/lib/`: Tesseract.js 7.0.0. Niet met de hand aanpassen.
 
@@ -45,5 +46,5 @@ Elke regel is `[bord, variant, goed, uitkomst]`. Bekende missers zijn kleine of 
 2. Testen op echte telefoons en met eigen straatfoto's.
 3. Meer gemeenten toevoegen in `docs/regels/`. Let op: op lokaleregelgeving.overheid.nl altijd kijken welke versie nu geldt.
    Zwolle: de website blokkeert automatisch lezen, dus zelf nalezen. Amstelveen stapt over op een digitale kaart: ingangsdatum nog uitzoeken.
-4. Installeerbaar maken (PWA) en offline laten werken.
+4. Offline laten werken (installeren kan al). Let op: toon nooit ongemerkt oude regels.
 5. Krijgt de site een eigen domein? Pas dan de `og:`-adressen in `docs/index.html` aan.

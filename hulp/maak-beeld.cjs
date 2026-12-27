@@ -20,7 +20,10 @@ const letter = readFileSync(path.join(docs, 'lettertype', 'overpass.woff2')).toS
   };
   await maak('icoon-48.png', 48, 48, icoon);
   // Een telefoon rondt de hoeken zelf af, dus dit icoon is een vol vierkant.
-  await maak('icoon-180.png', 180, 180, icoon.replace(' rx="12"', ''));
+  const vierkant = icoon.replace(' rx="12"', '');
+  for (const maat of [180, 192, 512]) await maak(`icoon-${maat}.png`, maat, maat, vierkant);
+  // Android kan er een rondje uit snijden. Daarom staat de P hier kleiner, met meer blauw eromheen.
+  await maak('icoon-rond-512.png', 512, 512, vierkant.replace('<path ', '<path transform="translate(6.4 6.4) scale(.8)" '));
   await maak('delen.png', 1200, 630, `<div style="width:1200px;height:630px;background:#0b4ea2;color:#fff;display:grid;grid-template-columns:1fr 320px;gap:56px;align-items:center;padding:0 80px">
     <div><div style="font-size:108px;font-weight:800;line-height:1.02">Moet ik betalen?</div>
     <div style="font-size:42px;font-weight:600;line-height:1.3;margin-top:32px">Parkeerhulp voor mensen met een gehandicaptenparkeerkaart</div></div>${bord}</div>`);

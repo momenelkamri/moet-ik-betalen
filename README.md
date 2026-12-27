@@ -31,6 +31,7 @@ De app telt bezoeken en fouten met [GoatCounter](https://www.goatcounter.com), z
 | `docs/kaart/` | Gemeentegrenzen en plaatsnamen |
 | `hulp/` | Script dat `docs/kaart/` maakt |
 | `docs/reader.js` | Herkent borden aan vorm en tekst |
+| `docs/manifest.json` | Maakt de app installeerbaar op je telefoon |
 | `docs/lettertype/` | Lettertype Overpass |
 | `docs/beeld/` | Icoon en voorbeeld bij delen. Maken met `node hulp/maak-beeld.cjs` |
 | `docs/lib/` | Software van anderen voor het lezen van tekst |
