@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://momenelkamri.github.io/moet-ik-betalen/sitemap.xml
