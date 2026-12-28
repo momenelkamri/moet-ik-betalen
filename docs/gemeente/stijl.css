@@ -1,0 +1,34 @@
+/* Stijl van de gewone pagina's (gemeente/ en landelijke-regels/). Kleuren en letter zijn gelijk aan de app. */
+@font-face{font-family:Overpass;font-weight:100 900;font-display:swap;src:url(../lettertype/overpass.woff2) format("woff2")}
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0c1420);--ink:light-dark(#111820,#f3f6fa);--soft:light-dark(#e9f0fa,#1a2738);--line:light-dark(#5a6b80,#8fa3bb);--blue:#0b4ea2;--link:light-dark(#0b4ea2,#9cc7ff);--sun:#ffd21f}
+*{box-sizing:border-box}
+html.big{font-size:125%}
+body{margin:0;background:var(--bg);color:var(--ink);font:1.125rem/1.5 Overpass,Arial,sans-serif;overflow-wrap:break-word}
+header,main,footer{max-width:792px;margin:auto;padding:12px 16px}
+header p{margin:0}
+/* Het woord "gehandicaptenparkeerkaart" moet ook op een smal scherm op één regel passen. */
+h1{font-size:min(1.75rem,6.4vw);line-height:1.2;margin:8px 0 20px}
+h2{font-size:1.5rem;line-height:1.2;margin:36px 0 12px}
+h3{font-size:1.25rem;line-height:1.2;margin:0 0 4px}
+p{margin:0 0 12px}
+ul{margin:0 0 12px;padding-left:1.3em}
+li{margin-bottom:8px}
+a{color:var(--link)}
+header a,footer a{display:inline-block;padding:10px 0;font-weight:600}
+footer p:last-child a{margin-right:20px}
+footer{margin-top:32px;background:var(--soft)}
+.kop{font-size:1.375rem;font-weight:800;line-height:1.2}
+#antwoord{background:var(--blue);color:#fff;border-radius:12px;padding:20px;margin-bottom:20px}
+#antwoord h2{font-size:1.25rem;margin:0 0 6px}
+#antwoord .kop{font-size:clamp(1.75rem,8vw,2.75rem);line-height:1.08}
+#antwoord p:has(time){margin:0}#oud{margin:12px 0 0}
+.knop{display:block;padding:15px 18px;border-radius:12px;background:var(--sun);color:#111;font-weight:600;text-align:center}
+.bord{display:grid;grid-template-columns:56px minmax(0,1fr);gap:16px;padding:18px 0;border-top:2px solid var(--line)}
+.bord>div{grid-column:2}
+.bord svg{width:56px;height:70px}
+.gemeenten{list-style:none;padding:0}
+.gemeenten li{display:flex;flex-wrap:wrap;gap:0 16px;align-items:center;justify-content:space-between;margin:0;border-top:1px solid var(--line)}
+.gemeenten li{padding:4px 0}
+.gemeenten a{padding:8px 0;font-weight:600}
+:focus-visible{outline:4px solid var(--sun);outline-offset:3px;box-shadow:0 0 0 3px #111}
+[hidden]{display:none!important}

@@ -27,9 +27,10 @@ De app telt bezoeken en fouten met [GoatCounter](https://www.goatcounter.com), z
 | `docs/` | De app. Dit is wat GitHub Pages online zet. |
 | `docs/index.html` | Scherm en vragen |
 | `docs/regels/` | Parkeerregels, elk met bron en controledatum |
+| `docs/gemeente/`, `docs/landelijke-regels/` | Gewone pagina's met de regels, voor zoekmachines. Maken met `node hulp/maak-paginas.mjs` |
 | `docs/plaats.js` | Zoekt je gemeente op locatie of naam |
 | `docs/kaart/` | Gemeentegrenzen en plaatsnamen |
-| `hulp/` | Script dat `docs/kaart/` maakt |
+| `hulp/` | Scripts die de kaart, het beeld en de pagina's per gemeente maken |
 | `docs/reader.js` | Herkent borden aan vorm en tekst |
 | `docs/manifest.json` | Maakt de app installeerbaar op je telefoon |
 | `docs/lettertype/` | Lettertype Overpass |
