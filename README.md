@@ -43,3 +43,9 @@ De app telt bezoeken en fouten met [GoatCounter](https://www.goatcounter.com), z
 - [Tesseract.js](https://github.com/naptha/tesseract.js) 7.0.0 en tesseract.js-core 7.0.0, Apache 2.0. Zie `docs/lib/LICENSE-tesseract.txt`.
 - Lettertype [Overpass](https://github.com/RedHatOfficial/Overpass), SIL Open Font License 1.1, uit `@fontsource-variable/overpass` 6.0.0. Zie `docs/lettertype/LICENSE-overpass.txt`.
 - `@tesseract.js-data/nld` 1.0.0, Nederlandse taaldata, MIT volgens het pakket.
+
+## Auteursrecht
+
+© 2026 Moet ik betalen, alle rechten voorbehouden.
+
+Dit geldt niet voor de software en gegevens van anderen hierboven. Daarvoor gelden hun eigen licenties. De parkeerregels zelf komen uit openbare bronnen.
