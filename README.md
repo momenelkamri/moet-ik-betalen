@@ -40,6 +40,8 @@ De app telt bezoeken en fouten met [GoatCounter](https://www.goatcounter.com), z
 
 ## Software en gegevens van anderen
 
+Bezoekers zien dit op `docs/bronnen.html`.
+
 - Gemeentegrenzen: CBS en Kadaster, via [PDOK](https://www.pdok.nl), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.nl), vereenvoudigd en afgerond. Plaatsnamen: Kadaster (BAG), via PDOK.
 - [Tesseract.js](https://github.com/naptha/tesseract.js) 7.0.0 en tesseract.js-core 7.0.0, Apache 2.0. Zie `docs/lib/LICENSE-tesseract.txt`.
 - Lettertype [Overpass](https://github.com/RedHatOfficial/Overpass), SIL Open Font License 1.1, uit `@fontsource-variable/overpass` 6.0.0. Zie `docs/lettertype/LICENSE-overpass.txt`.
