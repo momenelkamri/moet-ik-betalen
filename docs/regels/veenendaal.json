@@ -57,12 +57,13 @@
       ]
     },
     "permit": {
-      "kop": "Ja, met je kaart",
-      "uitleg": "In Veenendaal mag je met je kaart ook op plekken voor vergunninghouders staan.",
+      "kop": "Nee, gratis met je kaart",
+      "uitleg": "In Veenendaal mag je met je kaart ook gratis op plekken voor vergunninghouders staan.",
       "doen": [
         "Leg je kaart goed zichtbaar achter de voorruit."
       ],
       "bronnen": [
+        "verordening",
         "parkeren"
       ]
     }

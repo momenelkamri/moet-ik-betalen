@@ -19,7 +19,7 @@ Richt je op WCAG 2.2 AA. Knoppen minstens 44 px hoog, alles werkt met toetsenbor
 
 - Gewone HTML, CSS en JavaScript. Geen framework en geen bouwstap.
 - `docs/` gaat online via GitHub Pages. Gebruik relatieve paden: de site staat in een submap.
-- `docs/regels/`: parkeerregels als data. `landelijk.json` geldt overal, `<gemeente>.json` gaat daarvoor. `index.json` koppelt de CBS-code aan het bestand. Gaat een regel pas later in, schrijf dan `{"bestand": "...", "vanaf": "jjjj-mm-dd"}`: tot die dag toont de app de landelijke regels. Elke regel verwijst naar een bron, elke bron heeft een controledatum. Na een half jaar (`OUD_NA` in `index.html`) toont de app een waarschuwing. Pas de datum alleen aan als je de bron echt opnieuw hebt gelezen. Alleen `start` en `none` in `landelijk.json` mogen `advies` zijn, zonder bron. De kop van `start`, `gpk` en `paid` begint met "Ja" of "Nee" (moet ik betalen?), zoals "Nee, eerste 3 uur gratis". Weet de app het niet, dan mogen alleen de vaste koppen uit `test/regels.test.mjs`.
+- `docs/regels/`: parkeerregels als data. `landelijk.json` geldt overal, `<gemeente>.json` gaat daarvoor. `index.json` koppelt de CBS-code aan het bestand. Gaat een regel pas later in, schrijf dan `{"bestand": "...", "vanaf": "jjjj-mm-dd"}`: tot die dag toont de app de landelijke regels. Elke regel verwijst naar een bron, elke bron heeft een controledatum. Na een half jaar (`OUD_NA` in `index.html`) toont de app een waarschuwing. Pas de datum alleen aan als je de bron echt opnieuw hebt gelezen. Alleen `start` en `none` in `landelijk.json` mogen `advies` zijn, zonder bron. De kop van `start`, `gpk` en `paid` begint met "Ja" of "Nee" (moet ik betalen?), zoals "Nee, eerste 3 uur gratis". Bij de andere regels mag een kop nooit met "Ja" beginnen: dat leest als "ja, betalen". Weet de app het niet, dan mogen alleen de vaste koppen uit `test/regels.test.mjs`.
 - `docs/plaats.js`: zoekt de gemeente bij een locatie of naam, helemaal op het apparaat. Locatie nooit versturen of bewaren.
 - `docs/kaart/`: gemeentegrenzen en plaatsnamen. Niet met de hand aanpassen, maar elk jaar opnieuw maken met `node hulp/maak-kaart.mjs <jaar>`.
 - `docs/index.html`: scherm en keuzes (`O`). Is de plaats bekend maar nog niets gekozen, dan zet `orden()` de keuzes boven het antwoord. Na elke keuze zet `go()` de focus op het antwoord of de volgende vraag. `ververs()` kijkt of er nieuwe regels of een nieuwe app zijn als je terugkomt in de app, hooguit eens per 10 minuten: regels ververst hij in beeld, een nieuwe app laadt opnieuw met behoud van plaats en keuze. Komt er een los scriptbestand bij, zet het dan in `DELEN`. `MELDADRES` is het e-mailadres achter de knop "Klopt dit niet?" en `TELCODE` de code van het GoatCounter-account. Leeg betekent uit.
@@ -37,6 +37,7 @@ Start `node serve.js`, open http://localhost:4173 en voer uit in de browserconso
 
 - `(await import('/test/test.js')).shapes()` na elke wijziging aan vormherkenning
 - `(await import('/test/test.js')).run()` ook na wijzigingen aan tekst lezen
+- `(await import('/test/test.js')).keuze()` na wijzigingen aan `kies()`
 
 Elke regel is `[bord, variant, goed, uitkomst]`. Bekende missers zijn kleine of wazige foto's. Een "niet herkend" is acceptabel, een verkeerde regel tonen niet.
 

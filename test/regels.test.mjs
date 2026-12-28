@@ -27,6 +27,8 @@ function controleer(bestand, data) {
     // "advies" is geen regel maar uitleg, zoals "kijk op het bord". Alleen start en none mogen dat zijn.
     const mag = id === 'start' ? HANGT_AF : ['gpk', 'paid', 'free', 'unsure'].includes(id) && WEET_NIET;
     if (mag) assert.ok(/^(Ja|Nee)\b/.test(regel.kop) || mag.includes(regel.kop), `${plek}: kop "${regel.kop}" begint niet met Ja of Nee`);
+    // Overal staat "Moet ik betalen?" boven. "Ja" mag dus nooit "ja, je mag hier staan" betekenen.
+    if (!['start', 'gpk', 'paid', 'free', 'unsure'].includes(id)) assert.doesNotMatch(regel.kop, /^Ja\b/, `${plek}: "Ja" betekent betalen, gebruik een kop zoals "Nee, gratis met je kaart"`);
     // De keuzes staan bij "start" boven dit antwoord en daarna eronder.
     if (id === 'start') assert.doesNotMatch(regel.uitleg, /hieronder/, `${plek}: schrijf "Tik aan wat je ziet."`);
     if (regel.advies) assert.ok(bestand === 'landelijk.json' && ['start', 'none'].includes(id), `${plek} mag geen advies zijn`);

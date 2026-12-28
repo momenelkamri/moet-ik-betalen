@@ -1,6 +1,7 @@
 // Proef met nagemaakte borden. Start serve.js, open http://localhost:4173 en voer uit in de browserconsole:
 //   (await import('/test/test.js')).shapes()   vormen, snel
 //   (await import('/test/test.js')).run()      vormen en tekst, langzamer
+//   (await import('/test/test.js')).keuze()    oude keuze weg als je van plaats wisselt, ook na een storing
 // Foto's in test/prive/ staan niet in git. Ontbreken ze, dan slaat de proef ze over.
 const photo=async u=>{try{const i=new Image();i.src=u;await i.decode();return i}catch{return null}};
 const X=(w,h,bg)=>{const c=document.createElement('canvas');c.width=w;c.height=h;const x=c.getContext('2d');x.fillStyle=bg;x.fillRect(0,0,w,h);return[c,x]};
@@ -41,3 +42,18 @@ export async function run(){
  for(const[n,l,f,b,want]of[['gratis',['Gehandicapten','parkeren gratis','max. 3 uur'],W,B,'free'],['niet gratis',['Gehandicapten','parkeren hier','niet gratis'],W,B,null],['betaald',['Betaald parkeren','ma t/m za','08.00 - 21.00 uur'],'#111',W,'paid'],['vergunning',['Uitsluitend','vergunninghouders'],'#111',W,'permit']])
   for(const v of V){const t0=performance.now();let t='',got;try{t=await R.words(vary(text(l,f,b),v));got=R.meaning(t).kind}catch(e){got=String(e)}out.push([n,v,got===want,got,t,Math.round(performance.now()-t0)])}
  return out}
+// Opent de app in een frame en tikt zoals een gebruiker. Zet daarna je eigen opgeslagen plaats terug.
+export async function keuze(){
+ const out=[],oud={...localStorage},wacht=async(f,n=100)=>{while(n--){if(f())return true;await new Promise(r=>setTimeout(r,50))}return false};
+ for(const storing of[false,true]){
+  localStorage.clear();const el=document.createElement('iframe');el.style='width:375px;height:800px';el.src='/';document.body.append(el);await new Promise(r=>el.onload=r);
+  const w=el.contentWindow,d=w.document,$=i=>d.getElementById(i),echt=w.fetch;
+  const plaats=async n=>{$('q').value=n;$('q').dispatchEvent(new w.Event('input'));await wacht(()=>[...$('qres').children].some(b=>b.firstChild.data===n));[...$('qres').children].find(b=>b.firstChild.data===n).click()};
+  const klaar=n=>wacht(()=>$('place').textContent.includes(n)),tik=x=>d.querySelector(x).click(),aan=x=>d.querySelector(x).getAttribute('aria-pressed')==='true';
+  await wacht(()=>$('place').textContent);await plaats('Harderwijk');await klaar('Harderwijk');tik('[data-o=paid]');tik('[data-f=ja]');
+  out.push(['keuze staat',storing?'storing':'gewoon',aan('[data-o=paid]')&&aan('[data-f=ja]'),$('head').textContent]);
+  if(storing){w.fetch=(u,...a)=>String(u).includes('regels/')?Promise.reject(Error('storing')):echt.call(w,u,...a);await plaats('Rotterdam');await wacht(()=>$('head').textContent==='Dat weet ik nu niet');w.fetch=echt;await wacht(()=>{w.dispatchEvent(new w.Event('online'));return $('place').textContent.includes('Rotterdam')})}
+  else{await plaats('Rotterdam');await klaar('Rotterdam')}
+  out.push(['andere plaats',storing?'storing':'gewoon',$('place').textContent.includes('Rotterdam')&&!d.querySelector('#opts [aria-pressed=true]')&&$('head').textContent!=='Volgens het bord gratis',$('head').textContent]);
+  el.remove()}
+ localStorage.clear();Object.assign(localStorage,oud);return out}

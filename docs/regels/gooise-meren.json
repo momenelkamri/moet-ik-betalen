@@ -58,13 +58,14 @@
       ]
     },
     "permit": {
-      "kop": "Ja, met je kaart",
-      "uitleg": "In Gooise Meren mag je met je kaart op een plek voor vergunninghouders staan.",
+      "kop": "Nee, gratis met je kaart",
+      "uitleg": "In Gooise Meren mag je met je kaart gratis op een plek voor vergunninghouders staan.",
       "doen": [
         "Leg je kaart goed zichtbaar achter de voorruit.",
         "Staat er een kenteken onder het bord? Dan is de plek van iemand anders."
       ],
       "bronnen": [
+        "verordening",
         "parkeerverordening",
         "kaart"
       ]

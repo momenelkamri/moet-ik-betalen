@@ -50,13 +50,14 @@
       ]
     },
     "permit": {
-      "kop": "Ja, met je kaart",
-      "uitleg": "In Veere mag je met je kaart parkeren in een zone voor vergunninghouders.",
+      "kop": "Nee, gratis met je kaart",
+      "uitleg": "In Veere mag je met je kaart gratis parkeren in een zone voor vergunninghouders.",
       "doen": [
         "Leg je kaart goed zichtbaar achter de voorruit.",
         "Staat er een kenteken onder het bord? Dan is de plek van iemand anders."
       ],
       "bronnen": [
+        "verordening",
         "vragen"
       ]
     }
