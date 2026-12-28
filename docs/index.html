@@ -274,14 +274,13 @@ function draw(){document.body.classList.toggle('nieuw',!s.o&&R.start===WAAR.star
 const BIJ={ja:'Op het bord staat: gratis voor gehandicapten',nee:'Op het bord staat niet dat het gratis is','?':'Je weet niet of er "gratis" op het bord staat'};
 const bij=()=>betaald()&&BIJ[s.f]||'';
 let gekozen,geleegd=false;
-function toonKeuze(){const o=O.find(x=>x[0]===s.o),leeg=!o&&!G.naam;if(o)geleegd=false;const kop=o?'':cur().kop,nu=[s.o,bij(),leeg,geleegd,G.naam,kop,R===FOUT].join();
+function toonKeuze(){const o=O.find(x=>x[0]===s.o),leeg=!o&&!G.naam;if(o)geleegd=false;const nu=[s.o,bij(),leeg,geleegd,G.naam,R===FOUT].join();
  if(nu===gekozen)return;gekozen=nu;
  $('kaart').hidden=leeg;$('waarrij').hidden=R===FOUT;
  const w=$('wijzigplaats');w.textContent=G.naam?'Wijzig':'Kies je plaats';w.classList.toggle('doe',!G.naam);G.naam?w.setAttribute('aria-label','Wijzig plaats'):w.removeAttribute('aria-label');
  $('wijzig').hidden=!o; // zonder keuze staan de knoppen er meteen onder
- // Heeft de gemeente al een duidelijk algemeen antwoord, dan staat dat hier. Anders zou je het pas onder de keuzes zien.
- const alg=/^(Ja|Nee)\b/.test(kop)&&kop;
- const b=document.createElement('b'),x=document.createElement('small');b.textContent=o?o[1]:alg||(geleegd?'Kies opnieuw':'Nog niets gekozen');x.textContent=o?bij():(geleegd?'Je bent van plaats gewisseld. ':'')+(alg?'Kies hieronder wat je ziet voor het hele antwoord.':'');
+ // Hier staat nooit een antwoord. Een algemene regel lijkt dan het antwoord voor jouw plek, terwijl je nog niets hebt gekozen.
+ const b=document.createElement('b'),x=document.createElement('small');b.textContent=o?o[1]:geleegd?'Kies opnieuw':'Nog niets gekozen';x.textContent=o?bij():(geleegd?'Je bent van plaats gewisseld. ':'')+'Kies hieronder wat je ziet.';
  if(!leeg)$('keus').replaceChildren(...o?['✓ Jouw keuze:']:[],b,...x.textContent?[x]:[]);else $('keus').replaceChildren();
  $('beeld').innerHTML=icon(o?s.o:leeg?'gpk':'none')}
 const rustig=()=>matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth';

@@ -55,5 +55,7 @@ export async function keuze(){
   if(storing){w.fetch=(u,...a)=>String(u).includes('regels/')?Promise.reject(Error('storing')):echt.call(w,u,...a);await plaats('Rotterdam');await wacht(()=>$('head').textContent==='Dat weet ik nu niet');w.fetch=echt;await wacht(()=>{w.dispatchEvent(new w.Event('online'));return $('place').textContent.includes('Rotterdam')})}
   else{await plaats('Rotterdam');await klaar('Rotterdam')}
   out.push(['andere plaats',storing?'storing':'gewoon',$('place').textContent.includes('Rotterdam')&&!d.querySelector('#opts [aria-pressed=true]')&&$('head').textContent!=='Volgens het bord gratis',$('head').textContent]);
+  // Zonder keuze staat er in het kaartje geen antwoord, ook niet als de gemeente een algemeen antwoord heeft.
+  await plaats('Hoofddorp');await klaar('Hoofddorp');out.push(['kaartje zonder keuze',storing?'storing':'gewoon',!/^(Ja|Nee)\b/.test($('keus').textContent),$('keus').textContent]);
   el.remove()}
  localStorage.clear();Object.assign(localStorage,oud);return out}
