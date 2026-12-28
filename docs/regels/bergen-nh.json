@@ -58,13 +58,14 @@
       ]
     },
     "permit": {
-      "kop": "Ja, als je bent aangemeld",
-      "uitleg": "Je mag hier staan als je kenteken is aangemeld in ParkerenPlus of als je de gratis GPK-vergunning van Bergen hebt.",
+      "kop": "Nee, maar eerst aanmelden",
+      "uitleg": "Je mag hier gratis staan als je kenteken is aangemeld in ParkerenPlus of als je de gratis GPK-vergunning van Bergen hebt.",
       "doen": [
         "Meld je kenteken aan in ParkerenPlus.",
         "Heb je geen van beide? Zoek dan een andere plek."
       ],
       "bronnen": [
+        "verordening",
         "regels",
         "vergunning"
       ]

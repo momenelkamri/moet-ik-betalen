@@ -62,13 +62,14 @@
       ]
     },
     "permit": {
-      "kop": "Ja, in de benedenstad",
-      "uitleg": "In de benedenstad van Rhenen telt je kaart als vergunning. Je mag daar op een vergunningplek staan.",
+      "kop": "Nee, gratis in de benedenstad",
+      "uitleg": "In de benedenstad van Rhenen telt je kaart als vergunning. Je mag daar gratis op een vergunningplek staan.",
       "doen": [
         "Leg je kaart goed zichtbaar achter de voorruit.",
         "Ben je niet in de benedenstad? Zoek dan een andere plek."
       ],
       "bronnen": [
+        "website",
         "besluit",
         "benedenstad"
       ]

@@ -2,10 +2,10 @@
 // Uitvoeren: node hulp/maak-beeld.cjs (Playwright met Chromium moet er zijn)
 const { chromium } = require('playwright');
 const { readFileSync } = require('fs');
+const { pathToFileURL } = require('url');
 const path = require('path');
 const docs = path.join(__dirname, '..', 'docs'), uit = path.join(docs, 'beeld');
 const icoon = readFileSync(path.join(uit, 'icoon.svg'), 'utf8');
-const bord = readFileSync(path.join(docs, 'index.html'), 'utf8').match(/<svg viewBox="0 0 120 150"[\s\S]*?<\/svg>/)[0];
 const letter = readFileSync(path.join(docs, 'lettertype', 'overpass.woff2')).toString('base64');
 
 (async () => {
@@ -18,6 +18,12 @@ const letter = readFileSync(path.join(docs, 'lettertype', 'overpass.woff2')).toS
     await page.screenshot({ path: path.join(uit, naam), omitBackground: true });
     await page.close();
   };
+  // Het bord komt uit de app zelf, zoals het bij het welkom staat. Zonder internet, anders telt dit als bezoek.
+  const app = await browser.newPage();
+  await app.route(/^https?:/, r => r.abort());
+  await app.goto(pathToFileURL(path.join(docs, 'index.html')).href);
+  const bord = await app.locator('#wbeeld svg').evaluate(e => e.outerHTML);
+  await app.close();
   await maak('icoon-48.png', 48, 48, icoon);
   // Een telefoon rondt de hoeken zelf af, dus dit icoon is een vol vierkant.
   const vierkant = icoon.replace(' rx="12"', '');

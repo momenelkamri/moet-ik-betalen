@@ -53,14 +53,15 @@
       ]
     },
     "permit": {
-      "kop": "Ja, maximaal 3 uur",
-      "uitleg": "In Vlissingen mag je met je kaart maximaal 3 uur in een zone voor vergunninghouders staan.",
+      "kop": "Nee, maximaal 3 uur gratis",
+      "uitleg": "In Vlissingen mag je met je kaart maximaal 3 uur gratis in een zone voor vergunninghouders staan.",
       "doen": [
         "Leg je kaart goed zichtbaar achter de voorruit.",
         "Leg ook je parkeerschijf neer, met je aankomsttijd.",
         "Staat er een kenteken onder het bord? Dan is de plek van iemand anders."
       ],
       "bronnen": [
+        "verordening",
         "kaart"
       ]
     }
