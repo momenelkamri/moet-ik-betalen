@@ -6,7 +6,7 @@ import { dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 // Het adres van de site. Krijgt de site een eigen domein, pas dan alleen deze regel aan en voer dit script uit.
-export const BASIS = 'https://momenelkamri.github.io/moet-ik-betalen/';
+export const BASIS = 'https://moetikbetalen.nl/';
 
 const DOCS = new URL('../docs/', import.meta.url);
 const lees = pad => readFileSync(new URL(pad, DOCS), 'utf8');

@@ -18,7 +18,7 @@ Richt je op WCAG 2.2 AA. Knoppen minstens 44 px hoog, alles werkt met toetsenbor
 ## Techniek
 
 - Gewone HTML, CSS en JavaScript. Geen framework en geen bouwstap.
-- `docs/` gaat online via GitHub Pages. Gebruik relatieve paden: de site staat in een submap.
+- `docs/` gaat online via GitHub Pages. Het adres is https://moetikbetalen.nl/ (ingesteld met `docs/CNAME`, dat GitHub zelf maakt: niet weghalen). Gebruik relatieve paden, dan werkt de site ook in een submap.
 - `docs/regels/`: parkeerregels als data. `landelijk.json` geldt overal, `<gemeente>.json` gaat daarvoor. `index.json` koppelt de CBS-code aan het bestand. Gaat een regel pas later in, schrijf dan `{"bestand": "...", "vanaf": "jjjj-mm-dd"}`: tot die dag toont de app de landelijke regels. Elke regel verwijst naar een bron, elke bron heeft een controledatum. Na een half jaar (`OUD_NA` in `index.html`) toont de app een waarschuwing. Pas de datum alleen aan als je de bron echt opnieuw hebt gelezen. Alleen `start` en `none` in `landelijk.json` mogen `advies` zijn, zonder bron. De kop van `start`, `gpk` en `paid` begint met "Ja" of "Nee" (moet ik betalen?), zoals "Nee, eerste 3 uur gratis". Bij de andere regels mag een kop nooit met "Ja" beginnen: dat leest als "ja, betalen". Weet de app het niet, dan mogen alleen de vaste koppen uit `test/regels.test.mjs`.
 - `docs/plaats.js`: zoekt de gemeente bij een locatie of naam, helemaal op het apparaat. Locatie nooit versturen of bewaren.
 - `docs/kaart/`: gemeentegrenzen en plaatsnamen. Niet met de hand aanpassen, maar elk jaar opnieuw maken met `node hulp/maak-kaart.mjs <jaar>`.
@@ -50,4 +50,4 @@ Elke regel is `[bord, variant, goed, uitkomst]`. Bekende missers zijn kleine of 
 3. Meer gemeenten toevoegen in `docs/regels/`. Let op: op lokaleregelgeving.overheid.nl altijd kijken welke versie nu geldt.
    Zwolle: de website blokkeert automatisch lezen, dus zelf nalezen. Amstelveen stapt over op een digitale kaart: ingangsdatum nog uitzoeken.
 4. Offline laten werken (installeren kan al). Let op: toon nooit ongemerkt oude regels.
-5. Krijgt de site een eigen domein? Pas dan `BASIS` in `hulp/maak-paginas.mjs` aan en voer dat script uit. Meld daarna `sitemap.xml` aan bij Google Search Console en Bing.
+5. Werkt moetikbetalen.nl? Meld dan `sitemap.xml` aan bij Google Search Console en Bing.
