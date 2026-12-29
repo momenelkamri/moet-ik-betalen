@@ -99,8 +99,9 @@ small{font-size:1rem}
 <button id="fout" aria-expanded="false" aria-controls="meld" hidden>Klopt dit niet?</button>
 <div id="meld" hidden><p>Stuur ons een e-mail. In de mail staat al welke gemeente en welk antwoord je zag. Je ziet de mail eerst zelf en kunt alles aanpassen.</p><p><a id="mail">Open mijn e-mail</a></p><p id="adres"></p></div></section>
 <section id="foto"><h2>Weet je niet welk bord het is?</h2>
-<div class="opts"><label class="photo">Maak een foto van het bord<input type="file" id="file" accept="image/*" capture="environment"></label>
-<label class="photo">Kies een foto uit je galerij<input type="file" id="galerij" accept="image/*"></label></div>
+<p id="alleen">Werkt alleen met parkeerborden.</p>
+<div class="opts"><label class="photo">Maak een foto van het bord<input type="file" id="file" accept="image/*" capture="environment" aria-describedby="alleen"></label>
+<label class="photo">Kies een foto uit je galerij<input type="file" id="galerij" accept="image/*" aria-describedby="alleen"></label></div>
 <img id="pic" alt="Jouw foto van het bord" hidden>
 <div id="found" role="status"></div>
 <div class="row two" id="ok" hidden><button data-k="ja">Ja, klopt</button><button data-k="nee">Nee</button></div></section>
@@ -317,7 +318,7 @@ async function read(galerij){const me=++turn;guess=max=null;$('ok').hidden=true;
  if(fail)tel('fout-foto-lezen');else if(!guess)tel('bord-niet-herkend');
  if(guess==='p')return tell('Ik zie een P-bord, maar niet of je hier moet betalen.','Staat er een rolstoel onder de P? Kies dan "Gehandicaptenplek". Staat er een automaat? Kies dan "Gewone betaalde plek".');
  if(!MET_MAX.includes(guess))max=null;
- if(!guess)return tell(fail?'Het lezen van de foto lukt hier niet.':'Ik herken dit bord niet.','Kies zelf wat je ziet, of maak de foto dichterbij en recht van voren.');
+ if(!guess)return fail?tell('Het lezen van de foto lukt hier niet.','Kies zelf wat je ziet, of maak de foto dichterbij en recht van voren.'):tell('Ik herken dit bord niet. Ik ken alleen parkeerborden.','Is het een parkeerbord? Kies zelf wat je ziet, of maak de foto dichterbij.');
  tell(...['Ik denk dat dit is: '+L[guess]+'. Klopt dat?',max&&'Ik lees ook: maximaal '+max+'. Dat gaat voor.',fail&&'Kleine tekst op het bord kon ik niet lezen.',galerij&&'Is de foto ergens anders gemaakt? Kies dan eerst bovenaan die plaats.'].filter(Boolean));$('ok').hidden=false}
 $('ok').onclick=e=>{const b=e.target.closest('button');if(!b)return;$('ok').hidden=true;
  if(b.dataset.k==='nee'){tell('Kies zelf wat je ziet.');naarKeuze();return}
