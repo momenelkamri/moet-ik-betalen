@@ -4,9 +4,10 @@
   "telefoon": "14 020",
   "bronnen": {
     "verordening": {
-      "titel": "Parkeerverordening Amsterdam, artikel 1.3, 1.4 en 7.6 en bijlage VI",
-      "url": "https://lokaleregelgeving.overheid.nl/CVDR732612",
-      "gecontroleerd": "2026-12-25"
+      "titel": "Parkeerverordening Amsterdam, versie vanaf 1 januari 2027, artikel 1.3, 1.4 en 7.6 en bijlage VI",
+      "url": "https://lokaleregelgeving.overheid.nl/CVDR732612/6",
+      "gecontroleerd": "2026-12-26",
+      "tot": "2027-12-31"
     }
   },
   "regels": {

@@ -1,0 +1,8 @@
+# Noodknop
+#
+# Klopt een antwoord misschien niet? Zet de naam van de gemeente hieronder, elke gemeente op een eigen regel.
+# De app zegt daar dan "Dat weten we nog niet", tot je de regel weer weghaalt.
+# Regels met een # ervoor tellen niet mee.
+#
+# Voorbeeld:
+# Haarlem

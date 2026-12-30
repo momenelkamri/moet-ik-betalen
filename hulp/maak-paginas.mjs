@@ -1,9 +1,10 @@
 // Maakt een gewone pagina per gemeente, zodat zoekmachines en AI-assistenten de regels kunnen lezen.
-// Uitvoeren na elke wijziging in docs/regels/, en op de dag dat een regel ingaat: node hulp/maak-paginas.mjs
+// Uitvoeren na elke wijziging in docs/regels/, en op de dag dat een regel ingaat of verloopt: node hulp/maak-paginas.mjs
 // Alles komt uit docs/regels/ en docs/index.html. Pas de pagina's zelf nooit met de hand aan.
 import { existsSync, mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
 import { dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import '../docs/nakijken.js'; // zet globalThis.Nakijken
 
 // Het adres van de site. Krijgt de site een eigen domein, pas dan alleen deze regel aan en voer dit script uit.
 export const BASIS = 'https://moetikbetalen.nl/';
@@ -38,6 +39,7 @@ export function maak(dag = vandaag()) {
   const html = lees('index.html'), app = uitApp(html);
   const land = json('regels/landelijk.json'), index = json('regels/index.json');
   const namen = new Map(json('kaart/grenzen.json').gemeenten.map(g => [g.code, g.naam]));
+  const noodknop = lees('regels/noodknop.txt');
   const plaatsen = json('kaart/plaatsen.json');
   const soorten = app.O.filter(([id]) => id !== 'none');
   const uit = {};
@@ -67,7 +69,7 @@ export function maak(dag = vandaag()) {
 `;
   };
   const voet = (op, extra = '') => `<footer><p><b>Het bord en de regels van de gemeente gaan altijd voor.</b> Deze pagina kan een fout bevatten. Kijk dus altijd zelf op het bord en bij de automaat.</p>
-${extra}<p><a href="${op}">Naar de app</a> <a href="${op}gemeente/">Alle gemeenten</a> <a href="${op}landelijke-regels/">Landelijke regels</a> <a href="${op}privacy.html">Privacyverklaring</a></p></footer>
+${extra}<p><a href="${op}">Naar de app</a> <a href="${op}gemeente/">Alle gemeenten</a> <a href="${op}landelijke-regels/">Landelijke regels</a> <a href="${op}verwachten.html">Wat kun je verwachten?</a> <a href="${op}privacy.html">Privacyverklaring</a></p></footer>
 </body></html>
 `;
   const lijst = doen => `<ul>${doen.map(x => `<li>${esc(x)}</li>`).join('')}</ul>`;
@@ -85,15 +87,21 @@ ${lijst(regel.doen.map(invul))}</div></section>`;
 
   const geldig = Object.entries(index).filter(([, x]) => !x.vanaf || x.vanaf <= dag)
     .map(([code, x]) => ({ code, bestand: x.bestand || x, naam: namen.get(code), ...json(`regels/${x.bestand || x}.json`), titel: namen.get(code) }))
+    .map(g => ({ ...g, namen: [g.titel, g.naam, g.bestand, g.code], tot: Object.values(g.regels).map(r => Nakijken.einde(r, g.bronnen)).filter(Boolean).sort()[0] || '' }))
+    .map(g => ({ ...g, alle: Nakijken.regels(land, g, Nakijken.staatUit(noodknop, g.namen), dag) }))
     .sort((a, b) => a.titel.localeCompare(b.titel, 'nl'));
 
+  // Hiermee kijkt nakijken.js bij het openen of het antwoord nog mag blijven staan.
+  const data = g => `data-namen="${esc(g.namen.join('|'))}" data-tot="${g.tot}" data-gemeente="${esc(g.naam)}"`;
+  const nakijken = op => `<script src="${op}nakijken.js" data-pagina></script>\n`;
+
   for (const g of geldig) {
-    const pad = `gemeente/${g.bestand}/`, regels = { ...land.regels, ...g.regels }, alle = { ...land.bronnen, ...g.bronnen };
+    const pad = `gemeente/${g.bestand}/`, regels = g.alle, alle = { ...land.bronnen, ...g.bronnen };
     const invul = t => zonderKnoppen(t).replaceAll('{gemeente}', 'de gemeente ' + g.naam);
     const eigen = soorten.filter(([id]) => g.regels[id] || ['gpk', 'paid'].includes(id));
     const rest = soorten.filter(x => !eigen.includes(x));
     // Twee vragen die de app stelt als het bord van de gemeente zegt dat het gratis is.
-    const extra = [['free', 'Op het bord staat: gratis voor gehandicapten'], ['unsure', 'Je weet niet of het bord "gratis" zegt']].filter(([id]) => g.regels[id]);
+    const extra = [['free', 'Op het bord staat: gratis voor gehandicapten'], ['unsure', 'Je weet niet of het bord "gratis" zegt']].filter(([id]) => regels[id]);
     const start = regels.start;
     const gebruikt = [...new Set([start, ...[...eigen, ...extra].map(([id]) => regels[id])].flatMap(r => r.bronnen))].map(b => alle[b]);
     const dorpen = [...new Set(plaatsen.filter(([, code]) => code === g.code).map(([n]) => n.replace(/ (gem\. |\().*/, '')))].filter(n => n !== g.naam && n !== g.titel);
@@ -103,18 +111,20 @@ ${lijst(regel.doen.map(invul))}</div></section>`;
       titel: `Gehandicaptenparkeerkaart ${g.titel}: moet ik betalen?`,
       uitleg: `Moet je in ${g.titel} betalen met een gehandicaptenparkeerkaart? ${start.kop}. ${invul(start.uitleg)}`,
     }) + `<header><p><a href="../../">Moet ik betalen?</a></p></header>
-<main>
+<main ${data(g)}>
 <h1>Parkeren met een gehandicaptenparkeerkaart in ${esc(g.titel)}</h1>
 <section id="antwoord"><h2>Moet ik betalen?</h2>
 <p class="kop">${esc(start.kop)}</p>
 <p>${esc(invul(start.uitleg))}</p>
 ${lijst(start.doen.map(invul))}
-${gecontroleerd(oudste(gebruikt))}</section>
+${gebruikt.length ? gecontroleerd(oudste(gebruikt)) : ''}</section>
 <p><a class="knop" href="../../" onclick="try{localStorage.gemeente='${g.code}';localStorage.removeItem('plaats')}catch{}">Open ${esc(g.titel)} in de app</a></p>
 <p>Sta je er al? In de app tik je aan wat je ziet, of je maakt een foto van het bord.</p>
+<div id="eigen">
 <h2>Wat zie je waar je staat?</h2>
 ${eigen.map(([id, naam, wat]) => blok(id, regels[id], naam, wat, invul)).join('\n')}
 ${extra.map(([id, naam]) => blok(id, regels[id], naam, '', invul)).join('\n')}
+</div>
 ${rest.length ? `<h2>Andere borden en strepen</h2>
 <p>Hiervoor gelden in ${esc(g.titel)} de landelijke regels.</p>
 <ul>${rest.map(([id, naam]) => `<li><a href="../../landelijke-regels/#${id}">${esc(naam)}</a>: ${esc(regels[id].kop.replace(/^./, c => c.toLowerCase()))}.</li>`).join('')}</ul>
@@ -124,7 +134,7 @@ ${rest.length ? `<h2>Andere borden en strepen</h2>
 ${bronnen(Object.values({ ...g.bronnen, ...land.bronnen }))}
 <p>Twijfel je? Bel de gemeente ${esc(g.naam)}: <a href="tel:${g.telefoon.replace(/\D/g, '')}">${esc(g.telefoon)}</a>.</p>
 </main>
-` + voet('../../', mail);
+` + nakijken('../../') + voet('../../', mail);
   }
 
   const algemeen = t => zonderKnoppen(t).replaceAll('{gemeente}', 'je gemeente');
@@ -154,10 +164,10 @@ ${bronnen(Object.values(land.bronnen))}
 <p>Of je met je kaart moet betalen, verschilt per gemeente. We kennen nu de eigen regels van ${geldig.length} van de ${namen.size} gemeenten.</p>
 <p>Staat je gemeente er niet bij? Bekijk dan de <a href="../landelijke-regels/">landelijke regels</a> en kijk goed op het bord en bij de automaat.</p>
 <ul class="gemeenten">
-${geldig.map(g => `<li><a href="${g.bestand}/">${esc(g.titel)}</a><span>${esc(g.regels.start.kop)}</span></li>`).join('\n')}
+${geldig.map(g => `<li ${data(g)}><a href="${g.bestand}/">${esc(g.titel)}</a><span>${esc(g.alle.start.kop)}</span></li>`).join('\n')}
 </ul>
 </main>
-` + voet('../');
+` + nakijken('../') + voet('../');
 
   const laatste = lijst => lijst.map(b => b.gecontroleerd).sort().at(-1);
   const adressen = [['', ''], ['gemeente/', ''], ['landelijke-regels/', laatste(Object.values(land.bronnen))], ...geldig.map(g => [`gemeente/${g.bestand}/`, laatste(Object.values(g.bronnen))])];
