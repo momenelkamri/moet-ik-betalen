@@ -19,14 +19,10 @@
       "gecontroleerd": "2026-12-26"
     },
     "verordening": {
-      "titel": "Verordening parkeerbelasting Haarlemmermeer 2026, artikel 7",
-      "url": "https://lokaleregelgeving.overheid.nl/CVDR749053",
-      "gecontroleerd": "2026-12-26"
-    },
-    "verordening2027": {
       "titel": "Verordening parkeerbelasting Haarlemmermeer 2027, artikel 7",
       "url": "https://lokaleregelgeving.overheid.nl/CVDR771678",
-      "gecontroleerd": "2026-12-26"
+      "gecontroleerd": "2026-12-26",
+      "tot": "2027-12-31"
     }
   },
   "regels": {
@@ -39,8 +35,7 @@
       ],
       "bronnen": [
         "kaart",
-        "verordening",
-        "verordening2027"
+        "verordening"
       ]
     },
     "gpk": {
@@ -58,8 +53,7 @@
         "kaart",
         "vragen",
         "betaald",
-        "verordening",
-        "verordening2027"
+        "verordening"
       ]
     },
     "paid": {
@@ -77,8 +71,7 @@
         "kaart",
         "vragen",
         "betaald",
-        "verordening",
-        "verordening2027"
+        "verordening"
       ]
     }
   }

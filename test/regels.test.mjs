@@ -19,6 +19,9 @@ function controleer(bestand, data) {
     assert.match(bron.url, /^https:\/\//, `${bestand}: bron ${id} heeft geen https-link`);
     assert.match(bron.gecontroleerd, /^\d{4}-\d{2}-\d{2}$/, `${bestand}: bron ${id} heeft geen datum`);
     assert.ok(new Date(bron.gecontroleerd) <= new Date(), `${bestand}: datum van ${id} ligt in de toekomst`);
+    // "tot" is de laatste dag waarop de bron geldt. Staat er een jaar vanaf 2027 in de titel, dan is die dag verplicht.
+    if ('tot' in bron) assert.match(bron.tot, /^\d{4}-\d{2}-\d{2}$/, `${bestand}: "tot" van ${id} is geen datum`);
+    else assert.doesNotMatch(bron.titel, /\b20(2[7-9]|[3-9]\d)\b/, `${bestand}: bron ${id} noemt een jaar maar heeft geen "tot"`);
   }
   for (const [id, regel] of Object.entries(data.regels)) {
     const plek = `${bestand}:${id}`;
