@@ -113,12 +113,14 @@ small{font-size:1rem}
 <footer><p><b>Goed om te weten.</b> <span id="known"></span> De app leest je foto op je eigen apparaat. Ook je locatie wordt alleen op je eigen apparaat gebruikt. Je foto en je locatie worden nergens naartoe gestuurd. De app kan zich vergissen, dus kijk altijd zelf naar het bord.</p>
 <p id="telling" hidden>We tellen hoe vaak de app wordt gebruikt en of er iets misgaat. Dat doen we met <a href="https://www.goatcounter.com/privacy">GoatCounter</a>, zonder cookies. Je plaats, je locatie en je foto sturen we niet mee.</p>
 <p><a href="gemeente/">Bekijk de regels per gemeente</a></p>
+<p><a href="verwachten.html">Wat kun je van deze app verwachten?</a></p>
 <p><a href="privacy.html">Lees de privacyverklaring</a></p>
 <p><a href="bronnen.html">Bronnen en licenties</a></p>
 <p id="srch"><b>Hier komen de regels vandaan:</b></p><ul id="sources" aria-labelledby="srch"></ul>
 <p>Het bord en de regels van de gemeente gaan altijd voor.<span id="tel"></span></p></footer>
 <script src="reader.js"></script>
 <script src="plaats.js"></script>
+<script src="nakijken.js"></script>
 <script>{
 const $=i=>document.getElementById(i);
 // De regels staan in regels/*.json. Regels van de gemeente gaan voor de landelijke regels.
@@ -154,8 +156,10 @@ const waar=()=>plek?plek+' (gemeente '+G.naam+')':'de gemeente '+G.naam;
 // Zet tekst neer en onthoudt hoe lang het langste woord is, zodat de CSS het passend kan maken.
 const past=(el,tekst)=>{el.textContent=tekst;el.style.setProperty('--n',Math.max(1,...tekst.split(/[\s-]+/).map(w=>w.length)))};
 // Met "no-cache" vraagt de browser altijd aan de server of het bestand nog klopt. Is er niets nieuws, dan kost dat bijna niets.
-const haal=async(url,cache='default')=>{const r=await fetch(url,cache==='default'?{}:{cache,signal:AbortSignal.timeout(20000)});if(!r.ok)throw Error(url);return r};
+const haal=async(url,cache='default')=>{const r=await fetch(url,cache==='default'?{}:{cache,signal:AbortSignal.timeout(20000)});if(!r.ok)throw Object.assign(Error(url),{status:r.status});return r};
 const get=async(n,cache)=>(await haal('regels/'+n+'.json',cache)).json();
+// De noodknop: gemeenten waarvan we de regels opnieuw nakijken (zie nakijken.js). Is het bestand er niet, dan staat niemand uit.
+const noodknop=cache=>haal('regels/noodknop.txt',cache).then(r=>r.text()).catch(e=>{if(e.status===404)return '';throw e});
 // Een keuze blijft staan als de locatie of gemeente daarna pas komt. Na 10 minuten sta je misschien ergens anders.
 const KEUZE_GELDIG=10*60*1000;
 for(const i of['opts','free','ok'])$(i).addEventListener('click',()=>{s.t=Date.now()});
@@ -175,14 +179,15 @@ async function kies(code,plaats='',zelf=false,stil=false){
  const mijn=stil?keuze:++keuze,cache=stil?'no-cache':'default';
  if(!stil){gevraagd=[code,plaats];stop();if(!(Date.now()-s.t<KEUZE_GELDIG))s.o=s.f=null}
  try{
-  const [land,lijst,naam]=await Promise.all([get('landelijk',cache),get('index',cache),code&&Plaats.naamVan(code)]);
+  const [land,lijst,naam,knoptekst]=await Promise.all([get('landelijk',cache),get('index',cache),code&&Plaats.naamVan(code),noodknop(cache)]);
   if(code&&!naam)code=null;
   const index=geldig(lijst),later=lijst[code]?.vanaf;
   const gem=index[code]?await get(index[code],cache):{naam:naam||'',bronnen:{},regels:{}};
   if(mijn!==keuze)return;
+  const uit=!!index[code]&&Nakijken.staatUit(knoptekst,[naam,gem.naam,index[code],code]);
   // De dag telt mee: door "vanaf" kunnen er morgen andere regels gelden, ook als de bestanden gelijk blijven.
-  const nu=JSON.stringify([vandaag(),land,lijst,gem]);if(stil){if(nu===versie)return;stop()}versie=nu;
-  G=gem;B={...land.bronnen,...gem.bronnen};R={...land.regels,...gem.regels};if(!code)R.start=WAAR.start;
+  const nu=JSON.stringify([vandaag(),land,lijst,gem,uit]);if(stil){if(nu===versie)return;stop()}versie=nu;
+  G=gem;B={...land.bronnen,...gem.bronnen};R=Nakijken.regels(land,gem,uit,vandaag());if(!code)R.start=WAAR.start;
   if(s.f==='?'&&!R.unsure)s.f=null; // die vraag bestaat hier niet
   plek=code&&plaats&&plaats!==G.naam?plaats:'';
   wissel(code,plaats,zelf);laatstePlek=plek||G.naam;try{for(const [k,v] of [['gemeente',code],['plaats',plek]])v?localStorage[k]=v:localStorage.removeItem(k)}catch{}
@@ -340,7 +345,7 @@ draw();h?.ready?h.ready(start):start(h?.data);
 // Kom je terug in de app nadat die open bleef staan, dan kijkt de app of er iets nieuws is. Hooguit eens per 10 minuten,
 // maar altijd op een nieuwe dag of als de regels niet konden laden. Nieuwe regels komen meteen in beeld.
 // Is de app zelf nieuw, dan laadt die opnieuw met dezelfde plaats en keuze. Lukt het niet, dan probeert de app het de volgende keer.
-const VERVERS_NA=10*60*1000,DELEN=[location.href,'reader.js','plaats.js'];
+const VERVERS_NA=10*60*1000,DELEN=[location.href,'reader.js','plaats.js','nakijken.js'];
 const delen=cache=>Promise.all(DELEN.map(async u=>(await haal(u,cache)).text())).then(x=>x.join('\n'));
 let gekeken=Date.now(),gekekenDag=vandaag(),kijkt=false,app;
 async function ververs(){
