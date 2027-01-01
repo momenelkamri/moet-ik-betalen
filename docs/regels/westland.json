@@ -1,0 +1,61 @@
+{
+  "code": "GM1783",
+  "naam": "Westland",
+  "telefoon": "14 0174",
+  "bronnen": {
+    "kust": {
+      "titel": "Gemeente Westland: parkeren aan de kust",
+      "url": "https://www.gemeentewestland.nl/in-de-gemeente/verkeer-en-vervoer/parkeren/parkeren-aan-de-kust",
+      "gecontroleerd": "2027-01-01"
+    },
+    "kaart": {
+      "titel": "Gemeente Westland: gehandicaptenparkeerkaart",
+      "url": "https://www.gemeentewestland.nl/in-de-gemeente/verkeer-en-vervoer/parkeren/gehandicaptenparkeerkaart",
+      "gecontroleerd": "2027-01-01"
+    },
+    "nieuws": {
+      "titel": "Gemeente Westland: Westland sluit aan bij ParkerenPlus",
+      "url": "https://www.gemeentewestland.nl/actueel/nieuws/westland-sluit-aan-bij-parkerenplus",
+      "gecontroleerd": "2026-12-26"
+    }
+  },
+  "regels": {
+    "start": {
+      "kop": "Nee, alleen bij het strand",
+      "uitleg": "Alleen op drie terreinen bij het strand betaal je, van 1 april tot en met 30 september. Tik aan wat je ziet.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit."
+      ],
+      "bronnen": [
+        "kust"
+      ]
+    },
+    "gpk": {
+      "kop": "Nee, alleen bij het strand",
+      "uitleg": "Alleen bij het strand is er betaald parkeren, van 1 april tot en met 30 september. Of een gehandicaptenplek daar gratis is, weten we niet zeker.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "Sta je bij het strand? Kijk op het bord en bij de automaat.",
+        "Staat er een maximale tijd op het bord? Leg dan ook je parkeerschijf neer.",
+        "Staat er een kenteken onder het bord? Dan is de plek van iemand anders."
+      ],
+      "bronnen": [
+        "kust",
+        "kaart"
+      ]
+    },
+    "paid": {
+      "kop": "Betaal voor de zekerheid",
+      "uitleg": "Bij het strand betaal je van 1 april tot en met 30 september, van 8.00 tot 21.00 uur. De eerste 2 uur zijn gratis. Of het met je kaart langer gratis is, weten we niet zeker.",
+      "doen": [
+        "Gebruik je de app ParkerenPlus? Kijk daar welke regel hier geldt.",
+        "Bel de gemeente als je het zeker wilt weten."
+      ],
+      "bronnen": [
+        "kust",
+        "kaart",
+        "nieuws"
+      ]
+    }
+  }
+}

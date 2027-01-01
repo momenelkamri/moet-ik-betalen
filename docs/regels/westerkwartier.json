@@ -1,0 +1,48 @@
+{
+  "code": "GM1969",
+  "naam": "Westerkwartier",
+  "telefoon": "14 0594",
+  "bronnen": {
+    "kaart": {
+      "titel": "Gemeente Westerkwartier: algemene gehandicaptenparkeerplaatsen",
+      "url": "https://www.westerkwartier.nl/algemene-gehandicaptenparkeerplaatsen",
+      "gecontroleerd": "2027-01-01"
+    }
+  },
+  "regels": {
+    "start": {
+      "kop": "Nee, niet op straat",
+      "uitleg": "Met je kaart parkeer je in Westerkwartier gratis op straat. In een garage of achter een slagboom kan dat anders zijn. Tik aan wat je ziet.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit."
+      ],
+      "bronnen": [
+        "kaart"
+      ]
+    },
+    "gpk": {
+      "kop": "Nee, niet op straat",
+      "uitleg": "Met je kaart parkeer je in Westerkwartier gratis op straat.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "Staat er een maximale tijd op het bord? Leg dan ook je parkeerschijf neer.",
+        "Staat er een kenteken onder het bord? Dan is de plek van iemand anders.",
+        "Is er een slagboom, of sta je in een garage? Kijk dan bij de ingang of je moet betalen."
+      ],
+      "bronnen": [
+        "kaart"
+      ]
+    },
+    "paid": {
+      "kop": "Nee, niet op straat",
+      "uitleg": "Met je kaart parkeer je gratis op een betaalde plek op straat.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "Is er een slagboom, of sta je in een garage? Kijk dan bij de ingang of je moet betalen."
+      ],
+      "bronnen": [
+        "kaart"
+      ]
+    }
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "code": "GM1701",
+  "naam": "Westerveld",
+  "telefoon": "14 0521",
+  "bronnen": {
+    "parkeren": {
+      "titel": "Gemeente Westerveld: parkeren in Westerveld",
+      "url": "https://www.gemeentewesterveld.nl/Alle_onderwerpen/Wegen_en_verkeer/Of_zoekt_u/Parkeren_in_Westerveld",
+      "gecontroleerd": "2027-01-01"
+    }
+  },
+  "regels": {
+    "start": {
+      "kop": "Nee, parkeren is gratis",
+      "uitleg": "In Westerveld parkeer je gratis, tenzij een bord iets anders zegt. Er kunnen wel blauwe zones zijn. Tik aan wat je ziet.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit."
+      ],
+      "bronnen": [
+        "parkeren"
+      ]
+    },
+    "gpk": {
+      "kop": "Nee, gratis",
+      "uitleg": "In Westerveld parkeer je gratis, tenzij een bord iets anders zegt.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "Staat er een maximale tijd op het bord? Leg dan ook je parkeerschijf neer.",
+        "Staat er een kenteken onder het bord? Dan is de plek van iemand anders."
+      ],
+      "bronnen": [
+        "parkeren"
+      ]
+    },
+    "paid": {
+      "kop": "Kijk goed op de automaat",
+      "uitleg": "In Westerveld parkeer je gratis, tenzij een bord iets anders zegt. Staat er toch een automaat? Dan is het terrein waarschijnlijk van iemand anders.",
+      "doen": [
+        "Lees op de automaat of het bord wat je moet doen.",
+        "Leg je kaart goed zichtbaar achter de voorruit."
+      ],
+      "bronnen": [
+        "parkeren"
+      ]
+    }
+  }
+}

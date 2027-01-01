@@ -1,0 +1,24 @@
+{
+  "code": "GM0383",
+  "naam": "Castricum",
+  "telefoon": "14 0251",
+  "bronnen": {
+    "parkeren": {
+      "titel": "Gemeente Castricum: parkeren in het dorp en bij het strand",
+      "url": "https://www.castricum.nl/over-de-gemeente/parkeren",
+      "gecontroleerd": "2027-01-01"
+    }
+  },
+  "regels": {
+    "start": {
+      "kop": "Nee, behalve bij het strand",
+      "uitleg": "In Castricum betaal je alleen op het grote parkeerterrein bij het strand. Tik aan wat je ziet.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit."
+      ],
+      "bronnen": [
+        "parkeren"
+      ]
+    }
+  }
+}

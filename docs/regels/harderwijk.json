@@ -6,12 +6,18 @@
     "gehandicaptenparkeerplaatsen": {
       "titel": "Gemeente Harderwijk: gehandicaptenparkeerplaatsen",
       "url": "https://www.harderwijk.nl/parkeren-en-vervoer/gehandicaptenparkeerplaatsen",
-      "gecontroleerd": "2026-12-25"
+      "gecontroleerd": "2027-01-01"
     },
     "tarieven": {
       "titel": "Gemeente Harderwijk: tijden en tarieven",
       "url": "https://www.harderwijk.nl/parkeren-en-vervoer/parkeren/parkeren-en-parkeerterreinen",
-      "gecontroleerd": "2026-12-25"
+      "gecontroleerd": "2027-01-01"
+    },
+    "verordening": {
+      "titel": "Verordening parkeerbelastingen Harderwijk 2027, tarieventabel",
+      "url": "https://lokaleregelgeving.overheid.nl/CVDR772430",
+      "gecontroleerd": "2027-01-01",
+      "tot": "2027-12-31"
     }
   },
   "regels": {
@@ -20,12 +26,13 @@
       "uitleg": "Bij betaald parkeren betaal je ook op een gehandicaptenparkeerplaats. Tik aan wat je ziet.",
       "doen": [
         "Betaal met een pas bij de automaat of met een parkeerapp. Contant kan niet.",
-        "Op de terreinen in het centrum kost het € 2,20 per uur, maximaal € 12 per dag.",
+        "Op de terreinen in het centrum kost het € 2,20 per uur. Een dagkaart kost € 11,50.",
         "Leg je kaart goed zichtbaar achter de voorruit."
       ],
       "bronnen": [
         "gehandicaptenparkeerplaatsen",
-        "tarieven"
+        "tarieven",
+        "verordening"
       ]
     },
     "gpk": {
@@ -33,13 +40,14 @@
       "uitleg": "Geldt hier betaald parkeren? Dan betaal je ook op een gehandicaptenplek. Alleen als het bord zegt dat het gratis is, hoef je niet te betalen.",
       "doen": [
         "Betaal met een pas bij de automaat of met een parkeerapp. Contant kan niet.",
-        "Op de terreinen in het centrum kost het € 2,20 per uur, maximaal € 12 per dag.",
+        "Op de terreinen in het centrum kost het € 2,20 per uur. Een dagkaart kost € 11,50.",
         "Leg je kaart goed zichtbaar achter de voorruit.",
         "Staat er een kenteken onder het bord? Dan is de plek van iemand anders."
       ],
       "bronnen": [
         "gehandicaptenparkeerplaatsen",
-        "tarieven"
+        "tarieven",
+        "verordening"
       ]
     },
     "paid": {
@@ -47,12 +55,13 @@
       "uitleg": "Ook op een gehandicaptenparkeerplaats. Op de parkeerterreinen geldt dit van 08.00 tot 21.00 uur.",
       "doen": [
         "Betaal met een pas bij de automaat of met een parkeerapp. Contant kan niet.",
-        "Op de terreinen in het centrum kost het € 2,20 per uur, maximaal € 12 per dag.",
+        "Op de terreinen in het centrum kost het € 2,20 per uur. Een dagkaart kost € 11,50.",
         "Leg je kaart goed zichtbaar achter de voorruit."
       ],
       "bronnen": [
         "gehandicaptenparkeerplaatsen",
-        "tarieven"
+        "tarieven",
+        "verordening"
       ]
     },
     "free": {
@@ -71,12 +80,13 @@
       "uitleg": "Alleen als het bord duidelijk zegt dat het gratis is, hoef je niet te betalen.",
       "doen": [
         "Betaal met een pas bij de automaat of met een parkeerapp. Contant kan niet.",
-        "Op de terreinen in het centrum kost het € 2,20 per uur, maximaal € 12 per dag.",
+        "Op de terreinen in het centrum kost het € 2,20 per uur. Een dagkaart kost € 11,50.",
         "Leg je kaart goed zichtbaar achter de voorruit."
       ],
       "bronnen": [
         "gehandicaptenparkeerplaatsen",
-        "tarieven"
+        "tarieven",
+        "verordening"
       ]
     },
     "blue": {

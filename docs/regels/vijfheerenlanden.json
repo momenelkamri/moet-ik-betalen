@@ -1,0 +1,56 @@
+{
+  "code": "GM1961",
+  "naam": "Vijfheerenlanden",
+  "telefoon": "088 599 7000",
+  "bronnen": {
+    "website": {
+      "titel": "Gemeente Vijfheerenlanden: gehandicaptenparkeerkaart",
+      "url": "https://www.vijfheerenlanden.nl/gehandicaptenparkeerkaart",
+      "gecontroleerd": "2027-01-01"
+    },
+    "plaatsen": {
+      "titel": "Aanwijsbesluit parkeerbelastingen Vijfheerenlanden 2027, bijlage 1",
+      "url": "https://lokaleregelgeving.overheid.nl/CVDR774176",
+      "gecontroleerd": "2026-12-26",
+      "tot": "2027-12-31"
+    }
+  },
+  "regels": {
+    "start": {
+      "kop": "Nee, maximaal 3 uur gratis",
+      "uitleg": "Je betaalt alleen in Leerdam. Met je kaart hoef je daar geen kaartje te kopen. Je mag er maximaal 3 uur staan. Tik aan wat je ziet.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "Leg ook je parkeerschijf neer, met je aankomsttijd."
+      ],
+      "bronnen": [
+        "website",
+        "plaatsen"
+      ]
+    },
+    "gpk": {
+      "kop": "Nee, gratis met je kaart",
+      "uitleg": "Met je kaart hoef je hier geen kaartje te kopen.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "Is het een betaalde plek? Leg dan ook je parkeerschijf neer. Je mag er maximaal 3 uur staan.",
+        "Staat er een maximale tijd op het bord? Leg dan ook je parkeerschijf neer.",
+        "Staat er een kenteken onder het bord? Dan is de plek van iemand anders."
+      ],
+      "bronnen": [
+        "website"
+      ]
+    },
+    "paid": {
+      "kop": "Nee, maximaal 3 uur gratis",
+      "uitleg": "Met je kaart hoef je geen kaartje te kopen. Je mag hier maximaal 3 uur staan.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "Leg ook je parkeerschijf neer, met je aankomsttijd."
+      ],
+      "bronnen": [
+        "website"
+      ]
+    }
+  }
+}

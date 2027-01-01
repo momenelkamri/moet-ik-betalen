@@ -1,0 +1,54 @@
+{
+  "code": "GM0629",
+  "naam": "Wassenaar",
+  "telefoon": "14 070",
+  "bronnen": {
+    "website": {
+      "titel": "Gemeente Wassenaar: parking in Wassenaar",
+      "url": "https://www.wassenaar.nl/parking-in-wassenaar",
+      "gecontroleerd": "2027-01-01"
+    },
+    "verordening": {
+      "titel": "Verordening parkeerbelastingen De Wassenaarse Slag, artikel 12",
+      "url": "https://lokaleregelgeving.overheid.nl/CVDR762061",
+      "gecontroleerd": "2026-12-26"
+    }
+  },
+  "regels": {
+    "start": {
+      "kop": "Nee, bijna overal gratis",
+      "uitleg": "In Wassenaar is parkeren op straat gratis. Vanaf 1 maart 2027 moet je bij het strand (Wassenaarse Slag) betalen. Tik aan wat je ziet.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit."
+      ],
+      "bronnen": [
+        "website",
+        "verordening"
+      ]
+    },
+    "gpk": {
+      "kop": "Nee, bijna overal gratis",
+      "uitleg": "In Wassenaar is parkeren op straat gratis. Vanaf 1 maart 2027 moet je bij het strand betalen. We vonden daar geen uitzondering voor je kaart.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "Staat er een maximale tijd op het bord? Leg dan ook je parkeerschijf neer.",
+        "Staat er een kenteken onder het bord? Dan is de plek van iemand anders."
+      ],
+      "bronnen": [
+        "website",
+        "verordening"
+      ]
+    },
+    "paid": {
+      "kop": "Betaal voor de zekerheid",
+      "uitleg": "Vanaf 1 maart 2027 betaal je bij het strand (Wassenaarse Slag). We vonden geen uitzondering voor je kaart.",
+      "doen": [
+        "Kijk op het bord en bij de automaat.",
+        "Bel de gemeente als je het zeker wilt weten."
+      ],
+      "bronnen": [
+        "verordening"
+      ]
+    }
+  }
+}

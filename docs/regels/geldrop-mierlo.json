@@ -1,0 +1,58 @@
+{
+  "code": "GM1771",
+  "naam": "Geldrop-Mierlo",
+  "telefoon": "040 289 38 93",
+  "bronnen": {
+    "verordening": {
+      "titel": "Gemeente Geldrop-Mierlo: verordening parkeerbelastingen 2027",
+      "url": "https://lokaleregelgeving.overheid.nl/CVDR770429",
+      "gecontroleerd": "2027-01-01",
+      "tot": "2027-12-31"
+    },
+    "kaart": {
+      "titel": "Gemeente Geldrop-Mierlo: gehandicaptenparkeerkaart",
+      "url": "https://www.geldrop-mierlo.nl/gehandicaptenparkeerkaart",
+      "gecontroleerd": "2027-01-01"
+    }
+  },
+  "regels": {
+    "start": {
+      "kop": "Nee, niet op straat",
+      "uitleg": "Met je kaart parkeer je in Geldrop-Mierlo gratis op straat. Tik aan wat je ziet.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "In een garage of achter een slagboom kan dit anders zijn. Kijk daar bij de ingang."
+      ],
+      "bronnen": [
+        "kaart",
+        "verordening"
+      ]
+    },
+    "gpk": {
+      "kop": "Nee, niet op straat",
+      "uitleg": "Op een algemene gehandicaptenplek op straat parkeer je in Geldrop-Mierlo gratis.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "Staat er een maximale tijd op het bord? Leg dan ook je parkeerschijf neer.",
+        "Staat er een kenteken onder het bord? Dan is de plek van iemand anders.",
+        "In een garage of achter een slagboom kan dit anders zijn. Kijk daar bij de ingang."
+      ],
+      "bronnen": [
+        "kaart",
+        "verordening"
+      ]
+    },
+    "paid": {
+      "kop": "Nee, gratis met je kaart",
+      "uitleg": "In Geldrop-Mierlo hoef je op een betaalde plek op straat niet te betalen als je kaart zichtbaar in de auto ligt.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "In een garage of achter een slagboom kan dit anders zijn. Kijk daar bij de ingang."
+      ],
+      "bronnen": [
+        "kaart",
+        "verordening"
+      ]
+    }
+  }
+}

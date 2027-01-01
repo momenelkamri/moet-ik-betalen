@@ -1,0 +1,58 @@
+{
+  "code": "GM1714",
+  "naam": "Sluis",
+  "telefoon": "0117 457 000",
+  "bronnen": {
+    "sluis": {
+      "titel": "Gemeente Sluis: parkeren in de kern Sluis",
+      "url": "https://www.gemeentesluis.nl/direct-regelen/parkeren/parkeren-in-de-kern-sluis/",
+      "gecontroleerd": "2027-01-01"
+    },
+    "verordening": {
+      "titel": "Verordening parkeerbelastingen Sluis 2027",
+      "url": "https://lokaleregelgeving.overheid.nl/CVDR769291",
+      "gecontroleerd": "2026-12-26",
+      "tot": "2027-12-31"
+    }
+  },
+  "regels": {
+    "start": {
+      "kop": "Ja, ook met je kaart",
+      "uitleg": "In Sluis betaal je ook op een gehandicaptenplek als daar betaald parkeren geldt. Tik aan wat je ziet.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "Een kopie van je kaart is niet geldig."
+      ],
+      "bronnen": [
+        "sluis",
+        "verordening"
+      ]
+    },
+    "gpk": {
+      "kop": "Ja, bij betaald parkeren",
+      "uitleg": "Geldt hier betaald parkeren? Dan betaal je ook op een gehandicaptenplek.",
+      "doen": [
+        "Kijk op het bord en bij de automaat.",
+        "Betaal vooraf bij de automaat.",
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "Staat er een kenteken onder het bord? Dan is de plek van iemand anders."
+      ],
+      "bronnen": [
+        "sluis",
+        "verordening"
+      ]
+    },
+    "paid": {
+      "kop": "Ja, hier moet je betalen",
+      "uitleg": "In Sluis is parkeren met je kaart niet gratis.",
+      "doen": [
+        "Betaal vooraf bij de automaat.",
+        "Leg je kaart goed zichtbaar achter de voorruit."
+      ],
+      "bronnen": [
+        "sluis",
+        "verordening"
+      ]
+    }
+  }
+}

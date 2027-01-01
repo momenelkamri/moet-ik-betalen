@@ -1,0 +1,66 @@
+{
+  "code": "GM0289",
+  "naam": "Wageningen",
+  "telefoon": "0317 492 911",
+  "bronnen": {
+    "verordening": {
+      "titel": "Verordening parkeerbelastingen Wageningen 2026, artikel 7",
+      "url": "https://lokaleregelgeving.overheid.nl/CVDR752344",
+      "gecontroleerd": "2027-01-01"
+    },
+    "kaart": {
+      "titel": "Gemeente Wageningen: gehandicaptenparkeerkaart",
+      "url": "https://www.wageningen.nl/direct-regelen/parkeren-en-vervoer/parkeren/gehandicaptenparkeerkaart/",
+      "gecontroleerd": "2027-01-01"
+    }
+  },
+  "regels": {
+    "start": {
+      "kop": "Nee, meestal niet",
+      "uitleg": "Met je kaart parkeer je in Wageningen gratis op een gehandicaptenplek. Is die niet vrij, dan is een betaalde plek ook gratis. Tik aan wat je ziet.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit."
+      ],
+      "bronnen": [
+        "verordening",
+        "kaart"
+      ]
+    },
+    "gpk": {
+      "kop": "Nee, niet op straat",
+      "uitleg": "Met je kaart parkeer je in Wageningen gratis op straat, ook waar anderen betalen.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "Staat er een maximale tijd op het bord? Leg dan ook je parkeerschijf neer.",
+        "Staat er een kenteken onder het bord? Dan is de plek van iemand anders.",
+        "Is er een slagboom, of sta je in een garage? Kijk dan bij de ingang of je moet betalen."
+      ],
+      "bronnen": [
+        "verordening",
+        "kaart"
+      ]
+    },
+    "paid": {
+      "kop": "Nee, niet op straat",
+      "uitleg": "Is er geen gehandicaptenplek vrij? Dan sta je met je kaart ook gratis op een betaalde plek op straat.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "Is er een slagboom, of sta je in een garage? Kijk dan bij de ingang of je moet betalen."
+      ],
+      "bronnen": [
+        "verordening",
+        "kaart"
+      ]
+    },
+    "permit": {
+      "kop": "Hier niet parkeren",
+      "uitleg": "In Wageningen mag je met je kaart niet op plekken voor vergunninghouders staan.",
+      "doen": [
+        "Zoek een andere plek."
+      ],
+      "bronnen": [
+        "kaart"
+      ]
+    }
+  }
+}

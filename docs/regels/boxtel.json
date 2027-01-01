@@ -1,0 +1,50 @@
+{
+  "code": "GM0757",
+  "naam": "Boxtel",
+  "telefoon": "0411 65 59 11",
+  "bronnen": {
+    "kaart": {
+      "titel": "Gemeente Boxtel: gehandicaptenparkeerkaart",
+      "url": "https://www.boxtel.nl/gehandicaptenparkeerkaart",
+      "gecontroleerd": "2027-01-01"
+    }
+  },
+  "regels": {
+    "start": {
+      "kop": "Nee, niet op straat",
+      "uitleg": "Met je kaart parkeer je in Boxtel gratis op straat. Tik aan wat je ziet.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "In een garage of achter een slagboom kan dit anders zijn. Kijk daar bij de ingang."
+      ],
+      "bronnen": [
+        "kaart"
+      ]
+    },
+    "gpk": {
+      "kop": "Nee, niet op straat",
+      "uitleg": "Op een algemene gehandicaptenplek op straat parkeer je in Boxtel gratis.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "Staat er een maximale tijd op het bord? Leg dan ook je parkeerschijf neer.",
+        "Staat er een kenteken onder het bord? Dan is de plek van iemand anders.",
+        "In een garage of achter een slagboom kan dit anders zijn. Kijk daar bij de ingang."
+      ],
+      "bronnen": [
+        "kaart"
+      ]
+    },
+    "paid": {
+      "kop": "Nee, gratis met je kaart",
+      "uitleg": "In Boxtel hoef je op een betaalde plek op straat niet te betalen als je kaart zichtbaar in de auto ligt.",
+      "doen": [
+        "Is er een gehandicaptenplek vrij? Ga dan liefst daar staan.",
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "In een garage of achter een slagboom kan dit anders zijn. Kijk daar bij de ingang."
+      ],
+      "bronnen": [
+        "kaart"
+      ]
+    }
+  }
+}

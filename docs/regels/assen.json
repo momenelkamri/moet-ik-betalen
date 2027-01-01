@@ -1,0 +1,52 @@
+{
+  "code": "GM0106",
+  "naam": "Assen",
+  "telefoon": "14 0592",
+  "bronnen": {
+    "verordening": {
+      "titel": "Verordening parkeerbelastingen Assen 2027, artikel 4",
+      "url": "https://lokaleregelgeving.overheid.nl/CVDR773564",
+      "gecontroleerd": "2027-01-01",
+      "tot": "2027-12-31"
+    }
+  },
+  "regels": {
+    "start": {
+      "kop": "Dat hangt af van je plek",
+      "uitleg": "Op een gehandicaptenplek is je kaart genoeg. Op een gewone betaalde plek is het alleen gratis met de app ParkerenPlus. Tik aan wat je ziet.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit."
+      ],
+      "bronnen": [
+        "verordening"
+      ]
+    },
+    "gpk": {
+      "kop": "Nee, niet op straat",
+      "uitleg": "Op een algemene gehandicaptenplek parkeer je in Assen gratis.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "Staat er een maximale tijd op het bord? Leg dan ook je parkeerschijf neer.",
+        "Staat er een kenteken onder het bord? Dan is de plek van iemand anders.",
+        "Is er een slagboom, of sta je in een garage? Kijk dan bij de ingang of je moet betalen."
+      ],
+      "bronnen": [
+        "verordening"
+      ]
+    },
+    "paid": {
+      "kop": "Ja, behalve met de app",
+      "uitleg": "Vanaf 2027 is je kaart alleen niet genoeg op een gewone betaalde plek. Met de app ParkerenPlus parkeer je hier gratis.",
+      "doen": [
+        "Sta je op een gehandicaptenplek? Kies die dan hieronder.",
+        "Meld je auto aan in de app ParkerenPlus.",
+        "Lukt dat niet, of kun je Assen niet kiezen in de app? Betaal dan.",
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "Is er een slagboom, of sta je in een garage? Kijk dan bij de ingang of je moet betalen."
+      ],
+      "bronnen": [
+        "verordening"
+      ]
+    }
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "code": "GM0828",
+  "naam": "Oss",
+  "telefoon": "14 0412",
+  "bronnen": {
+    "verordening": {
+      "titel": "Gemeente Oss: verordening parkeerbelastingen 2027",
+      "url": "https://lokaleregelgeving.overheid.nl/CVDR772489",
+      "gecontroleerd": "2027-01-01",
+      "tot": "2027-12-31"
+    },
+    "kaart": {
+      "titel": "Gemeente Oss: gehandicaptenparkeerkaart",
+      "url": "https://loket.oss.nl/gehandicaptenparkeerkaart-gpk-aanvragen-of-verlengen",
+      "gecontroleerd": "2027-01-01"
+    }
+  },
+  "regels": {
+    "start": {
+      "kop": "Nee, niet op straat",
+      "uitleg": "Met je kaart parkeer je in Oss gratis op straat. Tik aan wat je ziet.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "In een parkeergarage of achter een slagboom, zoals op het Jurgensplein, betaal je gewoon."
+      ],
+      "bronnen": [
+        "verordening",
+        "kaart"
+      ]
+    },
+    "gpk": {
+      "kop": "Nee, niet op straat",
+      "uitleg": "Op een algemene gehandicaptenplek op straat parkeer je in Oss gratis.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "Staat er een maximale tijd op het bord? Leg dan ook je parkeerschijf neer.",
+        "Staat er een kenteken onder het bord? Dan is de plek van iemand anders.",
+        "In een parkeergarage of achter een slagboom, zoals op het Jurgensplein, betaal je gewoon."
+      ],
+      "bronnen": [
+        "verordening",
+        "kaart"
+      ]
+    },
+    "paid": {
+      "kop": "Nee, gratis met je kaart",
+      "uitleg": "In Oss hoef je op een betaalde plek op straat niet te betalen als je kaart zichtbaar in de auto ligt.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "In een parkeergarage of achter een slagboom, zoals op het Jurgensplein, betaal je gewoon."
+      ],
+      "bronnen": [
+        "verordening",
+        "kaart"
+      ]
+    },
+    "permit": {
+      "kop": "Hier niet parkeren",
+      "uitleg": "In Oss mag je met je kaart niet op plekken voor vergunninghouders staan.",
+      "doen": [
+        "Zoek een andere plek."
+      ],
+      "bronnen": [
+        "kaart"
+      ]
+    }
+  }
+}

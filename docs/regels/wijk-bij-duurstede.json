@@ -1,0 +1,69 @@
+{
+  "code": "GM0352",
+  "naam": "Wijk bij Duurstede",
+  "telefoon": "0343 595 595",
+  "bronnen": {
+    "website": {
+      "titel": "Gemeente Wijk bij Duurstede: parkeren in de gemeente",
+      "url": "https://www.wijkbijduurstede.nl/parkeren-in-de-gemeente",
+      "gecontroleerd": "2027-01-01"
+    },
+    "verordening": {
+      "titel": "Parkeerverordening Wijk bij Duurstede 2025",
+      "url": "https://lokaleregelgeving.overheid.nl/CVDR730948",
+      "gecontroleerd": "2026-12-26"
+    },
+    "kaart": {
+      "titel": "Gemeente Wijk bij Duurstede: gehandicaptenparkeerkaart",
+      "url": "https://www.wijkbijduurstede.nl/parkeren-in-de-gemeente/gehandicaptenparkeerkaart",
+      "gecontroleerd": "2026-12-26"
+    }
+  },
+  "regels": {
+    "start": {
+      "kop": "Nee, parkeren is gratis",
+      "uitleg": "In Wijk bij Duurstede is parkeren op straat gratis. Er kunnen wel blauwe zones zijn. Tik aan wat je ziet.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit."
+      ],
+      "bronnen": [
+        "website"
+      ]
+    },
+    "gpk": {
+      "kop": "Nee, gratis",
+      "uitleg": "In Wijk bij Duurstede is parkeren op straat gratis.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "Staat er een maximale tijd op het bord? Leg dan ook je parkeerschijf neer.",
+        "Staat er een kenteken onder het bord? Dan is de plek van iemand anders."
+      ],
+      "bronnen": [
+        "website"
+      ]
+    },
+    "paid": {
+      "kop": "Kijk goed op de automaat",
+      "uitleg": "In Wijk bij Duurstede is parkeren op straat gratis. Staat er toch een automaat? Dan is het terrein waarschijnlijk van iemand anders.",
+      "doen": [
+        "Lees op de automaat of het bord wat je moet doen.",
+        "Leg je kaart goed zichtbaar achter de voorruit."
+      ],
+      "bronnen": [
+        "website"
+      ]
+    },
+    "permit": {
+      "kop": "Maximaal 3 uur",
+      "uitleg": "In Wijk bij Duurstede mag je met je kaart op een plek voor vergunninghouders staan, maximaal 3 uur.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "Leg ook je parkeerschijf neer, met je aankomsttijd."
+      ],
+      "bronnen": [
+        "verordening",
+        "kaart"
+      ]
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "code": "GM0203",
+  "naam": "Barneveld",
+  "telefoon": "14 0342",
+  "bronnen": {
+    "kaart": {
+      "titel": "Gemeente Barneveld: gehandicaptenparkeerkaart",
+      "url": "https://www.barneveld.nl/parkeren-en-vervoer/gehandicaptenparkeerkaart",
+      "gecontroleerd": "2027-01-01"
+    },
+    "parkeren": {
+      "titel": "Gemeente Barneveld: parkeren",
+      "url": "https://www.barneveld.nl/parkeren-en-vervoer/parkeren",
+      "gecontroleerd": "2027-01-01"
+    }
+  },
+  "regels": {
+    "start": {
+      "kop": "Nee, meestal niet",
+      "uitleg": "Met je kaart parkeer je in Barneveld gratis op betaalde plekken op straat. Tik aan wat je ziet.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit."
+      ],
+      "bronnen": [
+        "kaart",
+        "parkeren"
+      ]
+    },
+    "gpk": {
+      "kop": "Nee, niet op straat",
+      "uitleg": "Met je kaart parkeer je in Barneveld gratis op straat, ook waar anderen betalen.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "Staat er een maximale tijd op het bord? Leg dan ook je parkeerschijf neer.",
+        "Staat er een kenteken onder het bord? Dan is de plek van iemand anders.",
+        "Is er een slagboom, of registreert een camera je kenteken? Dan betaal je wel. Dat is ook zo op het Gowthorpeplein en het Torenplein."
+      ],
+      "bronnen": [
+        "kaart",
+        "parkeren"
+      ]
+    },
+    "paid": {
+      "kop": "Nee, niet op straat",
+      "uitleg": "Met je kaart parkeer je gratis op betaalde plekken op straat.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "Is er een slagboom, of registreert een camera je kenteken? Dan betaal je wel. Dat is ook zo op het Gowthorpeplein en het Torenplein."
+      ],
+      "bronnen": [
+        "kaart",
+        "parkeren"
+      ]
+    }
+  }
+}

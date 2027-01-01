@@ -1,0 +1,57 @@
+{
+  "code": "GM0301",
+  "naam": "Zutphen",
+  "telefoon": "14 0575",
+  "bronnen": {
+    "verordening": {
+      "titel": "Verordening parkeerbelastingen Zutphen 2027, artikel 3",
+      "url": "https://lokaleregelgeving.overheid.nl/CVDR775833",
+      "gecontroleerd": "2027-01-01",
+      "tot": "2027-12-31"
+    },
+    "plaatsen": {
+      "titel": "Gemeente Zutphen: gehandicaptenparkeerplaatsen",
+      "url": "https://zutphen.nl/parkeren/gehandicaptenparkeerplaatsen",
+      "gecontroleerd": "2027-01-01"
+    }
+  },
+  "regels": {
+    "start": {
+      "kop": "Dat hangt af van je plek",
+      "uitleg": "Op een gehandicaptenplek parkeer je gratis. Op een gewone betaalde plek betaal je. Tik aan wat je ziet.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit."
+      ],
+      "bronnen": [
+        "verordening",
+        "plaatsen"
+      ]
+    },
+    "gpk": {
+      "kop": "Nee, hier is het gratis",
+      "uitleg": "Op een gehandicaptenplek betaal je in Zutphen niet, ook niet in een straat met betaald parkeren.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "Staat er een maximale tijd op het bord? Leg dan ook je parkeerschijf neer.",
+        "Staat er een kenteken onder het bord? Dan is de plek van iemand anders."
+      ],
+      "bronnen": [
+        "verordening",
+        "plaatsen"
+      ]
+    },
+    "paid": {
+      "kop": "Ja, betalen",
+      "uitleg": "Op een gewone betaalde plek betaal je in Zutphen ook met je kaart.",
+      "doen": [
+        "Betaal bij de automaat of met een parkeerapp.",
+        "Is er een gehandicaptenplek dichtbij? Daar is het gratis.",
+        "Leg je kaart goed zichtbaar achter de voorruit."
+      ],
+      "bronnen": [
+        "verordening",
+        "plaatsen"
+      ]
+    }
+  }
+}

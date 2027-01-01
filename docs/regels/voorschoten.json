@@ -1,0 +1,48 @@
+{
+  "code": "GM0626",
+  "naam": "Voorschoten",
+  "telefoon": "14 071",
+  "bronnen": {
+    "nota": {
+      "titel": "Nota Parkeerbeleid Voorschoten 2024",
+      "url": "https://lokaleregelgeving.overheid.nl/CVDR738718",
+      "gecontroleerd": "2026-12-26"
+    }
+  },
+  "regels": {
+    "start": {
+      "kop": "Nee, parkeren is gratis",
+      "uitleg": "In Voorschoten is er geen betaald parkeren op straat. Er kunnen wel blauwe zones zijn. Tik aan wat je ziet.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit."
+      ],
+      "bronnen": [
+        "nota"
+      ]
+    },
+    "gpk": {
+      "kop": "Nee, gratis",
+      "uitleg": "In Voorschoten is er geen betaald parkeren op straat.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "Staat er een maximale tijd op het bord? Leg dan ook je parkeerschijf neer.",
+        "Staat er een kenteken onder het bord? Dan is de plek van iemand anders."
+      ],
+      "bronnen": [
+        "nota"
+      ]
+    },
+    "paid": {
+      "kop": "Kijk goed op de automaat",
+      "uitleg": "De gemeente Voorschoten heeft geen betaald parkeren op straat. Staat er toch een automaat? Dan is het terrein of de garage waarschijnlijk van iemand anders.",
+      "doen": [
+        "Lees op de automaat of het bord wat je moet doen.",
+        "In de garage Deltaplein betaal je na 2 uur.",
+        "Leg je kaart goed zichtbaar achter de voorruit."
+      ],
+      "bronnen": [
+        "nota"
+      ]
+    }
+  }
+}

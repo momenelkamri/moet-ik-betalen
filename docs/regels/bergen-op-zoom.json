@@ -1,0 +1,56 @@
+{
+  "code": "GM0748",
+  "naam": "Bergen op Zoom",
+  "telefoon": "14 0164",
+  "bronnen": {
+    "kaart": {
+      "titel": "Gemeente Bergen op Zoom: gehandicaptenparkeerkaart",
+      "url": "https://www.bergenopzoom.nl/gehandicaptenparkeerkaart",
+      "gecontroleerd": "2027-01-01"
+    },
+    "parkeren": {
+      "titel": "Parkeren Bergen op Zoom: gehandicapten",
+      "url": "https://www.parkerenbergenopzoom.nl/gehandicapten/",
+      "gecontroleerd": "2027-01-01"
+    }
+  },
+  "regels": {
+    "start": {
+      "kop": "Dat hangt af van je plek",
+      "uitleg": "Op een gehandicaptenplek op straat betaal je niet. Op een gewone betaalde plek wel. Tik aan wat je ziet.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit."
+      ],
+      "bronnen": [
+        "kaart",
+        "parkeren"
+      ]
+    },
+    "gpk": {
+      "kop": "Nee, niet op straat",
+      "uitleg": "Op een algemene gehandicaptenplek op straat parkeer je in Bergen op Zoom gratis.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "Staat er een maximale tijd op het bord? Leg dan ook je parkeerschijf neer.",
+        "Staat er een kenteken onder het bord? Dan is de plek van iemand anders.",
+        "In een garage of achter een slagboom kan dit anders zijn. Kijk daar bij de ingang."
+      ],
+      "bronnen": [
+        "kaart",
+        "parkeren"
+      ]
+    },
+    "paid": {
+      "kop": "Ja, betalen",
+      "uitleg": "Op een gewone betaalde plek betaal je ook met je kaart.",
+      "doen": [
+        "Sta je op een gehandicaptenplek? Kies die dan hieronder.",
+        "Betaal bij de automaat of met een parkeerapp."
+      ],
+      "bronnen": [
+        "kaart",
+        "parkeren"
+      ]
+    }
+  }
+}

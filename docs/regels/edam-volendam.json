@@ -1,0 +1,30 @@
+{
+  "code": "GM0385",
+  "naam": "Edam-Volendam",
+  "telefoon": "0299 39 83 98",
+  "bronnen": {
+    "aanwijzing": {
+      "titel": "Aanwijzingsbesluit parkeerbelasting Edam-Volendam 2020",
+      "url": "https://lokaleregelgeving.overheid.nl/CVDR631373",
+      "gecontroleerd": "2026-12-26"
+    },
+    "website": {
+      "titel": "Gemeente Edam-Volendam: bereikbaarheid en parkeren",
+      "url": "https://www.edam-volendam.nl/bereikbaarheid-en-parkeren",
+      "gecontroleerd": "2027-01-01"
+    }
+  },
+  "regels": {
+    "start": {
+      "kop": "Nee, niet op straat",
+      "uitleg": "In Edam-Volendam betaal je met een auto niet op straat. In de parkeergarages en op het terrein bij Hotel Spaander in Volendam betaal je wel. Tik aan wat je ziet.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit."
+      ],
+      "bronnen": [
+        "aanwijzing",
+        "website"
+      ]
+    }
+  }
+}

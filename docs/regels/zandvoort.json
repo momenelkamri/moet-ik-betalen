@@ -1,0 +1,55 @@
+{
+  "code": "GM0473",
+  "naam": "Zandvoort",
+  "telefoon": "14 023",
+  "bronnen": {
+    "kaart": {
+      "titel": "Gemeente Zandvoort: parkeerkaart gehandicapten",
+      "url": "https://zandvoort.nl/parkeerkaart-gehandicapten",
+      "gecontroleerd": "2027-01-01"
+    },
+    "vergunning": {
+      "titel": "Gemeente Zandvoort: parkeervergunning voor gehandicapten",
+      "url": "https://zandvoort.nl/parkeervergunning-voor-gehandicapten",
+      "gecontroleerd": "2027-01-01"
+    }
+  },
+  "regels": {
+    "start": {
+      "kop": "Dat hangt af van je plek",
+      "uitleg": "Op een gehandicaptenplek betaal je niet. Op een gewone betaalde plek betaal je wel, behalve als inwoner met een vergunning. Tik aan wat je ziet.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit."
+      ],
+      "bronnen": [
+        "kaart"
+      ]
+    },
+    "gpk": {
+      "kop": "Nee, gratis met je kaart",
+      "uitleg": "Op een algemene gehandicaptenplek parkeer je gratis.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "Staat er een maximale tijd op het bord? Leg dan ook je parkeerschijf neer.",
+        "Staat er een kenteken onder het bord? Dan is de plek van iemand anders.",
+        "In een parkeergarage betaal je gewoon."
+      ],
+      "bronnen": [
+        "kaart"
+      ]
+    },
+    "paid": {
+      "kop": "Ja, betalen",
+      "uitleg": "Je kaart alleen is hier niet genoeg. Alleen inwoners van Zandvoort met een parkeervergunning voor gehandicapten staan gratis.",
+      "doen": [
+        "Woon je niet in Zandvoort? Betaal dan het gewone tarief.",
+        "Woon je in Zandvoort? Vraag de gratis vergunning aan bij de gemeente.",
+        "Op parkeerterrein De Zuid en in de garages betaal je altijd."
+      ],
+      "bronnen": [
+        "kaart",
+        "vergunning"
+      ]
+    }
+  }
+}

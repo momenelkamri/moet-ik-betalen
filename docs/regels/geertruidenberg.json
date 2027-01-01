@@ -1,0 +1,47 @@
+{
+  "code": "GM0779",
+  "naam": "Geertruidenberg",
+  "telefoon": "0162 579 579",
+  "bronnen": {
+    "site": {
+      "titel": "Gemeente Geertruidenberg: parkeren",
+      "url": "https://www.geertruidenberg.nl/alle-onderwerpen/parkeren-vervoer-en-wegen/parkeren/",
+      "gecontroleerd": "2027-01-01"
+    }
+  },
+  "regels": {
+    "start": {
+      "kop": "Nee, parkeren is hier gratis",
+      "uitleg": "In Geertruidenberg is parkeren op straat gratis. Tik aan wat je ziet.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit."
+      ],
+      "bronnen": [
+        "site"
+      ]
+    },
+    "gpk": {
+      "kop": "Nee, parkeren is hier gratis",
+      "uitleg": "In Geertruidenberg is parkeren op straat gratis.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "Staat er een maximale tijd op het bord? Leg dan ook je parkeerschijf neer.",
+        "Staat er een kenteken onder het bord? Dan is de plek van iemand anders."
+      ],
+      "bronnen": [
+        "site"
+      ]
+    },
+    "paid": {
+      "kop": "Kijk goed op de automaat",
+      "uitleg": "In Geertruidenberg is parkeren op straat gratis. Staat er toch een automaat of slagboom? Dan kan het terrein van iemand anders zijn.",
+      "doen": [
+        "Kijk op het bord wie de eigenaar is en of je moet betalen.",
+        "Leg je kaart goed zichtbaar achter de voorruit."
+      ],
+      "bronnen": [
+        "site"
+      ]
+    }
+  }
+}

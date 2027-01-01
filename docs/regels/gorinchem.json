@@ -1,0 +1,54 @@
+{
+  "code": "GM0512",
+  "naam": "Gorinchem",
+  "telefoon": "14 0183",
+  "bronnen": {
+    "verordening": {
+      "titel": "Parkeerverordening gemeente Gorinchem 2021, artikel 8",
+      "url": "https://lokaleregelgeving.overheid.nl/CVDR664931",
+      "gecontroleerd": "2027-01-01"
+    },
+    "kaart": {
+      "titel": "Gemeente Gorinchem: gehandicaptenparkeerkaart",
+      "url": "https://www.gorinchem.nl/direct-regelen/zorg-en-ondersteuning/gehandicaptenparkeerkaart/",
+      "gecontroleerd": "2027-01-01"
+    }
+  },
+  "regels": {
+    "start": {
+      "kop": "Dat hangt af van je plek",
+      "uitleg": "Op een algemene gehandicaptenplek betaal je niet. Op een gewone betaalde plek wel. Tik aan wat je ziet.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit."
+      ],
+      "bronnen": [
+        "verordening",
+        "kaart"
+      ]
+    },
+    "gpk": {
+      "kop": "Nee, gratis",
+      "uitleg": "Op een algemene gehandicaptenplek parkeer je in Gorinchem gratis met je kaart.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "Staat er een maximale tijd op het bord? Leg dan ook je parkeerschijf neer.",
+        "Staat er een kenteken onder het bord? Dan is de plek van iemand anders."
+      ],
+      "bronnen": [
+        "verordening",
+        "kaart"
+      ]
+    },
+    "paid": {
+      "kop": "Ja, betalen",
+      "uitleg": "Op een gewone betaalde plek betaal je ook met je kaart.",
+      "doen": [
+        "Sta je op een gehandicaptenplek? Kies die dan hieronder."
+      ],
+      "bronnen": [
+        "verordening",
+        "kaart"
+      ]
+    }
+  }
+}

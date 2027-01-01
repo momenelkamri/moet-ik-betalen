@@ -1,0 +1,48 @@
+{
+  "code": "GM0362",
+  "naam": "Amstelveen",
+  "telefoon": "020 540 49 11",
+  "bronnen": {
+    "vergunning": {
+      "titel": "Gemeente Amstelveen: parkeervergunning voor mensen met een handicap",
+      "url": "https://www.amstelveen.nl/parkeervergunning-voor-mensen-met-een-handicap",
+      "gecontroleerd": "2027-01-01"
+    }
+  },
+  "regels": {
+    "start": {
+      "kop": "Ja, behalve met vergunning",
+      "uitleg": "Je kaart alleen is in Amstelveen niet genoeg op betaalde plekken. Met een aparte vergunning betaal je niet. Tik aan wat je ziet.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit."
+      ],
+      "bronnen": [
+        "vergunning"
+      ]
+    },
+    "gpk": {
+      "kop": "Betaal voor de zekerheid",
+      "uitleg": "In het Stadshart sta je op een algemene gehandicaptenplek gratis, maximaal 4 uur. Moet je ergens anders in deze straat betalen? Dan heb je een aparte vergunning nodig.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "Staat er een maximale tijd op het bord? Leg dan ook je parkeerschijf neer.",
+        "Geen vergunning en niet in het Stadshart? Betaal dan voor de zekerheid.",
+        "Staat er een kenteken onder het bord? Dan is de plek van iemand anders."
+      ],
+      "bronnen": [
+        "vergunning"
+      ]
+    },
+    "paid": {
+      "kop": "Ja, behalve met vergunning",
+      "uitleg": "Je kaart alleen is hier niet genoeg. Met de parkeervergunning voor mensen met een handicap betaal je niet.",
+      "doen": [
+        "Heb je die vergunning? Leg dan ook je kaart zichtbaar achter de voorruit.",
+        "Geen vergunning? Betaal dan. Je vraagt hem aan bij de gemeente, ook als je niet in Amstelveen woont."
+      ],
+      "bronnen": [
+        "vergunning"
+      ]
+    }
+  }
+}

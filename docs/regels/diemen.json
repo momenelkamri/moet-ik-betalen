@@ -1,0 +1,66 @@
+{
+  "code": "GM0384",
+  "naam": "Diemen",
+  "telefoon": "020 314 48 88",
+  "bronnen": {
+    "parkeren": {
+      "titel": "Gemeente Diemen: algemeen over parkeren",
+      "url": "https://www.diemen.nl/Onderwerpen/Parkeren/Algemene_informatie/Algemeen_over_parkeren",
+      "gecontroleerd": "2026-12-26"
+    },
+    "kaart": {
+      "titel": "Gemeente Diemen: gehandicaptenparkeerkaart",
+      "url": "https://www.diemen.nl/Onderwerpen/Parkeren/Aanvragen_en_regelen/Gehandicaptenparkeerkaart",
+      "gecontroleerd": "2027-01-01"
+    }
+  },
+  "regels": {
+    "start": {
+      "kop": "Ja, op betaalde plekken",
+      "uitleg": "In betaald gebied in Diemen betaal je ook met je kaart. In vergunninggebied en in een blauwe zone sta je gratis. Tik aan wat je ziet.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit."
+      ],
+      "bronnen": [
+        "parkeren"
+      ]
+    },
+    "gpk": {
+      "kop": "Ja, in betaald gebied",
+      "uitleg": "Moet je in deze straat betalen? Dan betaal je ook op een gehandicaptenplek.",
+      "doen": [
+        "Betaal bij de automaat of met een parkeerapp.",
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "Staat er een maximale tijd op het bord? Leg dan ook je parkeerschijf neer.",
+        "Staat er een kenteken onder het bord? Dan is de plek van iemand anders."
+      ],
+      "bronnen": [
+        "parkeren",
+        "kaart"
+      ]
+    },
+    "paid": {
+      "kop": "Ja, betalen",
+      "uitleg": "In Diemen betaal je ook met je kaart.",
+      "doen": [
+        "Betaal bij de automaat of met een parkeerapp.",
+        "Leg je kaart goed zichtbaar achter de voorruit."
+      ],
+      "bronnen": [
+        "parkeren",
+        "kaart"
+      ]
+    },
+    "permit": {
+      "kop": "Nee, gratis met je kaart",
+      "uitleg": "In het vergunninggebied van Diemen parkeer je met je kaart gratis en zo lang je wilt.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "Staat er een kenteken onder het bord? Dan is de plek van iemand anders."
+      ],
+      "bronnen": [
+        "parkeren"
+      ]
+    }
+  }
+}

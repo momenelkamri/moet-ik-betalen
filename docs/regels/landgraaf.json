@@ -1,0 +1,47 @@
+{
+  "code": "GM0882",
+  "naam": "Landgraaf",
+  "telefoon": "14 045",
+  "bronnen": {
+    "parkeren": {
+      "titel": "Gemeente Landgraaf: bereikbaarheid en parkeren",
+      "url": "https://www.landgraaf.nl/bereikbaarheid-en-parkeren",
+      "gecontroleerd": "2027-01-01"
+    }
+  },
+  "regels": {
+    "start": {
+      "kop": "Nee, parkeren is gratis",
+      "uitleg": "In Landgraaf is geen betaald parkeren van de gemeente. Bij Mondo Verde en SnowWorld betaal je wel. Tik aan wat je ziet.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit."
+      ],
+      "bronnen": [
+        "parkeren"
+      ]
+    },
+    "gpk": {
+      "kop": "Nee, parkeren is gratis",
+      "uitleg": "In Landgraaf is geen betaald parkeren van de gemeente.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "Staat er een maximale tijd op het bord? Leg dan ook je parkeerschijf neer.",
+        "Staat er een kenteken onder het bord? Dan is de plek van iemand anders."
+      ],
+      "bronnen": [
+        "parkeren"
+      ]
+    },
+    "paid": {
+      "kop": "Betaal voor de zekerheid",
+      "uitleg": "In Landgraaf is geen betaald parkeren van de gemeente. Staat er toch een automaat? Dan is het misschien een privéterrein.",
+      "doen": [
+        "Kijk op het bord en bij de automaat.",
+        "Leg je kaart goed zichtbaar achter de voorruit."
+      ],
+      "bronnen": [
+        "parkeren"
+      ]
+    }
+  }
+}

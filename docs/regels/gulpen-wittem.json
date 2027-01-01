@@ -1,0 +1,35 @@
+{
+  "code": "GM1729",
+  "naam": "Gulpen-Wittem",
+  "telefoon": "043 880 0600",
+  "bronnen": {
+    "parkeren": {
+      "titel": "Gemeente Gulpen-Wittem: parkeren in Gulpen-Wittem",
+      "url": "https://www.gulpen-wittem.nl/onderwerpen/parkeren-verkeer-en-vervoer/parkeren-in-gulpen-wittem",
+      "gecontroleerd": "2027-01-01"
+    }
+  },
+  "regels": {
+    "start": {
+      "kop": "Nee, bijna nergens",
+      "uitleg": "Parkeren is bijna overal gratis in Gulpen-Wittem. In de Cour de Galouppe in Gulpen moet je betalen. Tik aan wat je ziet.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit."
+      ],
+      "bronnen": [
+        "parkeren"
+      ]
+    },
+    "paid": {
+      "kop": "Betaal voor de zekerheid",
+      "uitleg": "In de Cour de Galouppe in Gulpen moet je betalen. Of je kaart daar geldt, weten we niet.",
+      "doen": [
+        "Kijk op het bord en bij de automaat.",
+        "Leg je kaart goed zichtbaar achter de voorruit."
+      ],
+      "bronnen": [
+        "parkeren"
+      ]
+    }
+  }
+}

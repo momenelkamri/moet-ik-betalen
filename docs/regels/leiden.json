@@ -1,0 +1,75 @@
+{
+  "code": "GM0546",
+  "naam": "Leiden",
+  "telefoon": "14 071",
+  "bronnen": {
+    "verordening": {
+      "titel": "Verordening parkeerbelastingen Leiden 2025, artikel 3",
+      "url": "https://lokaleregelgeving.overheid.nl/CVDR734007",
+      "gecontroleerd": "2026-12-26"
+    },
+    "voorschriften": {
+      "titel": "Nadere voorschriften parkeren Leiden 2025, artikel 9",
+      "url": "https://lokaleregelgeving.overheid.nl/CVDR731829",
+      "gecontroleerd": "2026-12-26"
+    },
+    "vergunning": {
+      "titel": "Gemeente Leiden: parkeervergunning voor gehandicapten",
+      "url": "https://gemeente.leiden.nl/inwoners-en-ondernemers/parkeren/parkeerproducten-voor-gehandicapten/parkeervergunning-voor-gehandicapten/",
+      "gecontroleerd": "2027-01-01"
+    }
+  },
+  "regels": {
+    "start": {
+      "kop": "Dat hangt af van je plek",
+      "uitleg": "Op een gehandicaptenplek op straat betaal je niet. Op een gewone betaalde plek is het alleen gratis met een vergunning. Tik aan wat je ziet.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit."
+      ],
+      "bronnen": [
+        "verordening",
+        "vergunning"
+      ]
+    },
+    "gpk": {
+      "kop": "Nee, gratis",
+      "uitleg": "Op een algemene gehandicaptenplek op straat parkeer je in Leiden gratis met je kaart.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "Staat er een maximale tijd op het bord? Leg dan ook je parkeerschijf neer.",
+        "Staat er een kenteken onder het bord? Dan is de plek van iemand anders."
+      ],
+      "bronnen": [
+        "verordening",
+        "vergunning"
+      ]
+    },
+    "paid": {
+      "kop": "Ja, behalve met vergunning",
+      "uitleg": "Met een parkeervergunning voor gehandicapten parkeer je gratis. Alleen je kaart is niet genoeg.",
+      "doen": [
+        "De vergunning is gratis. Je kunt hem ook aanvragen als je niet in Leiden woont.",
+        "Heb je geen vergunning? Dan moet je betalen.",
+        "Staat er een automaat met een rode kap of rode band? Daar geldt de vergunning niet.",
+        "Sta je op een gehandicaptenplek? Kies die dan hieronder."
+      ],
+      "bronnen": [
+        "verordening",
+        "voorschriften",
+        "vergunning"
+      ]
+    },
+    "permit": {
+      "kop": "Alleen met vergunning",
+      "uitleg": "Met een parkeervergunning voor gehandicapten van Leiden mag je hier staan. Alleen je kaart is niet genoeg.",
+      "doen": [
+        "Heb je die vergunning niet? Zoek een andere plek.",
+        "Staat er een kenteken onder het bord? Dan is de plek van iemand anders."
+      ],
+      "bronnen": [
+        "voorschriften",
+        "vergunning"
+      ]
+    }
+  }
+}

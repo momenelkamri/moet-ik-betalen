@@ -1,0 +1,55 @@
+{
+  "code": "GM0080",
+  "naam": "Leeuwarden",
+  "telefoon": "14 058",
+  "bronnen": {
+    "verordening": {
+      "titel": "Verordening parkeerbelastingen Leeuwarden 2027, tarieventabel",
+      "url": "https://lokaleregelgeving.overheid.nl/CVDR771562",
+      "gecontroleerd": "2026-12-26",
+      "tot": "2027-12-31"
+    },
+    "kaart": {
+      "titel": "Gemeente Leeuwarden: parkeren voor mindervaliden",
+      "url": "https://www.leeuwarden.nl/parkeren-verkeer-en-vervoer/parkeren-voor-mindervaliden/",
+      "gecontroleerd": "2027-01-01"
+    }
+  },
+  "regels": {
+    "start": {
+      "kop": "Nee, niet op straat",
+      "uitleg": "Met je kaart parkeer je in Leeuwarden gratis op straat. In een garage betaal je wel. Tik aan wat je ziet.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit."
+      ],
+      "bronnen": [
+        "kaart"
+      ]
+    },
+    "gpk": {
+      "kop": "Nee, niet op straat",
+      "uitleg": "Met je kaart parkeer je in Leeuwarden gratis op straat.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "Staat er een maximale tijd op het bord? Leg dan ook je parkeerschijf neer.",
+        "Staat er een kenteken onder het bord? Dan is de plek van iemand anders.",
+        "In een parkeergarage betaal je gewoon."
+      ],
+      "bronnen": [
+        "verordening",
+        "kaart"
+      ]
+    },
+    "paid": {
+      "kop": "Nee, niet op straat",
+      "uitleg": "Met je kaart parkeer je gratis op een betaalde plek op straat.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "In een parkeergarage betaal je gewoon."
+      ],
+      "bronnen": [
+        "kaart"
+      ]
+    }
+  }
+}

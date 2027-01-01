@@ -1,0 +1,69 @@
+{
+  "code": "GM0361",
+  "naam": "Alkmaar",
+  "telefoon": "14 072",
+  "bronnen": {
+    "verordening": {
+      "titel": "Verordening parkeerbelastingen Alkmaar 2026, artikel 12",
+      "url": "https://lokaleregelgeving.overheid.nl/CVDR757906",
+      "gecontroleerd": "2026-12-26"
+    },
+    "kaart": {
+      "titel": "Gemeente Alkmaar: gehandicaptenparkeerkaart",
+      "url": "https://www.alkmaar.nl/direct-regelen/verkeer-vervoer-parkeren/gehandicaptenparkeerkaart/",
+      "gecontroleerd": "2027-01-01"
+    }
+  },
+  "regels": {
+    "start": {
+      "kop": "Nee, gratis met je kaart",
+      "uitleg": "Met je kaart parkeer je in Alkmaar gratis. Gebruik ook je parkeerschijf. Tik aan wat je ziet.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "Leg ook je parkeerschijf neer, met je aankomsttijd."
+      ],
+      "bronnen": [
+        "verordening",
+        "kaart"
+      ]
+    },
+    "gpk": {
+      "kop": "Nee, maximaal 3 uur gratis",
+      "uitleg": "Op een algemene gehandicaptenplek sta je gratis, maximaal 3 uur.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "Leg ook je parkeerschijf neer, met je aankomsttijd.",
+        "Staat er een kenteken onder het bord? Dan is de plek van iemand anders."
+      ],
+      "bronnen": [
+        "verordening",
+        "kaart"
+      ]
+    },
+    "paid": {
+      "kop": "Nee, gratis met je kaart",
+      "uitleg": "Met je kaart en parkeerschijf betaal je hier niet. Let wel op de maximale tijd op het bord.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "Leg ook je parkeerschijf neer, met je aankomsttijd.",
+        "Je mag je kenteken ook digitaal aanmelden in plaats van je papieren kaart te gebruiken."
+      ],
+      "bronnen": [
+        "verordening",
+        "kaart"
+      ]
+    },
+    "permit": {
+      "kop": "Nee, gratis met je kaart",
+      "uitleg": "In Alkmaar mag je met je kaart op een plek voor vergunninghouders staan.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "Leg ook je parkeerschijf neer, met je aankomsttijd.",
+        "Staat er een kenteken onder het bord? Dan is de plek van iemand anders."
+      ],
+      "bronnen": [
+        "kaart"
+      ]
+    }
+  }
+}

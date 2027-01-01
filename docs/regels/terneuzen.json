@@ -1,0 +1,59 @@
+{
+  "code": "GM0715",
+  "naam": "Terneuzen",
+  "telefoon": "0115 455 000",
+  "bronnen": {
+    "kaart": {
+      "titel": "Gemeente Terneuzen: gehandicaptenparkeerkaart",
+      "url": "https://www.terneuzen.nl/direct-regelen/parkeren-en-verkeer/gehandicaptenparkeerkaart/",
+      "gecontroleerd": "2027-01-01"
+    }
+  },
+  "regels": {
+    "start": {
+      "kop": "Nee, niet op straat",
+      "uitleg": "Met je kaart parkeer je in Terneuzen gratis op straat. Tik aan wat je ziet.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit."
+      ],
+      "bronnen": [
+        "kaart"
+      ]
+    },
+    "gpk": {
+      "kop": "Nee, niet op straat",
+      "uitleg": "Met je kaart parkeer je in Terneuzen gratis op straat.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "Staat er een maximale tijd op het bord? Leg dan ook je parkeerschijf neer.",
+        "Staat er een kenteken onder het bord? Dan is de plek van iemand anders.",
+        "In een parkeergarage kan dit anders zijn. Kijk daar bij de ingang."
+      ],
+      "bronnen": [
+        "kaart"
+      ]
+    },
+    "paid": {
+      "kop": "Nee, niet op straat",
+      "uitleg": "Met je kaart parkeer je gratis op een betaalde plek op straat.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "Sta je in de Zandstraat? Daar sta je maximaal 1 uur gratis. Leg dan ook je parkeerschijf neer.",
+        "In een parkeergarage kan dit anders zijn. Kijk daar bij de ingang."
+      ],
+      "bronnen": [
+        "kaart"
+      ]
+    },
+    "permit": {
+      "kop": "Hier niet parkeren",
+      "uitleg": "In Terneuzen mag je met je kaart niet op plekken voor vergunninghouders staan.",
+      "doen": [
+        "Zoek een andere plek."
+      ],
+      "bronnen": [
+        "kaart"
+      ]
+    }
+  }
+}

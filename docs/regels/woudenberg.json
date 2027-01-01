@@ -1,0 +1,47 @@
+{
+  "code": "GM0351",
+  "naam": "Woudenberg",
+  "telefoon": "14 033",
+  "bronnen": {
+    "website": {
+      "titel": "Gemeente Woudenberg: parkeren in Woudenberg",
+      "url": "https://www.woudenberg.nl/over-de-gemeente/parkeren-in-woudenberg",
+      "gecontroleerd": "2027-01-01"
+    }
+  },
+  "regels": {
+    "start": {
+      "kop": "Nee, niet in het centrum",
+      "uitleg": "In het centrum van Woudenberg is parkeren op straat gratis. Er kunnen wel blauwe zones zijn. Tik aan wat je ziet.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit."
+      ],
+      "bronnen": [
+        "website"
+      ]
+    },
+    "gpk": {
+      "kop": "Nee, niet in het centrum",
+      "uitleg": "In het centrum van Woudenberg is parkeren op straat gratis.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "Staat er een maximale tijd op het bord? Leg dan ook je parkeerschijf neer.",
+        "Staat er een kenteken onder het bord? Dan is de plek van iemand anders."
+      ],
+      "bronnen": [
+        "website"
+      ]
+    },
+    "paid": {
+      "kop": "Kijk goed op de automaat",
+      "uitleg": "In het centrum van Woudenberg is parkeren op straat gratis. Staat er toch een automaat? Dan is het terrein waarschijnlijk van iemand anders.",
+      "doen": [
+        "Lees op de automaat of het bord wat je moet doen.",
+        "Leg je kaart goed zichtbaar achter de voorruit."
+      ],
+      "bronnen": [
+        "website"
+      ]
+    }
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "code": "GM0269",
+  "naam": "Oldebroek",
+  "telefoon": "0525 638 200",
+  "bronnen": {
+    "parkeren": {
+      "titel": "Gemeente Oldebroek: parkeren",
+      "url": "https://www.oldebroek.nl/Inwoners/Verkeer_en_vervoer/Parkeren",
+      "gecontroleerd": "2027-01-01"
+    }
+  },
+  "regels": {
+    "start": {
+      "kop": "Nee, parkeren is gratis",
+      "uitleg": "Volgens de gemeente is parkeren in Oldebroek gratis. Tik aan wat je ziet.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit."
+      ],
+      "bronnen": [
+        "parkeren"
+      ]
+    },
+    "gpk": {
+      "kop": "Nee, parkeren is gratis",
+      "uitleg": "Volgens de gemeente is parkeren in Oldebroek gratis.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "Staat er een maximale tijd op het bord? Leg dan ook je parkeerschijf neer.",
+        "Staat er een kenteken onder het bord? Dan is de plek van iemand anders."
+      ],
+      "bronnen": [
+        "parkeren"
+      ]
+    },
+    "paid": {
+      "kop": "Kijk goed op de automaat",
+      "uitleg": "Volgens de gemeente is parkeren in Oldebroek gratis. Staat er toch een automaat of slagboom? Dan is het terrein waarschijnlijk van iemand anders.",
+      "doen": [
+        "Lees op de automaat of het bord wat je moet doen.",
+        "Leg je kaart goed zichtbaar achter de voorruit."
+      ],
+      "bronnen": [
+        "parkeren"
+      ]
+    }
+  }
+}
