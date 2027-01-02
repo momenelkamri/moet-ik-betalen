@@ -1,0 +1,47 @@
+{
+  "code": "GM1931",
+  "naam": "Krimpenerwaard",
+  "telefoon": "14 0182",
+  "bronnen": {
+    "nota": {
+      "titel": "Nota lokale heffingen Krimpenerwaard 2024, onderdeel 3.2.4",
+      "url": "https://lokaleregelgeving.overheid.nl/CVDR725884",
+      "gecontroleerd": "2027-01-01"
+    }
+  },
+  "regels": {
+    "start": {
+      "kop": "Nee, parkeren is gratis",
+      "uitleg": "In Krimpenerwaard is er geen betaald parkeren op straat. Er kunnen wel blauwe zones zijn. Tik aan wat je ziet.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit."
+      ],
+      "bronnen": [
+        "nota"
+      ]
+    },
+    "gpk": {
+      "kop": "Nee, gratis",
+      "uitleg": "In Krimpenerwaard is er geen betaald parkeren op straat.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "Staat er een maximale tijd op het bord? Leg dan ook je parkeerschijf neer.",
+        "Staat er een kenteken onder het bord? Dan is de plek van iemand anders."
+      ],
+      "bronnen": [
+        "nota"
+      ]
+    },
+    "paid": {
+      "kop": "Kijk goed op de automaat",
+      "uitleg": "De gemeente Krimpenerwaard heeft geen betaald parkeren op straat. Staat er toch een automaat? Dan is het terrein of de garage waarschijnlijk van iemand anders.",
+      "doen": [
+        "Lees op de automaat of het bord wat je moet doen.",
+        "Leg je kaart goed zichtbaar achter de voorruit."
+      ],
+      "bronnen": [
+        "nota"
+      ]
+    }
+  }
+}

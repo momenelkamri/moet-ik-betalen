@@ -1,0 +1,64 @@
+{
+  "code": "GM0503",
+  "naam": "Delft",
+  "telefoon": "14 015",
+  "bronnen": {
+    "verordening": {
+      "titel": "Verordening parkeerregulering en parkeerbelasting Delft 2020, artikel 3 en 11",
+      "url": "https://lokaleregelgeving.overheid.nl/CVDR642699",
+      "gecontroleerd": "2026-12-26"
+    },
+    "uitvoering": {
+      "titel": "Uitvoeringsbesluit Parkeren Delft 2025, artikel 16",
+      "url": "https://lokaleregelgeving.overheid.nl/CVDR733452",
+      "gecontroleerd": "2026-12-26"
+    },
+    "website": {
+      "titel": "ParkerenDelft: parkeren voor gehandicapten",
+      "url": "https://parkerendelft.com/parkeren/gehandicapten/",
+      "gecontroleerd": "2027-01-01"
+    }
+  },
+  "regels": {
+    "start": {
+      "kop": "Dat hangt af van je plek",
+      "uitleg": "Op een gehandicaptenplek op straat betaal je niet. Op een gewone betaalde plek is het gratis als je kenteken bekend is bij de gemeente. Tik aan wat je ziet.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit."
+      ],
+      "bronnen": [
+        "verordening",
+        "website"
+      ]
+    },
+    "gpk": {
+      "kop": "Nee, niet op straat",
+      "uitleg": "Op een algemene gehandicaptenplek op straat parkeer je in Delft gratis.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "Staat er een maximale tijd op het bord? Leg dan ook je parkeerschijf neer.",
+        "Staat er een kenteken onder het bord? Dan is de plek van iemand anders.",
+        "In een parkeergarage betaal je gewoon."
+      ],
+      "bronnen": [
+        "verordening",
+        "website"
+      ]
+    },
+    "paid": {
+      "kop": "Ja, behalve met vergunning",
+      "uitleg": "Is je kaart van de gemeente Delft en is je kenteken daar bekend? Dan is het gratis. Is je kaart van een andere gemeente? Dan is het gratis met een parkeervergunning voor gehandicapten.",
+      "doen": [
+        "De vergunning is gratis. Vraag hem aan voordat je komt, bij ParkerenDelft.",
+        "Heb je geen vergunning? Dan moet je betalen.",
+        "Sta je op een gehandicaptenplek? Kies die dan hieronder.",
+        "In een parkeergarage betaal je gewoon."
+      ],
+      "bronnen": [
+        "verordening",
+        "uitvoering",
+        "website"
+      ]
+    }
+  }
+}

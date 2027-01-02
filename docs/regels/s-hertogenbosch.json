@@ -1,0 +1,68 @@
+{
+  "code": "GM0796",
+  "naam": "'s-Hertogenbosch",
+  "telefoon": "073 615 51 55",
+  "bronnen": {
+    "verordening": {
+      "titel": "Verordening parkeerbelastingen 's-Hertogenbosch 2027, artikel 11 en 12",
+      "url": "https://lokaleregelgeving.overheid.nl/CVDR776799",
+      "gecontroleerd": "2027-01-01",
+      "tot": "2027-12-31"
+    },
+    "kaart": {
+      "titel": "Gemeente 's-Hertogenbosch: gehandicaptenparkeerkaart",
+      "url": "https://www.s-hertogenbosch.nl/product/gehandicaptenparkeerkaart/",
+      "gecontroleerd": "2026-12-26"
+    }
+  },
+  "regels": {
+    "start": {
+      "kop": "Dat hangt af van je plek",
+      "uitleg": "Op een gehandicaptenplek op straat betaal je niet. Op een gewone betaalde plek is het alleen gratis met de app Parkeren Plus. Tik aan wat je ziet.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit."
+      ],
+      "bronnen": [
+        "kaart",
+        "verordening"
+      ]
+    },
+    "gpk": {
+      "kop": "Nee, niet op straat",
+      "uitleg": "Op een algemene gehandicaptenplek op straat parkeer je in 's-Hertogenbosch gratis. De papieren kaart is genoeg.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "Staat er een maximale tijd op het bord? Leg dan ook je parkeerschijf neer.",
+        "Staat er een kenteken onder het bord? Dan is de plek van iemand anders.",
+        "In een parkeergarage betaal je gewoon."
+      ],
+      "bronnen": [
+        "kaart",
+        "verordening"
+      ]
+    },
+    "paid": {
+      "kop": "Ja, behalve met de app",
+      "uitleg": "Je kaart alleen is niet genoeg. Met de app Parkeren Plus parkeer je hier gratis.",
+      "doen": [
+        "Sta je op een gehandicaptenplek? Kies die dan hieronder.",
+        "Meld je auto aan in de app Parkeren Plus en start daar het parkeren.",
+        "In een parkeergarage betaal je gewoon."
+      ],
+      "bronnen": [
+        "kaart"
+      ]
+    },
+    "blue": {
+      "kop": "Zo lang je wilt, met de app",
+      "uitleg": "In een blauwe zone geldt voor jou geen tijdslimiet. De gemeente vraagt wel om je aan te melden in de app Parkeren Plus.",
+      "doen": [
+        "Meld je auto aan in de app Parkeren Plus en start daar het parkeren.",
+        "Leg je kaart goed zichtbaar achter de voorruit."
+      ],
+      "bronnen": [
+        "kaart"
+      ]
+    }
+  }
+}

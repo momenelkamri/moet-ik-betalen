@@ -1,0 +1,49 @@
+{
+  "code": "GM0845",
+  "naam": "Sint-Michielsgestel",
+  "telefoon": "073 553 11 11",
+  "bronnen": {
+    "site": {
+      "titel": "Gemeente Sint-Michielsgestel: gehandicaptenparkeerkaart",
+      "url": "https://www.sint-michielsgestel.nl/gehandicaptenparkeerkaart",
+      "gecontroleerd": "2027-01-01"
+    }
+  },
+  "regels": {
+    "start": {
+      "kop": "Nee, niet op straat",
+      "uitleg": "Met je kaart parkeer je in Sint-Michielsgestel gratis op straat. Tik aan wat je ziet.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "In een garage of achter een slagboom kan dit anders zijn. Kijk daar bij de ingang."
+      ],
+      "bronnen": [
+        "site"
+      ]
+    },
+    "gpk": {
+      "kop": "Nee, niet op straat",
+      "uitleg": "Op een algemene gehandicaptenplek op straat parkeer je in Sint-Michielsgestel gratis.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "Staat er een maximale tijd op het bord? Leg dan ook je parkeerschijf neer.",
+        "Staat er een kenteken onder het bord? Dan is de plek van iemand anders.",
+        "In een garage of achter een slagboom kan dit anders zijn. Kijk daar bij de ingang."
+      ],
+      "bronnen": [
+        "site"
+      ]
+    },
+    "paid": {
+      "kop": "Nee, gratis met je kaart",
+      "uitleg": "In Sint-Michielsgestel hoef je op een betaalde plek op straat niet te betalen als je kaart zichtbaar in de auto ligt.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "In een garage of achter een slagboom kan dit anders zijn. Kijk daar bij de ingang."
+      ],
+      "bronnen": [
+        "site"
+      ]
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "code": "GM1708",
+  "naam": "Steenwijkerland",
+  "telefoon": "14 0521",
+  "bronnen": {
+    "parkeren": {
+      "titel": "Gemeente Steenwijkerland: parkeren in Steenwijkerland",
+      "url": "https://www.steenwijkerland.nl/Inwoners/Leefomgeving/Verkeer_en_vervoer/Parkeren_in_Steenwijkerland",
+      "gecontroleerd": "2027-01-01"
+    },
+    "verordening": {
+      "titel": "Parkeerverordening Steenwijkerland 2026, artikel 7",
+      "url": "https://lokaleregelgeving.overheid.nl/CVDR768575",
+      "gecontroleerd": "2026-12-26"
+    }
+  },
+  "regels": {
+    "start": {
+      "kop": "Dat hangt af van je plek",
+      "uitleg": "In en rond het centrum van Steenwijk parkeer je gratis. Van Giethoorn weten we het nog niet zeker. Tik aan wat je ziet.",
+      "doen": [
+        "Kijk in Giethoorn op het bord en bij de automaat.",
+        "Leg je kaart goed zichtbaar achter de voorruit."
+      ],
+      "bronnen": [
+        "parkeren"
+      ]
+    },
+    "permit": {
+      "kop": "Maximaal 3 uur",
+      "uitleg": "Met je kaart mag je in deze gemeente op een plek voor vergunninghouders staan.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "Leg ook je parkeerschijf neer, met je aankomsttijd."
+      ],
+      "bronnen": [
+        "verordening"
+      ]
+    }
+  }
+}

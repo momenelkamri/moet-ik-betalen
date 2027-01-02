@@ -1,0 +1,68 @@
+{
+  "code": "GM0537",
+  "naam": "Katwijk",
+  "telefoon": "071 406 50 00",
+  "bronnen": {
+    "verordening": {
+      "titel": "Verordening parkeerbelastingen Katwijk 2027, artikel 9 en 14",
+      "url": "https://lokaleregelgeving.overheid.nl/CVDR769865",
+      "gecontroleerd": "2027-01-01",
+      "tot": "2027-12-31"
+    },
+    "kaart": {
+      "titel": "Gemeente Katwijk: parkeerkaart voor gehandicapten",
+      "url": "https://www.katwijk.nl/parkeren-2/parkeren-voor-gehandicapten/parkeerkaart-voor-gehandicapten",
+      "gecontroleerd": "2027-01-01"
+    }
+  },
+  "regels": {
+    "start": {
+      "kop": "Nee, niet op straat",
+      "uitleg": "Met je kaart parkeer je in Katwijk gratis op straat, ook op een gewone betaalde plek. Tik aan wat je ziet.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit."
+      ],
+      "bronnen": [
+        "verordening",
+        "kaart"
+      ]
+    },
+    "gpk": {
+      "kop": "Nee, niet op straat",
+      "uitleg": "Op een algemene gehandicaptenplek op straat parkeer je in Katwijk gratis.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "Staat er een maximale tijd op het bord? Leg dan ook je parkeerschijf neer.",
+        "Staat er een kenteken onder het bord? Dan is de plek van iemand anders."
+      ],
+      "bronnen": [
+        "verordening",
+        "kaart"
+      ]
+    },
+    "paid": {
+      "kop": "Nee, gratis",
+      "uitleg": "Met je kaart parkeer je gratis op een betaalde plek op straat.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "Je hoeft geen kaartje te kopen.",
+        "Later moet je je kenteken eerst aanmelden. De datum is nog niet bekend."
+      ],
+      "bronnen": [
+        "verordening",
+        "kaart"
+      ]
+    },
+    "permit": {
+      "kop": "Nee, gratis met je kaart",
+      "uitleg": "In Katwijk mag je met je kaart gratis parkeren in een gebied voor vergunninghouders.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "Staat er een kenteken onder het bord? Dan is de plek van iemand anders."
+      ],
+      "bronnen": [
+        "kaart"
+      ]
+    }
+  }
+}

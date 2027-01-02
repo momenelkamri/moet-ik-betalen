@@ -1,0 +1,36 @@
+{
+  "code": "GM1903",
+  "naam": "Eijsden-Margraten",
+  "telefoon": "043 458 8488",
+  "bronnen": {
+    "parkeren": {
+      "titel": "Gemeente Eijsden-Margraten: parkeren oude kern Eijsden",
+      "url": "https://www.eijsden-margraten.nl/nl/Parkeren-verkeer-en-vervoer/parkeren-eijsden.html",
+      "gecontroleerd": "2027-01-01"
+    }
+  },
+  "regels": {
+    "start": {
+      "kop": "Nee, niet in de oude kern",
+      "uitleg": "In de oude kern van Eijsden parkeer je gratis. Van de andere dorpen weten we het niet zeker. Tik aan wat je ziet.",
+      "doen": [
+        "Kijk altijd op het bord.",
+        "Leg je kaart goed zichtbaar achter de voorruit."
+      ],
+      "bronnen": [
+        "parkeren"
+      ]
+    },
+    "permit": {
+      "kop": "Alleen op een gehandicaptenplek",
+      "uitleg": "In de zone voor vergunninghouders in Eijsden mag je met je kaart alleen op een gehandicaptenplek staan.",
+      "doen": [
+        "Zoek een gehandicaptenplek of een andere plek.",
+        "Leg je kaart goed zichtbaar achter de voorruit."
+      ],
+      "bronnen": [
+        "parkeren"
+      ]
+    }
+  }
+}

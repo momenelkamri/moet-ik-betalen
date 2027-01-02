@@ -1,0 +1,56 @@
+{
+  "code": "GM0303",
+  "naam": "Dronten",
+  "telefoon": "14 0321",
+  "bronnen": {
+    "verordening": {
+      "titel": "Verordening parkeerbelasting Dronten 2023, met tarieventabel",
+      "url": "https://lokaleregelgeving.overheid.nl/CVDR689714",
+      "gecontroleerd": "2027-01-01"
+    },
+    "parkeren": {
+      "titel": "Gemeente Dronten: parkeren in de gemeente Dronten",
+      "url": "https://www.dronten.nl/direct-regelen/verkeer-vervoer-parkeren/parkeren/parkeren-in-de-gemeente-dronten/",
+      "gecontroleerd": "2027-01-01"
+    }
+  },
+  "regels": {
+    "start": {
+      "kop": "Nee, alleen bij het strand",
+      "uitleg": "Bij de stranden betaal je van 1 april tot en met 30 september, ook met je kaart. In de centra zijn blauwe zones. Tik aan wat je ziet.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit."
+      ],
+      "bronnen": [
+        "verordening",
+        "parkeren"
+      ]
+    },
+    "gpk": {
+      "kop": "Nee, alleen bij het strand",
+      "uitleg": "Bij de stranden betaal je van 1 april tot en met 30 september, ook met je kaart.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "Staat er een maximale tijd op het bord? Leg dan ook je parkeerschijf neer.",
+        "Staat er een kenteken onder het bord? Dan is de plek van iemand anders."
+      ],
+      "bronnen": [
+        "verordening",
+        "parkeren"
+      ]
+    },
+    "paid": {
+      "kop": "Ja, in het seizoen",
+      "uitleg": "Bij de stranden betaal je van 1 april tot en met 30 september, van 09.00 tot 21.00 uur. We vonden geen uitzondering voor je kaart.",
+      "doen": [
+        "Het kost € 5 per dag.",
+        "Bij de Bremerbaai is een slagboom. Daar heb je een bankpas nodig.",
+        "Leg je kaart goed zichtbaar achter de voorruit."
+      ],
+      "bronnen": [
+        "verordening",
+        "parkeren"
+      ]
+    }
+  }
+}

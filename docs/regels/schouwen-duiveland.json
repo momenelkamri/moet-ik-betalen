@@ -1,0 +1,70 @@
+{
+  "code": "GM1676",
+  "naam": "Schouwen-Duiveland",
+  "telefoon": "0111 452 000",
+  "bronnen": {
+    "verordening": {
+      "titel": "Verordening parkeerbelastingen Schouwen-Duiveland 2027, artikel 14",
+      "url": "https://lokaleregelgeving.overheid.nl/CVDR772534",
+      "gecontroleerd": "2027-01-01",
+      "tot": "2027-12-31"
+    },
+    "kaart": {
+      "titel": "Gemeente Schouwen-Duiveland: parkeerkaart gehandicapten",
+      "url": "https://www.schouwen-duiveland.nl/parkeren-en-verkeer/parkeren/parkeren-gehandicapten/parkeerkaart-gehandicapten",
+      "gecontroleerd": "2027-01-01"
+    }
+  },
+  "regels": {
+    "start": {
+      "kop": "Dat hangt af van je plek",
+      "uitleg": "Op een gehandicaptenplek op straat is je kaart genoeg. Op een gewone betaalde plek is dat niet zeker. Tik aan wat je ziet.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit."
+      ],
+      "bronnen": [
+        "verordening",
+        "kaart"
+      ]
+    },
+    "gpk": {
+      "kop": "Nee, niet op straat",
+      "uitleg": "Op een algemene gehandicaptenplek op straat parkeer je in Schouwen-Duiveland gratis.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "Staat er een maximale tijd op het bord? Leg dan ook je parkeerschijf neer.",
+        "Staat er een kenteken onder het bord? Dan is de plek van iemand anders.",
+        "In een garage of achter een slagboom kan dit anders zijn. Kijk daar bij de ingang."
+      ],
+      "bronnen": [
+        "verordening",
+        "kaart"
+      ]
+    },
+    "paid": {
+      "kop": "Betaal voor de zekerheid",
+      "uitleg": "De regels van 2027 zeggen dat je kaart digitaal moet zijn aangemeld. De website van de gemeente zegt dat je kaart genoeg is. Dat klopt niet met elkaar.",
+      "doen": [
+        "Sta je op een gehandicaptenplek? Kies die dan hieronder.",
+        "Is je kaart niet digitaal aangemeld? Betaal dan.",
+        "Bel de gemeente als je het zeker wilt weten.",
+        "Leg je kaart goed zichtbaar achter de voorruit."
+      ],
+      "bronnen": [
+        "verordening",
+        "kaart"
+      ]
+    },
+    "permit": {
+      "kop": "Nee, gratis met je kaart",
+      "uitleg": "In Schouwen-Duiveland mag je met je kaart gratis op een plek voor vergunninghouders staan.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "Staat er een kenteken onder het bord? Dan is de plek van iemand anders."
+      ],
+      "bronnen": [
+        "kaart"
+      ]
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "code": "GM1723",
+  "naam": "Alphen-Chaam",
+  "telefoon": "14 013",
+  "bronnen": {
+    "verordening": {
+      "titel": "Gemeente Alphen-Chaam: verordening parkeerbelastingen 2027",
+      "url": "https://lokaleregelgeving.overheid.nl/CVDR774559",
+      "gecontroleerd": "2027-01-01",
+      "tot": "2027-12-31"
+    }
+  },
+  "regels": {
+    "start": {
+      "kop": "Nee, alleen bij 't Zand",
+      "uitleg": "Bij recreatiegebied 't Zand betaal je van april tot en met september, elke dag van 9.00 tot 17.00 uur. Je kaart geeft daar geen vrijstelling. Tik aan wat je ziet.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit."
+      ],
+      "bronnen": [
+        "verordening"
+      ]
+    },
+    "gpk": {
+      "kop": "Nee, alleen bij 't Zand",
+      "uitleg": "Bij recreatiegebied 't Zand betaal je van april tot en met september, elke dag van 9.00 tot 17.00 uur. Je kaart geeft daar geen vrijstelling.",
+      "doen": [
+        "Sta je bij 't Zand? Betaal dan.",
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "Staat er een maximale tijd op het bord? Leg dan ook je parkeerschijf neer.",
+        "Staat er een kenteken onder het bord? Dan is de plek van iemand anders."
+      ],
+      "bronnen": [
+        "verordening"
+      ]
+    },
+    "paid": {
+      "kop": "Ja, betalen",
+      "uitleg": "Bij recreatiegebied 't Zand betaal je van april tot en met september, elke dag van 9.00 tot 17.00 uur. Je kaart geeft daar geen vrijstelling.",
+      "doen": [
+        "Betaal zoals op het bord staat.",
+        "Leg je kaart goed zichtbaar achter de voorruit."
+      ],
+      "bronnen": [
+        "verordening"
+      ]
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "code": "GM0439",
+  "naam": "Purmerend",
+  "telefoon": "0299 452 452",
+  "bronnen": {
+    "besluit": {
+      "titel": "Uitvoeringsbesluit Verordening parkeerbelastingen Purmerend, artikel 4",
+      "url": "https://lokaleregelgeving.overheid.nl/CVDR750427",
+      "gecontroleerd": "2026-12-26"
+    },
+    "betaald": {
+      "titel": "Gemeente Purmerend: betaald parkeren",
+      "url": "https://www.purmerend.nl/omgeving/parkeren/waar-parkeren-en-kosten/betaald-parkeren",
+      "gecontroleerd": "2027-01-01"
+    }
+  },
+  "regels": {
+    "start": {
+      "kop": "Nee, eerste 3 uur gratis",
+      "uitleg": "Waar je moet betalen, parkeer je met je kaart en parkeerschijf maximaal 3 uur gratis. Tik aan wat je ziet.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "Leg ook je parkeerschijf neer, met je aankomsttijd."
+      ],
+      "bronnen": [
+        "besluit",
+        "betaald"
+      ]
+    },
+    "gpk": {
+      "kop": "Nee, eerste 3 uur gratis",
+      "uitleg": "Moet je in deze straat betalen? Dan is het met je kaart en parkeerschijf maximaal 3 uur gratis.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "Leg ook je parkeerschijf neer, met je aankomsttijd.",
+        "Staat er een kenteken onder het bord? Dan is de plek van iemand anders."
+      ],
+      "bronnen": [
+        "besluit",
+        "betaald"
+      ]
+    },
+    "paid": {
+      "kop": "Nee, eerste 3 uur gratis",
+      "uitleg": "Met je kaart en parkeerschijf parkeer je hier maximaal 3 uur gratis.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "Leg ook je parkeerschijf neer, met je aankomsttijd.",
+        "Blijf je langer dan 3 uur? Betaal dan voor de extra tijd."
+      ],
+      "bronnen": [
+        "besluit",
+        "betaald"
+      ]
+    }
+  }
+}

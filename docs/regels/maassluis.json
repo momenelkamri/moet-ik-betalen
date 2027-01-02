@@ -1,0 +1,47 @@
+{
+  "code": "GM0556",
+  "naam": "Maassluis",
+  "telefoon": "14 010",
+  "bronnen": {
+    "website": {
+      "titel": "Gemeente Maassluis: parkeren in Maassluis",
+      "url": "https://www.maassluis.nl/parkeren-in-maassluis",
+      "gecontroleerd": "2027-01-01"
+    }
+  },
+  "regels": {
+    "start": {
+      "kop": "Nee, parkeren is gratis",
+      "uitleg": "In Maassluis is er geen betaald parkeren op straat. Er kunnen wel blauwe zones zijn. Tik aan wat je ziet.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit."
+      ],
+      "bronnen": [
+        "website"
+      ]
+    },
+    "gpk": {
+      "kop": "Nee, gratis",
+      "uitleg": "In Maassluis is er geen betaald parkeren op straat.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "Staat er een maximale tijd op het bord? Leg dan ook je parkeerschijf neer.",
+        "Staat er een kenteken onder het bord? Dan is de plek van iemand anders."
+      ],
+      "bronnen": [
+        "website"
+      ]
+    },
+    "paid": {
+      "kop": "Kijk goed op de automaat",
+      "uitleg": "De gemeente Maassluis heeft geen betaald parkeren op straat. Staat er toch een automaat? Dan is het terrein of de garage waarschijnlijk van iemand anders.",
+      "doen": [
+        "Lees op de automaat of het bord wat je moet doen.",
+        "Leg je kaart goed zichtbaar achter de voorruit."
+      ],
+      "bronnen": [
+        "website"
+      ]
+    }
+  }
+}

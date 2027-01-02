@@ -1,0 +1,47 @@
+{
+  "code": "GM0109",
+  "naam": "Coevorden",
+  "telefoon": "14 0524",
+  "bronnen": {
+    "parkeren": {
+      "titel": "Gemeente Coevorden: parkeren centrum Coevorden",
+      "url": "https://www.coevorden.nl/parkeren-centrum-coevorden",
+      "gecontroleerd": "2026-12-26"
+    }
+  },
+  "regels": {
+    "start": {
+      "kop": "Nee, niet in het centrum",
+      "uitleg": "In het centrum van Coevorden is parkeren gratis. Er kunnen wel blauwe zones zijn. Tik aan wat je ziet.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit."
+      ],
+      "bronnen": [
+        "parkeren"
+      ]
+    },
+    "gpk": {
+      "kop": "Nee, niet in het centrum",
+      "uitleg": "In het centrum van Coevorden is parkeren gratis.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "Staat er een maximale tijd op het bord? Leg dan ook je parkeerschijf neer.",
+        "Staat er een kenteken onder het bord? Dan is de plek van iemand anders."
+      ],
+      "bronnen": [
+        "parkeren"
+      ]
+    },
+    "paid": {
+      "kop": "Kijk goed op de automaat",
+      "uitleg": "In het centrum van Coevorden is parkeren gratis. Staat er toch een automaat? Dan is het terrein waarschijnlijk van iemand anders.",
+      "doen": [
+        "Lees op de automaat of het bord wat je moet doen.",
+        "Leg je kaart goed zichtbaar achter de voorruit."
+      ],
+      "bronnen": [
+        "parkeren"
+      ]
+    }
+  }
+}

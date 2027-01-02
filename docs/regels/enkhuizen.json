@@ -1,0 +1,69 @@
+{
+  "code": "GM0388",
+  "naam": "Enkhuizen",
+  "telefoon": "14 0228",
+  "bronnen": {
+    "verordening": {
+      "titel": "Verordening parkeerbelastingen Enkhuizen 2027, artikel 8",
+      "url": "https://lokaleregelgeving.overheid.nl/CVDR775730",
+      "gecontroleerd": "2027-01-01",
+      "tot": "2027-12-31"
+    },
+    "parkeerverordening": {
+      "titel": "Parkeerverordening Enkhuizen 2012, artikel 15",
+      "url": "https://lokaleregelgeving.overheid.nl/CVDR133716",
+      "gecontroleerd": "2026-12-26"
+    },
+    "nieuws": {
+      "titel": "Gemeente Enkhuizen: gebieden voor betaald parkeren vastgesteld",
+      "url": "https://www.enkhuizen.nl/actueel/parkeergebieden-voor-betaald-parkeren-vastgesteld/",
+      "gecontroleerd": "2027-01-01"
+    }
+  },
+  "regels": {
+    "start": {
+      "kop": "Nee, gratis met je kaart",
+      "uitleg": "In Enkhuizen betaal je niet met je kaart. Ook niet als begin 2027 het betaald parkeren start. Tik aan wat je ziet.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit."
+      ],
+      "bronnen": [
+        "verordening",
+        "nieuws"
+      ]
+    },
+    "gpk": {
+      "kop": "Nee, gratis met je kaart",
+      "uitleg": "Met je kaart betaal je hier niet.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "Staat er een maximale tijd op het bord? Leg dan ook je parkeerschijf neer.",
+        "Staat er een kenteken onder het bord? Dan is de plek van iemand anders."
+      ],
+      "bronnen": [
+        "verordening"
+      ]
+    },
+    "paid": {
+      "kop": "Nee, gratis met je kaart",
+      "uitleg": "Met je kaart betaal je niet op een betaalde plek.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit."
+      ],
+      "bronnen": [
+        "verordening"
+      ]
+    },
+    "permit": {
+      "kop": "Je mag hier staan",
+      "uitleg": "In Enkhuizen mag je met je kaart op een plek voor vergunninghouders staan.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "Staat er een kenteken onder het bord? Dan is de plek van iemand anders."
+      ],
+      "bronnen": [
+        "parkeerverordening"
+      ]
+    }
+  }
+}

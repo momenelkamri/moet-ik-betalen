@@ -1,0 +1,65 @@
+{
+  "code": "GM0575",
+  "naam": "Noordwijk",
+  "telefoon": "071 362 01 02",
+  "bronnen": {
+    "verordening": {
+      "titel": "Verordening parkeerbelasting Noordwijk 2024, versie met tarieven 2027, artikel 4",
+      "url": "https://lokaleregelgeving.overheid.nl/CVDR710184/5",
+      "gecontroleerd": "2026-12-26",
+      "tot": "2027-12-31"
+    },
+    "uitgifte": {
+      "titel": "Besluit uitgifte parkeervergunningen Noordwijk 2027, artikel 13",
+      "url": "https://lokaleregelgeving.overheid.nl/CVDR775022",
+      "gecontroleerd": "2026-12-26",
+      "tot": "2027-12-31"
+    },
+    "website": {
+      "titel": "Gemeente Noordwijk: parkeerregels gehandicapten",
+      "url": "https://www.noordwijk.nl/direct-regelen/parkeerregels-gehandicapten/",
+      "gecontroleerd": "2027-01-01"
+    }
+  },
+  "regels": {
+    "start": {
+      "kop": "Dat hangt af van je plek",
+      "uitleg": "Op een gehandicaptenplek betaal je niet. Op een gewone betaalde plek is het alleen gratis met een vergunning. Tik aan wat je ziet.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit."
+      ],
+      "bronnen": [
+        "verordening",
+        "website"
+      ]
+    },
+    "gpk": {
+      "kop": "Nee, gratis",
+      "uitleg": "Op een algemene gehandicaptenplek parkeer je in Noordwijk gratis met je kaart.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "Staat er een kenteken onder het bord? Dan is de plek van iemand anders."
+      ],
+      "bronnen": [
+        "verordening",
+        "website"
+      ]
+    },
+    "paid": {
+      "kop": "Ja, behalve met vergunning",
+      "uitleg": "Met een parkeervergunning voor gehandicapten parkeer je de eerste 3 uur gratis. Alleen je kaart is niet genoeg.",
+      "doen": [
+        "De vergunning is gratis voor iedereen met een kaart. Vraag hem aan bij Parkeerservice Noordwijk.",
+        "Meld elke keer je kenteken aan, met de BezoekersApp of per telefoon.",
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "Heb je geen vergunning? Dan moet je betalen.",
+        "Sta je op een gehandicaptenplek? Kies die dan hieronder."
+      ],
+      "bronnen": [
+        "verordening",
+        "uitgifte",
+        "website"
+      ]
+    }
+  }
+}

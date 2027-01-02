@@ -1,0 +1,47 @@
+{
+  "code": "GM0505",
+  "naam": "Dordrecht",
+  "telefoon": "14 078",
+  "bronnen": {
+    "kaart": {
+      "titel": "Gemeente Dordrecht: gehandicaptenparkeerkaart",
+      "url": "https://cms.dordrecht.nl/Inwoners/Overzicht_Inwoners/Parkeren_verkeer_en_vervoer/Gehandicapten/Gehandicaptenparkeerkaart",
+      "gecontroleerd": "2027-01-01"
+    }
+  },
+  "regels": {
+    "start": {
+      "kop": "Ja, met korting",
+      "uitleg": "Waar je in Dordrecht op straat moet betalen, betaal je met je kaart € 2,20 per uur. Tik aan wat je ziet.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit."
+      ],
+      "bronnen": [
+        "kaart"
+      ]
+    },
+    "gpk": {
+      "kop": "Ja, met korting",
+      "uitleg": "Moet je in deze straat betalen? Dan betaal je met je kaart € 2,20 per uur. We vonden geen uitzondering voor een gehandicaptenplek.",
+      "doen": [
+        "Betaal je met een parkeerapp? Vul dan gebiedscode 7841 in. Bij het Leerpark is het 7844.",
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "Staat er een kenteken onder het bord? Dan is de plek van iemand anders."
+      ],
+      "bronnen": [
+        "kaart"
+      ]
+    },
+    "paid": {
+      "kop": "Ja, met korting",
+      "uitleg": "Met je kaart betaal je € 2,20 per uur.",
+      "doen": [
+        "Betaal je met een parkeerapp? Vul dan gebiedscode 7841 in. Bij het Leerpark is het 7844.",
+        "Leg je kaart goed zichtbaar achter de voorruit."
+      ],
+      "bronnen": [
+        "kaart"
+      ]
+    }
+  }
+}

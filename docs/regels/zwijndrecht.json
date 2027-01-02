@@ -1,0 +1,56 @@
+{
+  "code": "GM0642",
+  "naam": "Zwijndrecht",
+  "telefoon": "14 078",
+  "bronnen": {
+    "verordening": {
+      "titel": "Verordening parkeerbelastingen Zwijndrecht 2027",
+      "url": "https://lokaleregelgeving.overheid.nl/CVDR776792",
+      "gecontroleerd": "2027-01-01",
+      "tot": "2027-12-31"
+    },
+    "betaald": {
+      "titel": "Gemeente Zwijndrecht: betaald parkeren Veerplein, Maasplein en omgeving",
+      "url": "https://www.zwijndrecht.nl/Alle_onderwerpen/Parkeren_verkeer_en_vervoer/Betaald_parkeren_Veerplein_Maasplein_en_omgeving",
+      "gecontroleerd": "2027-01-01"
+    }
+  },
+  "regels": {
+    "start": {
+      "kop": "Ja, waar een automaat staat",
+      "uitleg": "Rond het Veerplein en Maasplein is betaald parkeren. We vonden geen uitzondering voor je kaart. Tik aan wat je ziet.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit."
+      ],
+      "bronnen": [
+        "verordening",
+        "betaald"
+      ]
+    },
+    "gpk": {
+      "kop": "Betaal voor de zekerheid",
+      "uitleg": "Geldt in deze straat betaald parkeren? We vonden geen uitzondering voor een gehandicaptenplek.",
+      "doen": [
+        "Kijk op het bord en bij de automaat.",
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "Staat er een kenteken onder het bord? Dan is de plek van iemand anders.",
+        "Bel de gemeente als je het zeker wilt weten."
+      ],
+      "bronnen": [
+        "verordening",
+        "betaald"
+      ]
+    },
+    "paid": {
+      "kop": "Ja, betalen",
+      "uitleg": "We vonden geen uitzondering voor je kaart. Op zondag en op feestdagen is parkeren gratis.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit."
+      ],
+      "bronnen": [
+        "verordening",
+        "betaald"
+      ]
+    }
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "code": "GM0553",
+  "naam": "Lisse",
+  "telefoon": "14 0252",
+  "bronnen": {
+    "beleid": {
+      "titel": "Parkeerbeleidsplan Lisse 2024",
+      "url": "https://www.lisse.nl/wp-content/uploads/sites/7/2026/02/Parkeerbeleidsplan_Lisse_2024.pdf",
+      "gecontroleerd": "2027-01-01"
+    }
+  },
+  "regels": {
+    "start": {
+      "kop": "Nee, parkeren is gratis",
+      "uitleg": "In Lisse is er geen betaald parkeren op straat. Er kunnen wel blauwe zones zijn. Tik aan wat je ziet.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit."
+      ],
+      "bronnen": [
+        "beleid"
+      ]
+    },
+    "gpk": {
+      "kop": "Nee, gratis",
+      "uitleg": "In Lisse is er geen betaald parkeren op straat.",
+      "doen": [
+        "Leg je kaart goed zichtbaar achter de voorruit.",
+        "Staat er een maximale tijd op het bord? Leg dan ook je parkeerschijf neer.",
+        "Staat er een kenteken onder het bord? Dan is de plek van iemand anders."
+      ],
+      "bronnen": [
+        "beleid"
+      ]
+    },
+    "paid": {
+      "kop": "Kijk goed op de automaat",
+      "uitleg": "De gemeente Lisse heeft geen betaald parkeren op straat. Staat er toch een automaat? Dan is het terrein of de garage waarschijnlijk van iemand anders.",
+      "doen": [
+        "Lees op de automaat of het bord wat je moet doen.",
+        "Leg je kaart goed zichtbaar achter de voorruit."
+      ],
+      "bronnen": [
+        "beleid"
+      ]
+    }
+  }
+}
